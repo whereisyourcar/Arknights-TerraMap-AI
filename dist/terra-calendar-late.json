@@ -1,0 +1,432 @@
+[
+  {
+    "id": "terra-1097-core-stop",
+    "date": {
+      "year": 1097,
+      "month": 1,
+      "day": 6
+    },
+    "title": "切尔诺伯格核心城停止前进",
+    "summary": "罗德岛阻止核心城撞向龙门，切尔诺伯格—龙门危机告一段落。",
+    "arc": "切尔诺伯格—龙门事件",
+    "sources": [
+      {
+        "label": "维基百科·剧情纪年",
+        "url": "https://zh.wikipedia.org/wiki/明日方舟#切尔诺伯格-龙门事件"
+      }
+    ]
+  },
+  {
+    "id": "terra-1097-siesta-relocation",
+    "date": {
+      "year": 1097
+    },
+    "title": "汐斯塔启动搬迁项目",
+    "summary": "火山活动加剧，赫尔曼规划将汐斯塔居民迁往移动城市。SL-1 的广播回顾明确记载启动年份；1099年初的搬迁比例只是当时的预计。",
+    "arc": "火山旅梦",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act27side/level_act27side_01_beg.txt"
+      }
+    ],
+    "eventId": "act27side"
+  },
+  {
+    "id": "terra-1097-londinium-council",
+    "date": {
+      "year": 1097,
+      "month": 9
+    },
+    "title": "伦蒂尼姆议会移交权力",
+    "summary": "伦蒂尼姆议会向卡兹戴尔军事委员会投降并移交权力；月份据维基百科。",
+    "arc": "伦蒂尼姆事件",
+    "sources": [
+      {
+        "label": "维基百科·剧情纪年",
+        "url": "https://zh.wikipedia.org/wiki/明日方舟#伦蒂尼姆事件"
+      }
+    ]
+  },
+  {
+    "id": "terra-1097-hillock",
+    "date": {
+      "year": 1097,
+      "season": "秋季",
+      "precision": "approximate"
+    },
+    "title": "小丘郡事件",
+    "summary": "深池与驻军冲突升级，罗德岛卷入平民救援。季节采用维基百科的归年，不细化为某月某日。",
+    "arc": "风暴瞭望",
+    "sources": [
+      {
+        "label": "维基百科·剧情纪年",
+        "url": "https://zh.wikipedia.org/wiki/明日方舟#小丘郡事件"
+      }
+    ]
+  },
+  {
+    "id": "terra-1098-laterano-invitation",
+    "date": {
+      "year": 1098
+    },
+    "title": "拉特兰向诸国发出会议邀请",
+    "summary": "教宗通过万国信使邀请诸国派遣使节，商议集体安全。GA-ST-1 明确记载邀请发于1098年。",
+    "arc": "吾导先路",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act16side/level_act16side_st01.txt"
+      }
+    ],
+    "eventId": "act16side"
+  },
+  {
+    "id": "terra-1098-rhodes-londinium",
+    "date": {
+      "year": 1098,
+      "month": 7
+    },
+    "title": "罗德岛前往伦蒂尼姆",
+    "summary": "罗德岛赴伦蒂尼姆，并尝试联系市民自救军与残存守军；月份据维基百科。",
+    "arc": "伦蒂尼姆事件",
+    "sources": [
+      {
+        "label": "维基百科·剧情纪年",
+        "url": "https://zh.wikipedia.org/wiki/明日方舟#伦蒂尼姆事件"
+      }
+    ]
+  },
+  {
+    "id": "terra-1098-parliament-afterwar",
+    "date": {
+      "year": 1098,
+      "month": 12,
+      "day": 26
+    },
+    "title": "伦蒂尼姆战后议会的抉择",
+    "summary": "GO-9 行动后明确标注12月26日的议长办公室与议会厅场景，维娜继续面对战后治理。这是活动中的确切节点，不是整篇故事的起止日。",
+    "arc": "追迹日落以西",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act37side/level_act37side_09_end.txt"
+      }
+    ],
+    "eventId": "act37side"
+  },
+  {
+    "id": "terra-1099-laterano-conference",
+    "date": {
+      "year": 1099,
+      "month": 3
+    },
+    "title": "诸国使节前往拉特兰",
+    "summary": "万国信使制度建立三十周年之际，各地信使偕同诸国使节前往拉特兰。原文明确到三月，未据此推定会议开幕日。",
+    "arc": "吾导先路",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act16side/level_act16side_st01.txt"
+      }
+    ],
+    "eventId": "act16side"
+  },
+  {
+    "id": "terra-1099-lone-trail",
+    "date": {
+      "year": 1099
+    },
+    "title": "孤星：哥伦比亚的秘密交易",
+    "summary": "CW-ST-1 将麦克斯哥伦比亚特区郊外的移动监狱场景标为1099年，莱茵生命相关事件由此展开。仅录明确年份。",
+    "arc": "孤星",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act25side/level_act25side_st01.txt"
+      }
+    ],
+    "eventId": "act25side"
+  },
+  {
+    "id": "terra-1099-mikage",
+    "date": {
+      "year": 1099
+    },
+    "title": "第三次锻冶町抗争",
+    "summary": "斩业星熊档案将御机锻冶町、仁田街一带的系列冲突记于1099年，星熊重返御机成为事件契机。",
+    "arc": "墟",
+    "sources": [
+      {
+        "label": "BWIKI·干员档案原文",
+        "url": "https://wiki.biligame.com/arknights/斩业星熊"
+      }
+    ],
+    "eventId": "act44side"
+  },
+  {
+    "id": "terra-1099-holy-fool-trial",
+    "date": {
+      "year": 1099,
+      "season": "秋季"
+    },
+    "title": "乌萨斯议会审判圣愚",
+    "summary": "16-1 的回忆场景标注1099年秋：帝国议会准备在七天期限结束后表决圣愚的命运。不得当作1101年远北行动的同日事件。",
+    "arc": "反常光谱",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_16-01.txt"
+      }
+    ]
+  },
+  {
+    "id": "terra-1099-mine-departure",
+    "date": {
+      "year": 1099,
+      "season": "冬季"
+    },
+    "title": "北原第九矿场的离开者",
+    "summary": "17-1 回忆中，自称图林的青年与同伴准备离开北原第九矿场；场景明确标注1099年冬。",
+    "arc": "相变临界",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_17-01.txt"
+      }
+    ]
+  },
+  {
+    "id": "terra-1100-leithanien",
+    "date": {
+      "year": 1100
+    },
+    "title": "崔林特尔梅之金：费尔斯序幕",
+    "summary": "ZT-ST-1 将费尔斯的贵族演奏会场景标为1100年，莱塔尼亚的音乐与权力之争由此铺陈；不推定具体月日。",
+    "arc": "崔林特尔梅之金",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act29side/level_act29side_st01.txt"
+      }
+    ],
+    "eventId": "act29side"
+  },
+  {
+    "id": "terra-1100-kjerag-rail",
+    "date": {
+      "year": 1100,
+      "season": "冬季"
+    },
+    "title": "银心湖列车：圣山脚下",
+    "summary": "RS-ST-1 明确将佩尔罗契家族领地、圣山脚下的开场记为1100年冬，铁路与外来势力进入谢拉格的新篇章。",
+    "arc": "银心湖列车",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act30side/level_act30side_st01.txt"
+      }
+    ],
+    "eventId": "act30side"
+  },
+  {
+    "id": "terra-1101-rhodes-crisis",
+    "date": {
+      "year": 1101,
+      "season": "夏季"
+    },
+    "title": "罗德岛本舰危机",
+    "summary": "PRTS异常升级为本舰危机，幸存者撤离后另建本部；季节据维基百科。",
+    "arc": "离解复合",
+    "sources": [
+      {
+        "label": "维基百科·剧情纪年",
+        "url": "https://zh.wikipedia.org/wiki/明日方舟#罗德岛本舰事件"
+      }
+    ]
+  },
+  {
+    "id": "terra-1101-northern-expedition",
+    "date": {
+      "year": 1101,
+      "season": "秋季"
+    },
+    "title": "罗德岛调查远北中心矿区",
+    "summary": "16-1 的现时场景标注1101年秋。阿米娅、博士与Mon3tr等人寻找失联的Raidian小队，并调查矿区异常。",
+    "arc": "反常光谱",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_16-01.txt"
+      }
+    ]
+  },
+  {
+    "id": "terra-1101-kazimierz-alert",
+    "date": {
+      "year": 1101,
+      "month": 11
+    },
+    "title": "卡西米尔获知乌萨斯能源危机",
+    "summary": "17-2 中，罗素在监正会总部听取科罗萨主矿脉异常与乌萨斯能源困境的报告。日期戳为1101年11月。",
+    "arc": "相变临界",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_17-01_beg.txt"
+      }
+    ]
+  },
+  {
+    "id": "terra-1101-eastern-mines",
+    "date": {
+      "year": 1101,
+      "month": 12
+    },
+    "title": "乌萨斯东部矿场陷入绝境",
+    "summary": "17-2 的第五集团军东部矿场场景标注1101年12月，士兵仍被命令在枯竭的矿场继续寻找源石。",
+    "arc": "相变临界",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_17-01_beg.txt"
+      }
+    ]
+  },
+  {
+    "id": "terra-1102-student-hearing",
+    "date": {
+      "year": 1102,
+      "season": "年初"
+    },
+    "title": "卡托加事件特别听证会",
+    "summary": "PA-ST-1 将圣骏堡的开场标为1102年初，贵族与学生围绕卡托加事件及索尼娅等人的责任展开听证。",
+    "arc": "人们，我们",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act51side/level_act51side_st01.txt"
+      }
+    ],
+    "eventId": "act51side"
+  },
+  {
+    "id": "terra-1102-sarcophagus-stabilized",
+    "date": {
+      "year": 1102,
+      "month": 1,
+      "day": 22
+    },
+    "title": "泽尔格勒石棺趋于稳定",
+    "summary": "17-18 行动后的石棺核心场景标注1月22日14:33。可露希尔与Mon3tr转移凯尔希代码，石棺能量趋稳，武器化模块熔毁。",
+    "arc": "相变临界",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_17-17_end.txt"
+      }
+    ]
+  },
+  {
+    "id": "terra-1102-emergency-law",
+    "date": {
+      "year": 1102,
+      "month": 1,
+      "day": 23
+    },
+    "title": "冬季资源调配紧急法通过",
+    "summary": "17-20 将帝国议会场景标为1月23日。费奥多尔宣布紧急法以一票之差通过，并解散议会。",
+    "arc": "相变临界",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_17-03.txt"
+      }
+    ]
+  },
+  {
+    "id": "terra-1102-archives-rebuilt",
+    "date": {
+      "year": 1102,
+      "month": 12,
+      "season": "冬至"
+    },
+    "title": "大理寺卷牍库重建完毕",
+    "summary": "官方《大理寺密卷》记载1102年十二月冬至，焚毁的卷牍库完成重建，新判决书被收入库中；不将冬至擅自换算为固定公历日期。",
+    "arc": "相见欢",
+    "sources": [
+      {
+        "label": "明日方舟官方·大理寺密卷",
+        "url": "https://www.bilibili.com/opus/1029668589747044359"
+      }
+    ],
+    "eventId": "act40side"
+  },
+  {
+    "id": "terra-1097-major-opens",
+    "date": {
+      "year": 1097,
+      "month": 6
+    },
+    "title": "第二十四届卡西米尔骑士竞技开始",
+    "summary": "百度百科的卡西米尔历史条目将第二十四届骑士竞技开赛记于1097年6月；此条采用百科纪年，未补写具体开赛日。",
+    "arc": "玛莉娅·临光",
+    "eventId": "act13d5",
+    "sources": [
+      {
+        "label": "百度百科·国家纪年",
+        "url": "https://bkso.baidu.com/item/卡西米尔/61675818?fromModule=lemma_inlink"
+      }
+    ]
+  },
+  {
+    "id": "terra-1097-kjerag-reconciliation",
+    "date": {
+      "year": 1097
+    },
+    "title": "谢拉格三族议会达成和解",
+    "summary": "百度百科记载1097年三族议会如期举行，三大家族在喀兰圣女见证下达成和解，推动谢拉格的发展与开放；来源未给出月份。",
+    "arc": "风雪过境",
+    "eventId": "act14side",
+    "sources": [
+      {
+        "label": "百度百科·国家纪年",
+        "url": "https://bkso.baidu.com/item/谢拉格/61560898?fromModule=lemma_inlink"
+      }
+    ]
+  },
+  {
+    "id": "terra-1101-kjerag-education",
+    "date": {
+      "year": 1101,
+      "season": "冬季"
+    },
+    "title": "谢拉格通过普及教育议案",
+    "summary": "游戏档案收录的蔓珠院修士日记明确标注1101年冬：圣女提出兴建学校、设立图书馆并逐步分享藏书的议案，在革新派支持下获通过。",
+    "arc": "雪山降临1101",
+    "eventId": "act46side",
+    "sources": [
+      {
+        "label": "游戏档案原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json"
+      }
+    ]
+  },
+  {
+    "id": "terra-1102-yumen-forge",
+    "date": {
+      "year": 1102,
+      "month": 3
+    },
+    "title": "玉门铸剑坊修葺完毕",
+    "summary": "左乐档案中1102年3月的记录称铸剑坊已经修葺完毕，并记录当地举行的一场葬礼。这是事件后续的有日期记录，不代表《登临意》全篇发生于该月。",
+    "arc": "登临意",
+    "eventId": "act23side",
+    "sources": [
+      {
+        "label": "BWIKI·干员档案原文",
+        "url": "https://wiki.biligame.com/arknights/左乐"
+      }
+    ]
+  }
+]

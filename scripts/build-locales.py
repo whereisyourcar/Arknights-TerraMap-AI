@@ -69,11 +69,15 @@ for lang, entries in dictionaries.items():
     print(lang, len(result), '/', len(source), 'missing', len(missing[lang]))
 converter = OpenCC('s2twp')
 traditional = {key: converter.convert(key) for key in source}
+# The site menu refers to a calendar (曆), while the history timeline uses 紀年.
+for key, value in traditional.items():
+    if '泰拉历' in key or '活动历' in key:
+        traditional[key] = value.replace('泰拉歷', '泰拉曆').replace('活動歷', '活動曆')
 # Autonyms and proper English spellings remain recognizable across all menus.
 traditional.update({s:s for s in ['简体中文','繁體中文','English','日本語'] if s in source})
 (DEST / 'zh-TW.json').write_text(json.dumps(traditional, ensure_ascii=False, indent=2) + '\n')
 metadata = {
-    'checked': '2026-11-13', 'sourceCount': len(source),
+    'checked': '2026-12-14', 'sourceCount': len(source),
     'method': 'Editorial English/Japanese translations, official names and story titles aligned by stable game IDs; OpenCC s2twp for Traditional Chinese.',
     'sources': [f.name for f in files],
     'runtime': 'Checked-in static dictionaries. No external translation requests. Visitor nicknames and messages retain their original language.',

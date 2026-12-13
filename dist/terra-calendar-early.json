@@ -1,0 +1,350 @@
+[
+  {
+    "id": "early-898-kazdel",
+    "date": {
+      "year": 898,
+      "season": "冬季"
+    },
+    "title": "以勒什之死与卡兹戴尔毁灭",
+    "summary": "《巴别塔》回忆明确标注898年冬：魔王以勒什先于城市毁灭而死，魂灵熔炉的爆炸席卷卡兹戴尔。",
+    "arc": "卡兹戴尔与巴别塔",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_10_end.txt"
+      }
+    ],
+    "eventId": "act33side"
+  },
+  {
+    "id": "early-1029-war",
+    "date": {
+      "year": 1029,
+      "month": 8
+    },
+    "title": "四国战争爆发",
+    "summary": "高卢向莱塔尼亚宣战。此处采用百科所列1029年8月；不把四国战争与1031年的四皇会战合并为同一日期。",
+    "arc": "四国战争",
+    "sources": [
+      {
+        "label": "百度百科：四国战争（年份核对）",
+        "url": "https://bkso.baidu.com/item/四国战争/64048127"
+      }
+    ]
+  },
+  {
+    "id": "early-1031-gaul",
+    "date": {
+      "year": 1031,
+      "month": 10
+    },
+    "title": "四皇会战与高卢覆亡",
+    "summary": "三国联军击败高卢，林贡斯陷落，高卢帝国覆亡。仅记录来源一致支持的年月，不补具体日。",
+    "arc": "四国战争",
+    "sources": [
+      {
+        "label": "百度百科：四国战争（年份核对）",
+        "url": "https://bkso.baidu.com/item/四国战争/64048127"
+      }
+    ]
+  },
+  {
+    "id": "early-1031-commission",
+    "date": {
+      "year": 1031,
+      "season": "秋季"
+    },
+    "title": "卡兹戴尔军事委员会成立",
+    "summary": "特雷西斯宣布以军事委员会取代战争议会，协助特蕾西娅处理卡兹戴尔军政。年份和季节由BB-1行动后明示。",
+    "arc": "卡兹戴尔与巴别塔",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_01_end.txt"
+      }
+    ],
+    "eventId": "act33side"
+  },
+  {
+    "id": "early-1068-pursuit",
+    "date": {
+      "year": 1068,
+      "season": "秋季"
+    },
+    "title": "卡兹戴尔逃离瓦瑟领舰队追击",
+    "summary": "瓦瑟领舰队追击卡兹戴尔移动城市；城市冒险驶入天灾后，追击舰队撤返。",
+    "arc": "卡兹戴尔与巴别塔",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_02_beg.txt"
+      }
+    ],
+    "eventId": "act33side"
+  },
+  {
+    "id": "early-1077-research",
+    "date": {
+      "year": 1077,
+      "season": "春季"
+    },
+    "title": "切尔诺伯格研究所流血事件",
+    "summary": "第四集团军袭击研究所，凯尔希与伊利亚应对危机。17-1直接标出1077年春，不沿用仅凭相对年数倒推的日期。",
+    "arc": "乌萨斯与切尔诺伯格",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_17-01.txt"
+      }
+    ]
+  },
+  {
+    "id": "early-1077-lungmen",
+    "date": {
+      "year": 1077
+    },
+    "title": "龙门抵御乌萨斯势力",
+    "summary": "百科的龙门背景条目将魏彦吾击退乌萨斯势力的战争记于1077年；此条为二手年代记录，不填未经核准的月日。",
+    "arc": "龙门往事",
+    "sources": [
+      {
+        "label": "百度百科：龙门（历史背景）",
+        "url": "https://bkso.baidu.com/item/龙门/24704991"
+      }
+    ]
+  },
+  {
+    "id": "early-1080-institute",
+    "date": {
+      "year": 1080
+    },
+    "title": "谢尔盖重建研究机构",
+    "summary": "《遗尘漫步》明确记载谢尔盖于1080年成立新研究所；同年鲍里斯侯爵扩建切尔诺伯格工业区。",
+    "arc": "乌萨斯与切尔诺伯格",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act18d0/level_act18d0_02_beg.txt"
+      }
+    ],
+    "eventId": "act18d0"
+  },
+  {
+    "id": "early-1086-conflict",
+    "date": {
+      "year": 1086
+    },
+    "title": "卡兹戴尔局部冲突升级",
+    "summary": "BB-5将1086年视作萨卡兹亲历者认知中内战的开端；这与1091年两方正式公开敌对的时间不同。",
+    "arc": "卡兹戴尔与巴别塔",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_05_beg.txt"
+      }
+    ],
+    "eventId": "act33side"
+  },
+  {
+    "id": "early-1090-awakening",
+    "date": {
+      "year": 1090,
+      "season": "夏季"
+    },
+    "title": "博士在石棺中苏醒",
+    "summary": "凯尔希与特蕾西娅迎接博士苏醒。这是《巴别塔》中的早期苏醒，不是1096年的切城营救。",
+    "arc": "卡兹戴尔与巴别塔",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_st02.txt"
+      }
+    ],
+    "eventId": "act33side"
+  },
+  {
+    "id": "early-1091-amiya",
+    "date": {
+      "year": 1091,
+      "season": "夏季"
+    },
+    "title": "阿米娅与博士同行",
+    "summary": "1091年夏的剧情中，博士照顾失去父母并感染矿石病的阿米娅，暴行协助照顾。事故仅被追述为此前两个月，不据此补造事故日。",
+    "arc": "卡兹戴尔与巴别塔",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_04_beg.txt"
+      }
+    ],
+    "eventId": "act33side"
+  },
+  {
+    "id": "early-1091-boarding",
+    "date": {
+      "year": 1091,
+      "season": "秋季"
+    },
+    "title": "博士登上巴别塔本舰",
+    "summary": "博士登上罗德岛本舰，特蕾西娅向他介绍巴别塔及自己的理想。舰船名称不表示此时组织已经更名。",
+    "arc": "卡兹戴尔与巴别塔",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_04_end.txt"
+      }
+    ],
+    "eventId": "act33side"
+  },
+  {
+    "id": "early-1091-war",
+    "date": {
+      "year": 1091,
+      "season": "冬季"
+    },
+    "title": "巴别塔与军事委员会公开敌对",
+    "summary": "两位殿下公开宣布敌对，巴别塔与军事委员会的对立正式以战争形式爆发。",
+    "arc": "卡兹戴尔与巴别塔",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_05_beg.txt"
+      }
+    ],
+    "eventId": "act33side"
+  },
+  {
+    "id": "early-1092-rescue",
+    "date": {
+      "year": 1092,
+      "season": "冬季"
+    },
+    "title": "内战中的天灾救援",
+    "summary": "卡兹戴尔边境战区面临天灾，交战双方为救人展开临时协作；原文强调行动目的不属于战役。",
+    "arc": "卡兹戴尔与巴别塔",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_05_end.txt"
+      }
+    ],
+    "eventId": "act33side"
+  },
+  {
+    "id": "early-1093-meeting",
+    "date": {
+      "year": 1093,
+      "season": "冬季"
+    },
+    "title": "博士与特雷西斯秘密会面",
+    "summary": "博士在卡兹戴尔边境与特雷西斯谈判，围绕特蕾西娅与萨卡兹的未来作出决定。",
+    "arc": "卡兹戴尔与巴别塔",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_07_beg.txt"
+      }
+    ],
+    "eventId": "act33side"
+  },
+  {
+    "id": "early-1094-victoria",
+    "date": {
+      "year": 1094,
+      "season": "年初"
+    },
+    "title": "军事委员会取得维多利亚通行条件",
+    "summary": "特雷西斯取得部分工业区使用权和边境通行权，借维多利亚公爵之间的矛盾推进计划。此条日期对应开场谈判，不将后续各场景一概定为同日。",
+    "arc": "卡兹戴尔与巴别塔",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_07_end.txt"
+      }
+    ],
+    "eventId": "act33side"
+  },
+  {
+    "id": "early-1094-infiltration",
+    "date": {
+      "year": 1094,
+      "season": "春季"
+    },
+    "title": "尤莉叶准备前往伦蒂尼姆",
+    "summary": "尤莉叶与阿斯卡纶谈及前往伦蒂尼姆执行卧底任务。这是明确带季节的任务准备场景，不等同于整个伦蒂尼姆战役。",
+    "arc": "卡兹戴尔与巴别塔",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_08_beg.txt"
+      }
+    ],
+    "eventId": "act33side"
+  },
+  {
+    "id": "early-1094-theresa",
+    "date": {
+      "year": 1094
+    },
+    "title": "特蕾西娅遇刺，博士失去记忆",
+    "summary": "特蕾西娅遇刺后抹去博士的记忆，凯尔希确认其死亡。依据《巴别塔》1094年叙事框架记年，不填未明示的月日。",
+    "arc": "卡兹戴尔与巴别塔",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_10_end.txt"
+      },
+      {
+        "label": "游戏日期锚点：BB-ST-1",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_st01.txt"
+      }
+    ],
+    "eventId": "act33side"
+  },
+  {
+    "id": "early-1096-doctor",
+    "date": {
+      "year": 1096,
+      "month": 12,
+      "day": 23
+    },
+    "title": "罗德岛营救博士",
+    "summary": "阿米娅率队进入切尔诺伯格营救博士。序章原文明确12月23日，1096年的年份采用已核对的事件年代资料。",
+    "arc": "切尔诺伯格营救行动",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/guide/beg/0_welcome_to_guide.txt"
+      },
+      {
+        "label": "维基百科：切尔诺伯格事件年月份",
+        "url": "https://zh.wikipedia.org/wiki/明日方舟#切尔诺伯格-龙门事件"
+      }
+    ]
+  },
+  {
+    "id": "early-1096-catastrophe",
+    "date": {
+      "year": 1096,
+      "month": 12,
+      "day": 23
+    },
+    "title": "切城天灾与撤离",
+    "summary": "切尔诺伯格遭遇天灾，救援队继续撤离，Ace留下断后。与当天营救行动关联；不把之后的龙门战役压缩到同一天。",
+    "arc": "切尔诺伯格营救行动",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_01-08_beg.txt"
+      },
+      {
+        "label": "维基百科：切尔诺伯格事件年月份",
+        "url": "https://zh.wikipedia.org/wiki/明日方舟#切尔诺伯格-龙门事件"
+      },
+      {
+        "label": "游戏日期锚点：序章",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/guide/beg/0_welcome_to_guide.txt"
+      }
+    ]
+  }
+]

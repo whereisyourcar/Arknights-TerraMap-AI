@@ -58,6 +58,9 @@ function jsWalk(node,file,parent){
 // downloads retain metadata and old archive excerpts, but those are not UI copy.
 const pick=(object,keys)=>Object.fromEntries(keys.filter(k=>object?.[k]!==undefined).map(k=>[k,object[k]]));
 function visibleData(filename,data){
+ if(/^terra-calendar-(early|late)\.json$/.test(filename))return data.map(row=>({...pick(row,['title','summary','arc','sources']),label:row.date.season}));
+ if(filename==='activity-calendar.json')return data.map(row=>pick(row,['title','kind','sources']));
+ if(filename==='activity-calendar-meta.json')return pick(data,['note','sources']);
  if(filename==='operators.json')return {cutoffEvent:data.cutoffEvent,operators:data.operators.map(o=>pick(o,['name','origin','race','sex','birthday','originLabel','birthdayLabel','newEvent']))};
  if(filename==='biographies.json')return Object.fromEntries(Object.entries(data.people).map(([name,p])=>[name,{sentences:p.sentences}]));
  if(filename==='chapters.json')return data.chapters.map(c=>({...pick(c,['title','place','summary','chronologyNote']),nodes:c.nodes.map(n=>pick(n,['title','stage','stageName','place','summary','time','sources']))}));

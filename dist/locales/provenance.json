@@ -1,6 +1,6 @@
 {
-  "checked": "2026-11-13",
-  "sourceCount": 4671,
+  "checked": "2026-12-14",
+  "sourceCount": 4822,
   "method": "Editorial English/Japanese translations, official names and story titles aligned by stable game IDs; OpenCC s2twp for Traditional Chinese.",
   "sources": [
     "manual-bios-1.json",
@@ -9,6 +9,10 @@
     "manual-bios-4.json",
     "manual-bios-5.json",
     "manual-bios-6.json",
+    "manual-calendar-activities.json",
+    "manual-calendar-early.json",
+    "manual-calendar-late.json",
+    "manual-calendar-ui.json",
     "manual-content-1.json",
     "manual-content-2.json",
     "manual-content-3.json",

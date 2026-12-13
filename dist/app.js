@@ -4,6 +4,7 @@ import {createGuestbookPage} from './guestbook-page.js';
 import {createOperatorsPage} from './operators-page.js';
 import {createLeadersPage} from './leaders-page.js';
 import {createEventsPage} from './events-page.js';
+import {createCalendarPage} from './calendar-page.js';
 import {regions as regionBase,sources,version} from './data.js';
 import {baseMaps,regionPoint,citySeeds,specialPoints,removedCityAliases} from './atlas-v3.js';
 import {storyWorld,overview,overviewCamera,destination,sceneTransform,focusCamera,interpolateCamera,configureDestinations} from './map-navigation.js';
@@ -82,13 +83,23 @@ const guestbook=createGuestbookPage($('#guestbook-page'),{translate:localize});
 guestbook.setLocale(currentLanguage());
 document.addEventListener('terramap-language',e=>guestbook.setLocale(e.detail.locale));
 const renderEvents=createEventsPage($('#events-page'),{portrait,onRegion:id=>{setMode('atlas');renderRegion(id);}});
+const renderCalendar = createCalendarPage($('#calendar-page'), {
+  onEvent: eventId => setMode('events', {eventId}),
+  onActivityView: activities => setMode(activities ? 'activity-calendar' : 'calendar'),
+});
 const leaders=createLeadersPage($('#leaders-page'),{regions,chapters,portrait,entities:portraitData.nonPortraitEntities||[],onRegion:id=>{setMode('atlas');renderRegion(id);}});
 const operatorPage=createOperatorsPage($('#operators-page'),{data:operatorData});
 $('#operators-page').addEventListener('operator-mode',e=>setMode(e.detail));
-function setMode(mode){if(!['atlas','story','sources','events','leaders','origins','races','guestbook'].includes(mode))return;stopPlayback();$('#actor-inspector').hidden=true;state.mode=mode;++state.animation;transitionState('idle');document.body.classList.toggle('story-mode',mode==='story');$('#workspace').hidden=['sources','events','leaders','origins','races','guestbook'].includes(mode);$('#operators-page').hidden=!['origins','races'].includes(mode);$('#leaders-page').hidden=mode!=='leaders';$('#events-page').hidden=mode!=='events';$('#sources-page').hidden=mode!=='sources';$('#guestbook-page').hidden=mode!=='guestbook';$('#timeline').hidden=mode!=='story';$('#map-basemaps').hidden=mode!=='atlas';$('#story-tools').hidden=mode!=='story';$('#story-legend').hidden=mode!=='story';$('#region-strip').hidden=mode!=='atlas';$('#map-search').closest('label').hidden=mode!=='atlas';$('#search-results').hidden=true;$('#close-details').hidden=mode==='story';document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.mode===mode);b.setAttribute('aria-current',b.dataset.mode===mode?'page':'false');});history.replaceState(null,'','#'+mode);
+const pageModes = ['atlas', 'story', 'sources', 'events', 'leaders', 'origins', 'races', 'guestbook', 'calendar', 'activity-calendar'];
+function setMode(mode, {eventId} = {}){
+ if (!pageModes.includes(mode)) return;
+ const calendarMode = mode === 'calendar' || mode === 'activity-calendar';
+ const navMode = calendarMode ? 'calendar' : mode;
+ $('#calendar-page').hidden = !calendarMode;stopPlayback();$('#actor-inspector').hidden=true;state.mode=mode;++state.animation;transitionState('idle');document.body.classList.toggle('story-mode',mode==='story');$('#workspace').hidden=mode!=='atlas'&&mode!=='story';$('#operators-page').hidden=!['origins','races'].includes(mode);$('#leaders-page').hidden=mode!=='leaders';$('#events-page').hidden=mode!=='events';$('#sources-page').hidden=mode!=='sources';$('#guestbook-page').hidden=mode!=='guestbook';$('#timeline').hidden=mode!=='story';$('#map-basemaps').hidden=mode!=='atlas';$('#story-tools').hidden=mode!=='story';$('#story-legend').hidden=mode!=='story';$('#region-strip').hidden=mode!=='atlas';$('#map-search').closest('label').hidden=mode!=='atlas';$('#search-results').hidden=true;$('#close-details').hidden=mode==='story';document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.mode===navMode);b.setAttribute('aria-current',b.dataset.mode===navMode?'page':'false');});history.replaceState(null,'','#'+mode);
  if(mode==='atlas'){state.sceneChapter=null;tactical=null;$('#land').style.opacity='1';$('#local-map').style.opacity='1';$('#local-map').removeAttribute('transform');$('#local-map').replaceChildren();$('#markers').replaceChildren();$('#land').style.display='';$('#places').style.display='';$('#zone-tabs').hidden=true;$('#node-panel').hidden=true;$('#map-title').textContent='泰拉大陆';$('#map-subtitle').textContent='初探布局 / 2020 · 国家与城邦';$('#eyebrow').textContent='EXPLORE TERRA';closeDetails();setCamera({x:600,y:355,scale:homeScale()});}
  if(mode==='story'){$('#eyebrow').textContent='MAIN THEME / 剧情行迹';renderStory();selectChapter(state.chapter);}
- if(['origins','races'].includes(mode))operatorPage.render(mode);if(mode==='leaders')leaders.render();if(mode==='sources')renderSources();if(mode==='events')renderEvents();if(mode==='guestbook')guestbook.render();
+ if(['origins','races'].includes(mode))operatorPage.render(mode);if(mode==='leaders')leaders.render();if(mode==='sources')renderSources();if(mode==='events')renderEvents(eventId);if(mode==='guestbook')guestbook.render();
+ if (calendarMode) renderCalendar(mode === 'activity-calendar');
 }
 document.addEventListener('error',e=>{const img=e.target;if(!(img instanceof HTMLImageElement))return;const fallback=document.createElement('span');fallback.className='portrait-missing';fallback.setAttribute('role','img');fallback.setAttribute('aria-label',img.alt+'图片暂不可用');fallback.textContent='图片暂不可用';img.replaceWith(fallback);},true);
 $('#chapter-buttons').innerHTML=chapters.map(c=>`<button data-chapter="${c.id}" aria-label="第${c.id}章 ${c.title}" title="${c.title}">${String(c.id).padStart(2,'0')}</button>`).join('');
@@ -100,6 +111,6 @@ let drag;$('#map').onpointerdown=e=>{if(state.transitioning||e.button||e.target.
 $('#map-search').oninput=e=>{const q=e.target.value.trim(),panel=$('#search-results');panel.hidden=!q;if(!q)return;const rs=regions.filter(r=>searchable([r.name,...(r.operators||[]),...(r.people||[]).map(p=>p.name)],q));const cs=cityRecords.filter(c=>searchable([c.name,...(c.aliases||[])],q));panel.innerHTML=rs.map(r=>`<button class="search-result" data-region="${r.id}">${r.name}<small>地区 / 人物档案</small></button>`).join('')+cs.map(c=>`<button class="search-result" data-city="${c.name}">${c.name}<small>${c.kind}</small></button>`).join('')||'<p>暂未收录此条目。</p>';};document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('dialog[open]')){$('#search-results').hidden=true;if(state.mode==='atlas')closeDetails();}});
 new ResizeObserver(([entry])=>document.documentElement.style.setProperty('--topbar-height',entry.target.getBoundingClientRect().height+'px')).observe(document.querySelector('.topbar'));
 window.addEventListener('hashchange',()=>{const next=location.hash.slice(1);if(next!==state.mode)setMode(next);});
-let previousNarrow=matchMedia('(max-width:720px)').matches;new ResizeObserver(()=>{const narrow=matchMedia('(max-width:720px)').matches;if(narrow!==previousNarrow&&state.mode==='story'&&!state.transitioning)renderLocal();if(narrow!==previousNarrow&&state.mode==='atlas'){state.camera={x:600,y:355,scale:narrow?1.7:1};}previousNarrow=narrow;if(state.mode==='story'&&!state.transitioning){renderLocal();setCamera(destination(state.chapter)?navigationFocus():overviewCamera(viewHeight()));}else setCamera(state.camera);}).observe($('#map-stage'));renderAtlas();setMode(['story','sources','events','leaders','origins','races','guestbook'].includes(location.hash.slice(1))?location.hash.slice(1):'atlas');
+let previousNarrow=matchMedia('(max-width:720px)').matches;new ResizeObserver(()=>{const narrow=matchMedia('(max-width:720px)').matches;if(narrow!==previousNarrow&&state.mode==='story'&&!state.transitioning)renderLocal();if(narrow!==previousNarrow&&state.mode==='atlas'){state.camera={x:600,y:355,scale:narrow?1.7:1};}previousNarrow=narrow;if(state.mode==='story'&&!state.transitioning){renderLocal();setCamera(destination(state.chapter)?navigationFocus():overviewCamera(viewHeight()));}else setCamera(state.camera);}).observe($('#map-stage'));renderAtlas();setMode(pageModes.includes(location.hash.slice(1))?location.hash.slice(1):'atlas');
 
 document.addEventListener('terramap-language',()=>{if(state.mode==='atlas')renderAtlas();});

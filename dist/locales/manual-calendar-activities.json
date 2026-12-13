@@ -1,0 +1,41 @@
+{
+  "en": {
+    "按中国大陆服务器的北京时间（UTC+8）排列。收录游戏回顾表所列的限时剧情活动、故事集及联动，并随官方公告补录新开的剧情活动。每个故事仅记一次首开，复刻、回顾解锁和无独立剧情的签到及寻访不重复计入。": "Dates use Beijing time (UTC+8) for the mainland China server. The calendar covers limited story events, vignettes, and collaborations in the game’s replay catalogue, plus new story events confirmed by official notices. Each story appears once at its original launch. Reruns, replay unlocks, and login or headhunting promotions without their own story are excluded.",
+    "星星不愿入睡": "Stars Don't Sleep (provisional title)",
+    "游戏剧情回顾表（公开镜像）": "Game story replay table (public mirror)",
+    "明日方舟官方公告": "Official Arknights notice",
+    "PRTS 活动资料": "PRTS event entry",
+    "PRTS 活动一览": "PRTS event index",
+    "BWIKI 活动时间表": "BWIKI event schedule",
+    "游戏内活动图标": "In-game event emblem",
+    "支线故事": "Side story",
+    "故事集": "Vignette",
+    "联动": "Collaboration"
+  },
+  "ja": {
+    "按中国大陆服务器的北京时间（UTC+8）排列。收录游戏回顾表所列的限时剧情活动、故事集及联动，并随官方公告补录新开的剧情活动。每个故事仅记一次首开，复刻、回顾解锁和无独立剧情的签到及寻访不重复计入。": "中国大陸版の開催時刻を北京時間（UTC+8）で掲載。ゲームの回想一覧にある期間限定のストーリーイベント、オムニバス、コラボと、公式告知で確認できた新規イベントを収録しています。各ストーリーは初開催のみを記載し、復刻、回想の解放、独自の物語がないログイン施策やスカウトは収録対象外です。",
+    "星星不愿入睡": "星たちは眠りたがらない（仮訳）",
+    "游戏剧情回顾表（公开镜像）": "ゲーム内回想データ（公開ミラー）",
+    "明日方舟官方公告": "アークナイツ公式告知",
+    "PRTS 活动资料": "PRTS イベント資料",
+    "PRTS 活动一览": "PRTS イベント一覧",
+    "BWIKI 活动时间表": "BWIKI イベント日程",
+    "游戏内活动图标": "ゲーム内イベントアイコン",
+    "支线故事": "サイドストーリー",
+    "故事集": "オムニバス",
+    "联动": "コラボ"
+  },
+  "zh-TW": {
+    "按中国大陆服务器的北京时间（UTC+8）排列。收录游戏回顾表所列的限时剧情活动、故事集及联动，并随官方公告补录新开的剧情活动。每个故事仅记一次首开，复刻、回顾解锁和无独立剧情的签到及寻访不重复计入。": "按中國大陸伺服器的北京時間（UTC+8）排列。收錄遊戲回顧表所列的限時劇情活動、故事集及聯動，並隨官方公告補錄新開的劇情活動。每個故事僅記一次首開，復刻、回顧解鎖和無獨立劇情的簽到及尋訪不重複計入。",
+    "星星不愿入睡": "星星不願入睡",
+    "游戏剧情回顾表（公开镜像）": "遊戲劇情回顧表（公開鏡像）",
+    "明日方舟官方公告": "明日方舟官方公告",
+    "PRTS 活动资料": "PRTS 活動資料",
+    "PRTS 活动一览": "PRTS 活動一覽",
+    "BWIKI 活动时间表": "BWIKI 活動時間表",
+    "游戏内活动图标": "遊戲內活動圖示",
+    "支线故事": "支線故事",
+    "故事集": "故事集",
+    "联动": "聯動"
+  }
+}
