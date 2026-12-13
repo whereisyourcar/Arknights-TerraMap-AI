@@ -54,7 +54,7 @@ test('event controller combines affiliation, access and Unicode text filters, an
  root.click({eventCategory:'a'});assert.deepEqual(ids(root),['first','next'],'related-country stories remain discoverable');
  root.access('story');assert.deepEqual(ids(root),['next'],'only story review is distinct from permanent stages');
  root.input('éTOILE');assert.deepEqual(ids(root),['next'],'search includes guide prose and normalizes case');
- root.input('absent');assert.deepEqual(ids(root),[]);assert.match(root.cards,/没有找到符合条件的故事/);
+ root.input('absent');assert.deepEqual(ids(root),[]);assert.match(root.cards,/匹配故事为 0 篇。换个关键词或分类试试。/);
  root.click({eventReset:''});assert.deepEqual(ids(root),['first','next','extra']);
  assert.equal(root.querySelector('#event-search').value,'');assert.equal(root.querySelector('#event-access').value,'all');
 });

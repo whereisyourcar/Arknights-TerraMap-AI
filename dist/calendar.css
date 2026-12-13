@@ -52,8 +52,9 @@
   padding: 12px 0;
   border-block: 1px solid var(--calendar-line);
 }
-.calendar-views, .calendar-filters { display: flex; gap: 8px; }
-.calendar-filters { flex-wrap: wrap; }
+.calendar-views, .calendar-filters { display: flex; gap: 10px; }
+.calendar-views { flex-wrap: wrap; }
+.calendar-filters { min-width: 0; }
 .calendar-views button, .calendar-filters input, .calendar-filters select, [data-calendar-retry] {
   min-height: 42px;
   background: #17252f;
@@ -63,7 +64,21 @@
   color: inherit;
   font: inherit;
 }
-.calendar-filters input { width: min(210px, 100%); }
+.calendar-filters input { width: min(216px, 100%); }
+.calendar-year-field { position: relative; width: clamp(190px, 24vw, 224px); }
+.calendar-year-field select { appearance: none; width: 100%; padding-inline: 16px 42px; cursor: pointer; }
+.calendar-year-field::after {
+  content: '';
+  position: absolute;
+  inset: 50% 17px auto auto;
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-70%) rotate(45deg);
+  color: var(--calendar-muted);
+  pointer-events: none;
+}
 .calendar-filters input::placeholder { color: var(--calendar-muted); }
 .calendar-views button[aria-pressed='true'] { background: var(--calendar-gold); color: #182029; border-color: var(--calendar-gold); font-weight: 700; }
 .calendar-wrap :is(button, input, select, a):focus-visible { outline: 2px solid #f5dba9; outline-offset: 3px; }
@@ -134,6 +149,8 @@
 
 @media (max-width: 640px) {
   .calendar-wrap { padding: 23px 16px 60px; }
+  .calendar-filters { display: grid; grid-template-columns: minmax(0, 1fr) minmax(190px, .9fr); width: 100%; }
+  .calendar-filters input, .calendar-year-field { width: 100%; min-width: 0; }
   .calendar-context { align-items: flex-start; }
   .calendar-year ol { margin-inline-start: 4px; padding-inline-start: 16px; }
   .calendar-entry::before { inset: 5px auto auto -21px; }
@@ -141,4 +158,8 @@
   .calendar-entry-date small { display: inline; margin-inline-start: 6px; }
   .calendar-record { padding: 12px; }
   .calendar-record-links { gap: 8px 12px; }
+}
+
+@media (max-width: 359px) {
+  .calendar-filters { grid-template-columns: 1fr; }
 }

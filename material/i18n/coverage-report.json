@@ -1,7 +1,7 @@
 {
-  "checked": "2026-12-13T17:09:28.293Z",
+  "checked": "2026-12-13T17:41:50.374Z",
   "source": "dist/locales/source.json",
-  "totalSourceStrings": 5298,
+  "totalSourceStrings": 5311,
   "locales": {
     "en": {
       "file": "dist/locales/en.json",
@@ -558,6 +558,7 @@
         "西蒙娜",
         "锡兰·道尔科斯",
         "新安芸市",
+        "序章",
         "炎国皇帝",
         "伊莎贝尔·“达格达”·孟塔古",
         "意志",
@@ -670,7 +671,7 @@
       "summary": {
         "missing": 0,
         "invalid": 0,
-        "sameValue": 390,
+        "sameValue": 391,
         "retainedOriginalNames": 58,
         "suspiciousSameValue": 0,
         "placeholderMismatch": 0,
@@ -973,6 +974,7 @@
         "暴雨",
         "北方森林及其居民的故事。",
         "本名",
+        "本名待考",
         "鞭刃",
         "病入膏肓",
         "波卜",
@@ -1127,6 +1129,7 @@
         "空弦",
         "空想花庭",
         "苦艾",
+        "跨月蒙太奇 · 1101 年 11 月—1102 年 1 月",
         "狂奔",
         "傀影",
         "拉芙希妮·都柏林",
@@ -1328,6 +1331,7 @@
         "行箸",
         "杏仁",
         "墟",
+        "序章",
         "絮雨",
         "雪祀／部族",
         "雪雉",
@@ -1355,7 +1359,6 @@
         "依特拉",
         "意志",
         "引星棘刺",
-        "影像投影（非本人）",
         "尤里卡",
         "月禾",
         "月行水上",
@@ -1459,7 +1462,7 @@
       "summary": {
         "missing": 0,
         "invalid": 0,
-        "sameValue": 760,
+        "sameValue": 762,
         "retainedOriginalNames": 0,
         "suspiciousSameValue": 0,
         "placeholderMismatch": 0,

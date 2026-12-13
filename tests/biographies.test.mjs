@@ -63,12 +63,12 @@ test('bios preserve event changes, uncertain identities, and institutions as ins
  assert.match(text('塔露拉'),/革命结束后.*离开组织/);
  assert.match(text('冻河'),/圣骏堡革命前.*皇帝/);
  assert.match(text('伊斯拉姆·维特'),/行政顾问/);
- assert.match(text('国度'),/不对任何乌萨斯官方机构负责/);
+ assert.match(text('国度'),/以乌萨斯皇帝内卫形式现身的坍缩体，独立于乌萨斯官方机构及乌萨斯意志行动/);
  assert.match(text('虎狼丸'),/据称/);
  assert.match(text('Lancet-2'),/医疗.*|消毒/);
  assert.match(text('CONFESS-47'),/听取告解/);
  assert.match(text('娜迦'),/圣愚.*已故娜迦/);
- assert.match(text('浊心斯卡蒂'),/可能未来.*并非主线已经发生/);
+ assert.match(text('浊心斯卡蒂'),/灾难景象属于对可能未来的观察与推演，主线中的斯卡蒂仍可通过自己的意愿和行动选择道路/);
  assert.match(text('魔王'),/封存人事档案/);
  assert.match(text('天空盒'),/高登·谭农.*总长官.*探员总管/);
  for(const name of ['监正会','国民院','商业联合会','各部族雪祀'])assert.equal(resolve(name).kind,'institution',name);

@@ -1,13 +1,13 @@
 {
   "checked": "2026-12-14",
   "scope": "本项目438个干员条目；本名按已公开姓名记录，保留更名、化名及部分公开说明。",
-  "policy": "不把代号、型号或未经证实的推测直接当作本名；资料不足不等于游戏从未公开。",
+  "policy": "姓名条目采用来源中明确记录的本名，代号与型号另列；待考表示当前收录资料的核实状态。",
   "operators": {
     "char_285_medic2": {
       "realName": null,
-      "display": "作业平台（无可核实本名）",
+      "display": "作业平台条目",
       "status": "not-applicable",
-      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "note": "档案所列名称用于识别作业平台，相关型号另作设备信息记录。",
       "aliases": [],
       "sources": [
         "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
@@ -19,9 +19,9 @@
     },
     "char_286_cast3": {
       "realName": null,
-      "display": "作业平台（无可核实本名）",
+      "display": "作业平台条目",
       "status": "not-applicable",
-      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "note": "档案所列名称用于识别作业平台，相关型号另作设备信息记录。",
       "aliases": [],
       "sources": [
         "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
@@ -47,9 +47,9 @@
     },
     "char_376_therex": {
       "realName": null,
-      "display": "作业平台（无可核实本名）",
+      "display": "作业平台条目",
       "status": "not-applicable",
-      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "note": "档案所列名称用于识别作业平台，相关型号另作设备信息记录。",
       "aliases": [],
       "sources": [
         "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
@@ -61,9 +61,9 @@
     },
     "char_4000_jnight": {
       "realName": null,
-      "display": "作业平台（无可核实本名）",
+      "display": "作业平台条目",
       "status": "not-applicable",
-      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "note": "档案所列名称用于识别作业平台，相关型号另作设备信息记录。",
       "aliases": [],
       "sources": [
         "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
@@ -75,7 +75,7 @@
     },
     "char_4077_palico": {
       "realName": null,
-      "display": "多人编组（无单一本名）",
+      "display": "多人编组条目",
       "status": "not-applicable",
       "note": "该条目由学者猫、工匠猫及随从艾露猫组成。",
       "aliases": [],
@@ -104,9 +104,9 @@
     },
     "char_4093_frston": {
       "realName": null,
-      "display": "作业平台（无可核实本名）",
+      "display": "作业平台条目",
       "status": "not-applicable",
-      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "note": "档案所列名称用于识别作业平台，相关型号另作设备信息记录。",
       "aliases": [],
       "sources": [
         "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
@@ -118,9 +118,9 @@
     },
     "char_4136_phonor": {
       "realName": null,
-      "display": "作业平台（无可核实本名）",
+      "display": "作业平台条目",
       "status": "not-applicable",
-      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "note": "档案所列名称用于识别作业平台，相关型号另作设备信息记录。",
       "aliases": [],
       "sources": [
         "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
@@ -132,9 +132,9 @@
     },
     "char_4188_confes": {
       "realName": null,
-      "display": "作业平台（无可核实本名）",
+      "display": "作业平台条目",
       "status": "not-applicable",
-      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "note": "档案所列名称用于识别作业平台，相关型号另作设备信息记录。",
       "aliases": [],
       "sources": [
         "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
@@ -146,7 +146,7 @@
     },
     "char_4227_gallus": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -157,7 +157,7 @@
     },
     "char_4215_buddy": {
       "realName": null,
-      "display": "多人编组（无单一本名）",
+      "display": "多人编组条目",
       "status": "not-applicable",
       "note": "成员姓名：政宗、义经。",
       "aliases": [
@@ -174,7 +174,7 @@
     },
     "char_502_nblade": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -185,7 +185,7 @@
     },
     "char_500_noirc": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -196,7 +196,7 @@
     },
     "char_503_rang": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -207,7 +207,7 @@
     },
     "char_501_durin": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -218,7 +218,7 @@
     },
     "char_009_12fce": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -229,7 +229,7 @@
     },
     "char_123_fang": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -240,7 +240,7 @@
     },
     "char_240_wyvern": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -267,7 +267,7 @@
     },
     "char_208_melan": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -278,7 +278,7 @@
     },
     "char_281_popka": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -306,7 +306,7 @@
     },
     "char_122_beagle": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -330,7 +330,7 @@
     },
     "char_124_kroos": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -341,7 +341,7 @@
     },
     "char_211_adnach": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -352,7 +352,7 @@
     },
     "char_121_lava": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -363,7 +363,7 @@
     },
     "char_120_hibisc": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -374,7 +374,7 @@
     },
     "char_212_ansel": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -385,7 +385,7 @@
     },
     "char_210_stward": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -396,7 +396,7 @@
     },
     "char_278_orchid": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -407,7 +407,7 @@
     },
     "char_141_nights": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -434,7 +434,7 @@
     },
     "char_253_greyy": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -459,7 +459,7 @@
     },
     "char_328_cammou": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -485,7 +485,7 @@
     },
     "char_4004_pudd": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -509,7 +509,7 @@
     },
     "char_126_shotst": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -520,7 +520,7 @@
     },
     "char_190_clour": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -544,7 +544,7 @@
     },
     "char_118_yuki": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -568,7 +568,7 @@
     },
     "char_302_glaze": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -579,7 +579,7 @@
     },
     "char_366_acdrop": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -649,7 +649,7 @@
     },
     "char_290_vigna": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -660,7 +660,7 @@
     },
     "char_151_myrtle": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -671,7 +671,7 @@
     },
     "char_452_bstalk": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -700,7 +700,7 @@
     },
     "char_130_doberm": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -711,7 +711,7 @@
     },
     "char_289_gyuki": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -722,7 +722,7 @@
     },
     "char_159_peacok": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -733,7 +733,7 @@
     },
     "char_193_frostl": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -744,7 +744,7 @@
     },
     "char_127_estell": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -755,7 +755,7 @@
     },
     "char_185_frncat": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -766,7 +766,7 @@
     },
     "char_301_cutter": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -777,7 +777,7 @@
     },
     "char_337_utage": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -816,7 +816,7 @@
     },
     "char_4063_quartz": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -827,7 +827,7 @@
     },
     "char_491_humus": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -838,7 +838,7 @@
     },
     "char_445_wscoot": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -862,7 +862,7 @@
     },
     "char_272_strong": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -873,7 +873,7 @@
     },
     "char_236_rope": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -917,7 +917,7 @@
     },
     "char_187_ccheal": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -928,7 +928,7 @@
     },
     "char_298_susuro": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -955,7 +955,7 @@
     },
     "char_385_finlpp": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -966,7 +966,7 @@
     },
     "char_4041_chnut": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -993,7 +993,7 @@
     },
     "char_150_snakek": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1004,7 +1004,7 @@
     },
     "char_381_bubble": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1015,7 +1015,7 @@
     },
     "char_4130_luton": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1055,7 +1055,7 @@
     },
     "char_110_deepcl": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1082,7 +1082,7 @@
     },
     "char_258_podego": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1108,7 +1108,7 @@
     },
     "char_355_ethan": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1119,7 +1119,7 @@
     },
     "char_277_sqrrel": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1130,7 +1130,7 @@
     },
     "char_4107_vrdant": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1229,7 +1229,7 @@
     },
     "char_349_chiave": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1255,7 +1255,7 @@
     },
     "char_4023_rfalcn": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1311,7 +1311,7 @@
     },
     "char_1036_fang2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1322,7 +1322,7 @@
     },
     "char_401_elysm": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1363,7 +1363,7 @@
     },
     "char_476_blkngt": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1389,7 +1389,7 @@
     },
     "char_497_ctable": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1516,7 +1516,7 @@
     },
     "char_106_franka": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1527,7 +1527,7 @@
     },
     "char_131_flameb": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1653,7 +1653,7 @@
     },
     "char_4083_chimes": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1664,7 +1664,7 @@
     },
     "char_252_bibeak": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1703,7 +1703,7 @@
     },
     "char_356_broca": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1760,7 +1760,7 @@
     },
     "char_333_sidero": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1771,7 +1771,7 @@
     },
     "char_475_akafyu": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1782,7 +1782,7 @@
     },
     "char_1030_noirc2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1808,7 +1808,7 @@
     },
     "char_4066_highmo": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1879,7 +1879,7 @@
     },
     "char_394_hadiya": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1910,7 +1910,7 @@
     },
     "char_129_bluep": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1934,7 +1934,7 @@
     },
     "char_367_swllow": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1961,7 +1961,7 @@
     },
     "char_1021_kroos2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1987,7 +1987,7 @@
     },
     "char_219_meteo": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -1998,7 +1998,7 @@
     },
     "char_379_sesa": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2009,7 +2009,7 @@
     },
     "char_4078_bdhkgt": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2033,7 +2033,7 @@
     },
     "char_346_aosta": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2134,7 +2134,7 @@
     },
     "char_466_qanik": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2259,7 +2259,7 @@
     },
     "char_338_iris": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2300,7 +2300,7 @@
     },
     "char_1011_lava2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2311,7 +2311,7 @@
     },
     "char_489_serum": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2414,7 +2414,7 @@
     },
     "char_4081_warmy": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2425,7 +2425,7 @@
     },
     "char_4198_christ": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2436,7 +2436,7 @@
     },
     "char_4164_tecno": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2463,7 +2463,7 @@
     },
     "char_336_folivo": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2503,7 +2503,7 @@
     },
     "char_171_bldsk": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2561,7 +2561,7 @@
     },
     "char_436_whispr": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2588,7 +2588,7 @@
     },
     "char_402_tuye": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2641,7 +2641,7 @@
     },
     "char_1024_hbisc2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2670,7 +2670,7 @@
     },
     "char_4071_peper": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2712,7 +2712,7 @@
     },
     "char_4222_taraxa": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2780,7 +2780,7 @@
     },
     "char_144_red": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2806,7 +2806,7 @@
     },
     "char_214_kafka": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2817,7 +2817,7 @@
     },
     "char_455_nothin": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2843,7 +2843,7 @@
     },
     "char_107_liskam": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2869,7 +2869,7 @@
     },
     "char_201_moeshd": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2880,7 +2880,7 @@
     },
     "char_325_bison": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2891,7 +2891,7 @@
     },
     "char_163_hpsts": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2922,7 +2922,7 @@
     },
     "char_378_asbest": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2933,7 +2933,7 @@
     },
     "char_4025_aprot2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -2974,7 +2974,7 @@
     },
     "char_304_zebra": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3047,7 +3047,7 @@
     },
     "char_4148_philae": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3088,7 +3088,7 @@
     },
     "char_145_prove": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3115,7 +3115,7 @@
     },
     "char_158_milu": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3126,7 +3126,7 @@
     },
     "char_218_cuttle": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3137,7 +3137,7 @@
     },
     "char_4014_lunacu": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3164,7 +3164,7 @@
     },
     "char_4043_erato": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3175,7 +3175,7 @@
     },
     "char_4221_ju": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3186,7 +3186,7 @@
     },
     "char_1027_greyy2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3274,7 +3274,7 @@
     },
     "char_383_snsant": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3313,7 +3313,7 @@
     },
     "char_254_vodfox": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3339,7 +3339,7 @@
     },
     "char_393_toledo": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3363,7 +3363,7 @@
     },
     "char_326_glacus": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3436,7 +3436,7 @@
     },
     "char_4178_alanna": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3447,7 +3447,7 @@
     },
     "char_101_sora": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3488,7 +3488,7 @@
     },
     "char_343_tknogi": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3499,7 +3499,7 @@
     },
     "char_4019_ncdeer": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3510,7 +3510,7 @@
     },
     "char_492_quercu": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3614,7 +3614,7 @@
     },
     "char_4234_pedro": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3639,7 +3639,7 @@
     },
     "char_215_mantic": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3706,7 +3706,7 @@
     },
     "char_451_robin": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3750,7 +3750,7 @@
     },
     "char_369_bena": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3761,7 +3761,7 @@
     },
     "char_4016_kazema": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3802,7 +3802,7 @@
     },
     "char_4151_tinman": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3889,7 +3889,7 @@
     },
     "char_340_shwaz": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3916,7 +3916,7 @@
     },
     "char_1048_orchd2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -3942,7 +3942,7 @@
     },
     "char_4193_lemuen": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4120,7 +4120,7 @@
     },
     "char_362_saga": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4239,7 +4239,7 @@
     },
     "char_4087_ines": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4250,7 +4250,7 @@
     },
     "char_134_ifrit": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4277,7 +4277,7 @@
     },
     "char_213_mostma": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4316,7 +4316,7 @@
     },
     "char_4027_heyak": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4383,7 +4383,7 @@
     },
     "char_426_billro": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4486,7 +4486,7 @@
     },
     "char_4146_nymph": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4516,7 +4516,7 @@
     },
     "char_4204_mantra": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4585,7 +4585,7 @@
     },
     "char_1047_halo2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4627,7 +4627,7 @@
     },
     "char_1012_skadi2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4638,9 +4638,9 @@
     },
     "char_4134_cetsyr": {
       "realName": null,
-      "display": "影像投影（非本人）",
+      "display": "特蕾西娅的影像投影",
       "status": "not-applicable",
-      "note": "此条目为特蕾西娅留下的影像，不与特蕾西娅本人等同。",
+      "note": "此条目介绍特蕾西娅留下的影像投影，特蕾西娅的生平另见其人物条目。",
       "aliases": [],
       "sources": [
         "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
@@ -4749,7 +4749,7 @@
     },
     "char_1042_phatm2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4790,7 +4790,7 @@
     },
     "char_1029_yato2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4863,7 +4863,7 @@
     },
     "char_225_haak": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4893,7 +4893,7 @@
     },
     "char_474_glady": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4904,7 +4904,7 @@
     },
     "char_437_mizuki": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -4930,7 +4930,7 @@
     },
     "char_4246_dminon": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5194,7 +5194,7 @@
     },
     "char_136_hsguma": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5205,7 +5205,7 @@
     },
     "char_202_demkni": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5261,7 +5261,7 @@
     },
     "char_311_mudrok": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5347,7 +5347,7 @@
     },
     "char_4230_mcnist": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5391,7 +5391,7 @@
     },
     "char_1044_hsgma2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5507,7 +5507,7 @@
     },
     "char_4088_hodrer": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5518,7 +5518,7 @@
     },
     "char_4145_ulpia": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5577,7 +5577,7 @@
     },
     "char_4009_irene": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5588,7 +5588,7 @@
     },
     "char_4116_blkkgt": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5612,7 +5612,7 @@
     },
     "char_1026_gvial2": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5623,7 +5623,7 @@
     },
     "char_350_surtr": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5718,7 +5718,7 @@
     },
     "char_485_pallas": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5780,7 +5780,7 @@
     },
     "char_4010_etlchi": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5825,7 +5825,7 @@
     },
     "char_4247_oxi": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5836,7 +5836,7 @@
     },
     "char_4231_clemnt": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5894,7 +5894,7 @@
     },
     "char_283_midn": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5921,7 +5921,7 @@
     },
     "char_347_jaksel": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5947,7 +5947,7 @@
     },
     "char_220_grani": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],
@@ -5958,7 +5958,7 @@
     },
     "char_263_skadi": {
       "realName": null,
-      "display": "未公开或暂无可靠资料",
+      "display": "本名待考",
       "status": "unverified",
       "note": "",
       "aliases": [],

@@ -13,7 +13,7 @@ export function initUpdateLog(trigger, dialog) {
     if (!entries) {
       const message = document.createElement('p');
       message.setAttribute('role', 'status');
-      message.textContent = localize(failed ? '更新记录暂时无法载入。' : '正在载入更新记录…');
+      message.textContent = localize(failed ? '请重试载入更新记录。' : '正在载入更新记录…');
       content.replaceChildren(message);
       if (failed) {
         const retry = document.createElement('button');

@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-14",
-  "sourceCount": 5298,
+  "sourceCount": 5311,
   "method": "Editorial English/Japanese translations, official names and story titles aligned by stable game IDs; OpenCC s2twp for Traditional Chinese.",
   "sources": [
     "manual-bios-1.json",
@@ -17,6 +17,13 @@
     "manual-content-2.json",
     "manual-content-3.json",
     "manual-content.json",
+    "manual-copy-bios.json",
+    "manual-copy-calendar.json",
+    "manual-copy-events.json",
+    "manual-copy-geography.json",
+    "manual-copy-release.json",
+    "manual-copy-shell.json",
+    "manual-copy-story.json",
     "manual-events-enrichment-a.json",
     "manual-events-enrichment-b.json",
     "manual-events-enrichment-new.json",

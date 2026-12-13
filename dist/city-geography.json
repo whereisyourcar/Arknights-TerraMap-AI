@@ -7,11 +7,11 @@
     "width": 1200,
     "height": 504
   },
-  "policy": "大陆底图是参考2020初探相对布局的绘卷。相对方位点仅表达来源支持的区域方向，未确认位置的地点保留地区索引；所有锚点均非官方测绘坐标。",
+  "policy": "大陆绘卷参考2020初探图的相对布局。地点按资料分为相对方位与地区索引，标记用于导航和故事地点查询。",
   "limitations": [
-    "2020国家标签图并无城邦坐标，后续世界设定与初探构图可能不一致。",
-    "relative不表示坐标获官方确认；region-only的labelPoint只用于可点击目录排版。",
-    "部分镜像无新城市段落，这些条目仅做证据充分性审计，不冒充已核实其地理描述。"
+    "2020初探图用于国家相对布局参考；城市条目结合后续世界设定整理。",
+    "relative为相对方位示意；region-only的labelPoint为地区索引入口。",
+    "城市资料按来源覆盖范围分为地理描述与地点索引。"
   ],
   "cities": [
     {
@@ -19,13 +19,13 @@
       "region": "kjerag",
       "point": null,
       "accuracy": "region-only",
-      "basis": "既有资料记载谢拉格南部希瓦艾什领地；本次镜像未提供该段落，方位待原文复核。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "谢拉格希瓦艾什领地的贸易城镇。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 谢拉格",
           "url": "https://zh.moegirl.org.cn/谢拉格",
           "accessVia": "https://moegirl.icu/谢拉格",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         },
         {
           "title": "百度百科 · 谢拉格 · 地理特征",
@@ -40,13 +40,13 @@
       "region": "kjerag",
       "point": null,
       "accuracy": "region-only",
-      "basis": "宗教圣地，蔓珠院所在地；未核得地区内方位，仅以所属地区索引显示。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "宗教圣地，蔓珠院所在地。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 谢拉格",
           "url": "https://zh.moegirl.org.cn/谢拉格",
           "accessVia": "https://moegirl.icu/谢拉格",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "region-index",
@@ -60,13 +60,13 @@
       "region": "kjerag",
       "point": null,
       "accuracy": "region-only",
-      "basis": "临近喀兰圣山的冰封湖泊 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "临近喀兰圣山的冰封湖泊 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 谢拉格",
           "url": "https://zh.moegirl.org.cn/谢拉格",
           "accessVia": "https://moegirl.icu/谢拉格",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -77,13 +77,13 @@
       "region": "victoria",
       "point": null,
       "accuracy": "region-only",
-      "basis": "维多利亚首都；现有材料不足以确定其大陆图内的精确位置。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "维多利亚首都。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 维多利亚(明日方舟)",
           "url": "https://zh.moegirl.org.cn/维多利亚(明日方舟)",
           "accessVia": "https://moegirl.icu/维多利亚(明日方舟)",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "region-index",
@@ -97,13 +97,13 @@
       "region": "victoria",
       "point": null,
       "accuracy": "region-only",
-      "basis": "维多利亚塔拉地区，邻近康纳郡；相对伦蒂尼姆的罗盘方向未核实。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "维多利亚塔拉地区，邻近康纳郡。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 维多利亚(明日方舟)",
           "url": "https://zh.moegirl.org.cn/维多利亚(明日方舟)",
           "accessVia": "https://moegirl.icu/维多利亚(明日方舟)",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "region-index",
@@ -117,13 +117,13 @@
       "region": "victoria",
       "point": null,
       "accuracy": "region-only",
-      "basis": "高多汀领内沿海城市 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "高多汀领内沿海城市 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 维多利亚(明日方舟)",
           "url": "https://zh.moegirl.org.cn/维多利亚(明日方舟)",
           "accessVia": "https://moegirl.icu/维多利亚(明日方舟)",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -134,13 +134,13 @@
       "region": "victoria",
       "point": null,
       "accuracy": "region-only",
-      "basis": "维多利亚北部边境，邻近卡西米尔方向；目前仅收录目录。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "维多利亚北部边境，邻近卡西米尔方向。地点索引。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 维多利亚(明日方舟)",
           "url": "https://zh.moegirl.org.cn/维多利亚(明日方舟)",
           "accessVia": "https://moegirl.icu/维多利亚(明日方舟)",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -151,13 +151,13 @@
       "region": "victoria",
       "point": null,
       "accuracy": "region-only",
-      "basis": "塔拉王国核心；《我们明日见》 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "塔拉王国核心；《我们明日见》 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 维多利亚(明日方舟)",
           "url": "https://zh.moegirl.org.cn/维多利亚(明日方舟)",
           "accessVia": "https://moegirl.icu/维多利亚(明日方舟)",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -168,13 +168,13 @@
       "region": "ursus",
       "point": null,
       "accuracy": "region-only",
-      "basis": "乌萨斯首都；已核资料没有给出足以定位的帝国内部方位。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "乌萨斯政治中心。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 乌萨斯",
           "url": "https://zh.moegirl.org.cn/乌萨斯",
           "accessVia": "https://moegirl.icu/乌萨斯",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "region-index",
@@ -197,7 +197,7 @@
           "title": "萌娘百科 · 乌萨斯",
           "url": "https://zh.moegirl.org.cn/乌萨斯",
           "accessVia": "https://moegirl.icu/乌萨斯",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "relative-point",
@@ -212,13 +212,13 @@
       "region": "leithanien",
       "point": null,
       "accuracy": "region-only",
-      "basis": "双子女皇时代首都；未核得地区内方位，仅以所属地区索引显示。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "双子女皇时代首都。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 莱塔尼亚",
           "url": "https://zh.moegirl.org.cn/莱塔尼亚",
           "accessVia": "https://moegirl.icu/莱塔尼亚",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "region-index",
@@ -232,13 +232,13 @@
       "region": "leithanien",
       "point": null,
       "accuracy": "region-only",
-      "basis": "《尘影余音》发生地；未核得地区内方位，仅以所属地区索引显示。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "《尘影余音》发生地。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 莱塔尼亚",
           "url": "https://zh.moegirl.org.cn/莱塔尼亚",
           "accessVia": "https://moegirl.icu/莱塔尼亚",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "region-index",
@@ -252,13 +252,13 @@
       "region": "leithanien",
       "point": null,
       "accuracy": "region-only",
-      "basis": "莱塔尼亚伯爵领；不将领地名称等同固定城市坐标 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "莱塔尼亚伯爵领。地点类型：领地。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 莱塔尼亚",
           "url": "https://zh.moegirl.org.cn/莱塔尼亚",
           "accessVia": "https://moegirl.icu/莱塔尼亚",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -269,13 +269,13 @@
       "region": "kazimierz",
       "point": null,
       "accuracy": "region-only",
-      "basis": "四座移动城市组成的城市联合体；未核得地区内方位，仅以所属地区索引显示。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "四座移动城市组成的城市联合体。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 卡西米尔",
           "url": "https://zh.moegirl.org.cn/卡西米尔",
           "accessVia": "https://moegirl.icu/卡西米尔",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "region-index",
@@ -289,13 +289,13 @@
       "region": "kazimierz",
       "point": null,
       "accuracy": "region-only",
-      "basis": "《骑兵与猎人》发生地 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "《骑兵与猎人》发生地 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 卡西米尔",
           "url": "https://zh.moegirl.org.cn/卡西米尔",
           "accessVia": "https://moegirl.icu/卡西米尔",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -306,13 +306,13 @@
       "region": "kazimierz",
       "point": null,
       "accuracy": "region-only",
-      "basis": "卡西米尔与莱塔尼亚旧对峙前线；暂无足够资料定位当前城市。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "卡西米尔与莱塔尼亚旧对峙前线。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 卡西米尔",
           "url": "https://zh.moegirl.org.cn/卡西米尔",
           "accessVia": "https://moegirl.icu/卡西米尔",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -323,13 +323,13 @@
       "region": "bolivar",
       "point": null,
       "accuracy": "region-only",
-      "basis": "资料称位于玻利瓦尔、哥伦比亚与莱塔尼亚交汇区域；2020初探图无法表达这一关系，保留玻利瓦尔所属索引。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "资料记载其位于玻利瓦尔、哥伦比亚与莱塔尼亚交汇区域。地图索引：玻利瓦尔。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 玻利瓦尔",
           "url": "https://zh.moegirl.org.cn/玻利瓦尔",
           "accessVia": "https://moegirl.icu/玻利瓦尔",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "region-index",
@@ -343,13 +343,13 @@
       "region": "bolivar",
       "point": null,
       "accuracy": "region-only",
-      "basis": "辛嘉斯王朝都城 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "辛嘉斯王朝都城 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 玻利瓦尔",
           "url": "https://zh.moegirl.org.cn/玻利瓦尔",
           "accessVia": "https://moegirl.icu/玻利瓦尔",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -360,13 +360,13 @@
       "region": "bolivar",
       "point": null,
       "accuracy": "region-only",
-      "basis": "联合政府都城 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "联合政府都城 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 玻利瓦尔",
           "url": "https://zh.moegirl.org.cn/玻利瓦尔",
           "accessVia": "https://moegirl.icu/玻利瓦尔",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -377,13 +377,13 @@
       "region": "yan",
       "point": null,
       "accuracy": "region-only",
-      "basis": "炎国都城 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "炎国都城 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 炎(明日方舟)",
           "url": "https://zh.moegirl.org.cn/炎(明日方舟)",
           "accessVia": "https://moegirl.icu/炎(明日方舟)",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -403,7 +403,7 @@
           "title": "萌娘百科 · 炎(明日方舟)",
           "url": "https://zh.moegirl.org.cn/炎(明日方舟)",
           "accessVia": "https://moegirl.icu/炎(明日方舟)",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         },
         {
           "title": "百度百科 · 龙门 · 地理位置",
@@ -432,7 +432,7 @@
           "title": "萌娘百科 · 炎(明日方舟)",
           "url": "https://zh.moegirl.org.cn/炎(明日方舟)",
           "accessVia": "https://moegirl.icu/炎(明日方舟)",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "relative-point",
@@ -450,13 +450,13 @@
         242
       ],
       "accuracy": "relative",
-      "basis": "按炎国腹地描述落在地区内部；不将国名位置或现实城市当测绘坐标。",
+      "basis": "按炎国腹地的资料描述标示相对方位。",
       "sources": [
         {
           "title": "萌娘百科 · 炎(明日方舟)",
           "url": "https://zh.moegirl.org.cn/炎(明日方舟)",
           "accessVia": "https://moegirl.icu/炎(明日方舟)",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "relative-point",
@@ -471,13 +471,13 @@
       "region": "yan",
       "point": null,
       "accuracy": "region-only",
-      "basis": "江南商贸城市 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "江南商贸城市 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 炎(明日方舟)",
           "url": "https://zh.moegirl.org.cn/炎(明日方舟)",
           "accessVia": "https://moegirl.icu/炎(明日方舟)",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -488,13 +488,13 @@
       "region": "higashi",
       "point": null,
       "accuracy": "region-only",
-      "basis": "北朝首都，北院镇守锁川城 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "北朝首都，北院镇守锁川城 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 东",
           "url": "https://zh.moegirl.org.cn/东",
           "accessVia": "https://moegirl.icu/东",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -505,13 +505,13 @@
       "region": "higashi",
       "point": null,
       "accuracy": "region-only",
-      "basis": "南朝首都，南院行在御机大社 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "南朝首都，南院行在御机大社 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 东",
           "url": "https://zh.moegirl.org.cn/东",
           "accessVia": "https://moegirl.icu/东",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -522,13 +522,13 @@
       "region": "higashi",
       "point": null,
       "accuracy": "region-only",
-      "basis": "重建过的城市 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "重建过的城市 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 东",
           "url": "https://zh.moegirl.org.cn/东",
           "accessVia": "https://moegirl.icu/东",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -539,13 +539,13 @@
       "region": "higashi",
       "point": null,
       "accuracy": "region-only",
-      "basis": "苍暮山地附近聚落 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "苍暮山地附近聚落 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 东",
           "url": "https://zh.moegirl.org.cn/东",
           "accessVia": "https://moegirl.icu/东",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -556,13 +556,13 @@
       "region": "laterano",
       "point": null,
       "accuracy": "region-only",
-      "basis": "同名国家的宗教城邦；以国家地区索引收录，城市在国家内的坐标未核定。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "同名国家的宗教城邦。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 拉特兰",
           "url": "https://zh.moegirl.org.cn/拉特兰",
           "accessVia": "https://moegirl.icu/拉特兰",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "region-index",
@@ -576,13 +576,13 @@
       "region": "laterano",
       "point": null,
       "accuracy": "region-only",
-      "basis": "移动修道院；不作为永久城市坐标 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "移动修道院。定位方式：故事行程。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 拉特兰",
           "url": "https://zh.moegirl.org.cn/拉特兰",
           "accessVia": "https://moegirl.icu/拉特兰",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -593,13 +593,13 @@
       "region": "iberia",
       "point": null,
       "accuracy": "region-only",
-      "basis": "伊比利亚旧王城；大静谧后失去联系，精确位置未核定 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "伊比利亚旧王城；大静谧后失去联系。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 伊比利亚",
           "url": "https://zh.moegirl.org.cn/伊比利亚",
           "accessVia": "https://moegirl.icu/伊比利亚",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -610,13 +610,13 @@
       "region": "iberia",
       "point": null,
       "accuracy": "region-only",
-      "basis": "大静谧后政治中心 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "大静谧后政治中心 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 伊比利亚",
           "url": "https://zh.moegirl.org.cn/伊比利亚",
           "accessVia": "https://moegirl.icu/伊比利亚",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -630,13 +630,13 @@
         494
       ],
       "accuracy": "relative",
-      "basis": "以伊比利亚沿海带为示意，圆点不是已核定的村镇坐标。",
+      "basis": "按伊比利亚沿海带标示相对方位。",
       "sources": [
         {
           "title": "萌娘百科 · 伊比利亚",
           "url": "https://zh.moegirl.org.cn/伊比利亚",
           "accessVia": "https://moegirl.icu/伊比利亚",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "relative-point",
@@ -651,13 +651,13 @@
       "region": "iberia",
       "point": null,
       "accuracy": "region-only",
-      "basis": "伊比利亚沿海城市；具体海岸段未确认。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "伊比利亚沿海城市。定位精度：沿海带。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 伊比利亚",
           "url": "https://zh.moegirl.org.cn/伊比利亚",
           "accessVia": "https://moegirl.icu/伊比利亚",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -668,13 +668,13 @@
       "region": "iberia",
       "point": null,
       "accuracy": "region-only",
-      "basis": "伊比利亚曾经沿海的聚落、邻近苍白海盐漠；具体位置未确认。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "伊比利亚曾经沿海的聚落，邻近苍白海盐漠。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 伊比利亚",
           "url": "https://zh.moegirl.org.cn/伊比利亚",
           "accessVia": "https://moegirl.icu/伊比利亚",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -685,13 +685,13 @@
       "region": "aegir",
       "point": null,
       "accuracy": "region-only",
-      "basis": "海底城市；《生路》主要发生地 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "海底城市；《生路》主要发生地 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 阿戈尔",
           "url": "https://zh.moegirl.org.cn/阿戈尔",
           "accessVia": "https://moegirl.icu/阿戈尔",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         },
         {
           "title": "BWIKI · 生路",
@@ -706,13 +706,13 @@
       "region": "aegir",
       "point": null,
       "accuracy": "region-only",
-      "basis": "被火山灾害毁坏的历史城市 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "被火山灾害毁坏的历史城市 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 阿戈尔",
           "url": "https://zh.moegirl.org.cn/阿戈尔",
           "accessVia": "https://moegirl.icu/阿戈尔",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -723,13 +723,13 @@
       "region": "durin",
       "point": null,
       "accuracy": "region-only",
-      "basis": "旧城位于阿卡胡拉地下，居民后撤至地表；不在海上另造一个杜林城市点。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "旧城位于阿卡胡拉地下，居民后撤至地表。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 杜林(国家)",
           "url": "https://zh.moegirl.org.cn/杜林(国家)",
           "accessVia": "https://moegirl.icu/杜林(国家)",
-          "accessNote": "本次公开镜像未取得可复核全文；沿用既有来源条目，仅保留地区目录，不支持坐标确认。"
+          "accessNote": "资料依据：既有来源条目。定位精度：地区索引。"
         }
       ],
       "display": "directory",
@@ -740,13 +740,13 @@
       "region": "rim",
       "point": null,
       "accuracy": "region-only",
-      "basis": "雷姆必拓城市 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "雷姆必拓城市 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 雷姆必拓",
           "url": "https://zh.moegirl.org.cn/雷姆必拓",
           "accessVia": "https://moegirl.icu/雷姆必拓",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -757,13 +757,13 @@
       "region": "rim",
       "point": null,
       "accuracy": "region-only",
-      "basis": "既有资料称雷姆必拓南方矿业城市；本次未取得可复核定位原文，仅保留地区索引。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "雷姆必拓矿业城市。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 雷姆必拓",
           "url": "https://zh.moegirl.org.cn/雷姆必拓",
           "accessVia": "https://moegirl.icu/雷姆必拓",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -774,13 +774,13 @@
       "region": "rim",
       "point": null,
       "accuracy": "region-only",
-      "basis": "雷姆必拓山谷；长期天灾笼罩，不作为居民聚落 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "雷姆必拓山谷，长期受天灾影响。地点类型：山谷。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 雷姆必拓",
           "url": "https://zh.moegirl.org.cn/雷姆必拓",
           "accessVia": "https://moegirl.icu/雷姆必拓",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -791,7 +791,7 @@
       "region": "sami",
       "point": null,
       "accuracy": "region-only",
-      "basis": "萨米与乌萨斯交界、近冰原的部族故地；不是固定城市。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "萨米与乌萨斯交界、近冰原的部族故地。 定位方式：地区索引。",
       "sources": [
         {
           "title": "BWIKI · 寒檀 · 档案资料三",
@@ -811,13 +811,13 @@
       "region": "sargon",
       "point": null,
       "accuracy": "region-only",
-      "basis": "帝国王权中心 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "帝国王权中心 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 萨尔贡",
           "url": "https://zh.moegirl.org.cn/萨尔贡",
           "accessVia": "https://moegirl.icu/萨尔贡",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -837,7 +837,7 @@
           "title": "萌娘百科 · 萨尔贡",
           "url": "https://zh.moegirl.org.cn/萨尔贡",
           "accessVia": "https://moegirl.icu/萨尔贡",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "relative-point",
@@ -852,13 +852,13 @@
       "region": "siracusa",
       "point": null,
       "accuracy": "region-only",
-      "basis": "政治中心 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "政治中心 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 叙拉古",
           "url": "https://zh.moegirl.org.cn/叙拉古",
           "accessVia": "https://moegirl.icu/叙拉古",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -869,13 +869,13 @@
       "region": "siracusa",
       "point": null,
       "accuracy": "region-only",
-      "basis": "《叙拉古人》发生城市；未核得地区内方位，仅以所属地区索引显示。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "《叙拉古人》发生城市。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 叙拉古",
           "url": "https://zh.moegirl.org.cn/叙拉古",
           "accessVia": "https://moegirl.icu/叙拉古",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "region-index",
@@ -889,13 +889,13 @@
       "region": "siracusa",
       "point": null,
       "accuracy": "region-only",
-      "basis": "新建城市，承接改革故事 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "新建城市，承接改革故事 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 叙拉古",
           "url": "https://zh.moegirl.org.cn/叙拉古",
           "accessVia": "https://moegirl.icu/叙拉古",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",
@@ -906,13 +906,13 @@
       "region": "minos",
       "point": null,
       "accuracy": "region-only",
-      "basis": "主要城邦与首都 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "主要城邦与首都 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 米诺斯(明日方舟)",
           "url": "https://zh.moegirl.org.cn/米诺斯(明日方舟)",
           "accessVia": "https://moegirl.icu/米诺斯(明日方舟)",
-          "accessNote": "本次公开镜像未取得可复核全文；沿用既有来源条目，仅保留地区目录，不支持坐标确认。"
+          "accessNote": "资料依据：既有来源条目。定位精度：地区索引。"
         },
         {
           "title": "BWIKI · 雅赛努斯复仇记",
@@ -927,13 +927,13 @@
       "region": "kazdel",
       "point": null,
       "accuracy": "region-only",
-      "basis": "重建城市与地区同名；位置和形态随历史改变；未核得地区内方位，仅以所属地区索引显示。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "重建城市与地区同名；位置和形态随历史改变。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 卡兹戴尔",
           "url": "https://zh.moegirl.org.cn/卡兹戴尔",
           "accessVia": "https://moegirl.icu/卡兹戴尔",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "region-index",
@@ -947,7 +947,7 @@
       "region": "columbia",
       "point": null,
       "accuracy": "region-only",
-      "basis": "科研中心；《孤星》发生地；未核得地区内方位，仅以所属地区索引显示。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "科研中心；《孤星》发生地。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "title": "游戏剧情 · 孤星",
@@ -977,13 +977,13 @@
         358
       ],
       "accuracy": "relative",
-      "basis": "原点755,464在伊比利亚东南，方向相反；移至西北。2020绘卷未绘出旧城海湾，不代表精确海岸点。",
+      "basis": "按旧汐斯塔位于伊比利亚西北的资料标示相对方位。",
       "sources": [
         {
           "title": "萌娘百科 · 汐斯塔",
           "url": "https://zh.moegirl.org.cn/汐斯塔",
           "accessVia": "https://moegirl.icu/汐斯塔",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         },
         {
           "title": "萌娘百科 · 伊比利亚 · 简介",
@@ -1004,7 +1004,7 @@
       "region": "ursus",
       "point": null,
       "accuracy": "region-only",
-      "basis": "乌萨斯境内，第十七章保密行政区；城区情节不能推导大陆经纬位置。 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "乌萨斯境内，第十七章的保密行政区。定位精度：地区。 定位方式：地区索引。",
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_17-15_beg.txt",
@@ -1030,13 +1030,13 @@
       "region": "sargon",
       "point": null,
       "accuracy": "region-only",
-      "basis": "萨尔贡沁礁地区；黑市与已被沙海吞没的旧城须作区分 地区索引标签位置属于排版，不构成城市定位证据。",
+      "basis": "萨尔贡沁礁地区，包括黑市与被沙海吞没的旧城。 定位方式：地区索引。",
       "sources": [
         {
           "title": "萌娘百科 · 萨尔贡",
           "url": "https://zh.moegirl.org.cn/萨尔贡",
           "accessVia": "https://moegirl.icu/萨尔贡",
-          "accessNote": "本次通过公开镜像复核；镜像可能滞后，未据此声称官方坐标。"
+          "accessNote": "资料读取方式：公开镜像。地图定位精度以各地点标签为准。"
         }
       ],
       "display": "directory",

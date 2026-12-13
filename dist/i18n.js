@@ -55,10 +55,10 @@ export function searchable(value,query){
  return values.some(v=>[String(v??''),localize(v)].some(text=>text.normalize('NFKC').toLocaleLowerCase(locale).includes(normalized)));
 }
 const notices={
- 'zh-CN':{label:'语言',failed:'语言文件加载失败，请重试。',missing:'部分文字缺少翻译，已保留原文。',loading:'正在切换语言…'},
- 'zh-TW':{label:'語言',failed:'語言檔案載入失敗，請重試。',missing:'部分文字缺少翻譯，已保留原文。',loading:'正在切換語言…'},
- en:{label:'Language',failed:'The language file could not be loaded. Please retry.',missing:'Some text has no translation and is shown in the original language.',loading:'Changing language…'},
- ja:{label:'言語',failed:'言語ファイルを読み込めませんでした。もう一度お試しください。',missing:'一部の文章に翻訳がないため、原文を表示しています。',loading:'言語を切り替えています…'}
+ 'zh-CN':{label:'语言',failed:'请重新选择语言。',missing:'部分内容以原文显示。',loading:'正在切换语言…'},
+ 'zh-TW':{label:'語言',failed:'請重新選擇語言。',missing:'部分內容以原文顯示。',loading:'正在切換語言…'},
+ en:{label:'Language',failed:'Please select the language again.',missing:'Some content appears in the original language.',loading:'Changing language…'},
+ ja:{label:'言語',failed:'言語を選び直してください。',missing:'一部の内容は原文で掲載しています。',loading:'言語を切り替えています…'}
 };
 export function initI18n({root=document.documentElement,select=document.querySelector('#language-select'),status=document.querySelector('#language-status'),fetcher=fetch}={}){
  if(instance)return instance;

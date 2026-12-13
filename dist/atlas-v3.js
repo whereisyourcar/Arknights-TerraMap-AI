@@ -1,5 +1,5 @@
 import {regionPoint as officialPoint,baseMaps as originals} from './atlas.js';
-export const baseMaps={painted:{label:'地理绘卷',path:'assets/terra-painted-v3.png',source:'art-provenance.json',caption:'依《初探泰拉》相对布局绘制 · 非官方地理示意',x:0,y:90,width:1200,height:504},nations:{...originals.nations,label:'初探原图',y:90},terra:{...originals.terra,label:'三探原图'}};
+export const baseMaps={painted:{label:'地理绘卷',path:'assets/terra-painted-v3.png',source:'art-provenance.json',caption:'据《初探泰拉》区域布局绘制的同好图集',x:0,y:90,width:1200,height:504},nations:{...originals.nations,label:'初探原图',y:90},terra:{...originals.terra,label:'三探原图'}};
 export const regionPoint=id=>{const p=officialPoint(id);return p?[p[0],p[1]-50]:null;};
 // Compatibility list: only sourced relative-region anchors. See city-geography.json for uncertainty and index labels.
 export const citySeeds=[

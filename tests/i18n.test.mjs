@@ -63,7 +63,7 @@ test('all story-node faction labels and trace descriptions localize without miss
   for(const chapter of spatial.chapters)for(const node of chapter.nodes)for(const placement of node.placements){
    const place=chapter.places.find(p=>p.id===placement.locationId);
    t(`${placement.name} · ${place.label} · ${relations[placement.relation]}`);
-   for(const name of placement.characters.length?placement.characters:[placement.name])t(name+'的剧情出现顺序；不代表道路或确切移动时刻');
+   for(const name of placement.characters.length?placement.characters:[placement.name])t(name+'的剧情出场顺序 · 阅读连线');
   }
   assert.deepEqual([...new Set(missing)],[],`${locale}: dynamic story text`);
  }

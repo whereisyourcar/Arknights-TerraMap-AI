@@ -60,6 +60,7 @@ const pick=(object,keys)=>Object.fromEntries(keys.filter(k=>object?.[k]!==undefi
 function visibleData(filename,data){
  if(/^terra-calendar-(early|late)\.json$/.test(filename))return data.map(row=>({...pick(row,['title','summary','arc','sources']),label:row.date.season}));
  if(filename==='activity-calendar.json')return data.map(row=>pick(row,['title','kind','sources']));
+ if(filename==='main-story-releases.json')return data.map(row=>pick(row,['summary','sources']));
  if(filename==='activity-calendar-meta.json')return pick(data,['note','sources']);
  if(filename==='story-activity-dates.json')return data.map(row=>({...pick(row,['summary','sources']),label:row.date?.season}));
  if(filename==='faction-offices.json')return Object.values(data.entries).map(entry=>({
@@ -87,7 +88,7 @@ for(const filename of fs.readdirSync(dist)){
  else if(filename.endsWith('.json')&&!['assets.json','portrait-aliases.json','art-provenance.json'].includes(filename))jsonWalk(visibleData(filename,JSON.parse(fs.readFileSync(full,'utf8'))),filename);
 }
 // These format templates are generated from composited text nodes and labels.
-const templates=['第{0}章 {1}','第{0}章 · {1}','{0} 条档案','{0} 位干员','{0} 个干员条目','{0} 条','{0} 个故事','访客 {0} · 访问 {1}','阅读{0}的站内介绍','{0}：打开地区档案','{0}：查看{1}资料','{0}游戏头像','{0}官方立绘','{0}图片暂不可用','{0}肖像仍待核对','查看{0}出身的干员','查看{0}干员','查看{0}地区档案','◉ {0} · 查看地图','《{0}》版本收录','截至《{0}》','国服档案核对：{0} · 截至《{1}》','{0} 国服快照。','{0}月{1}日','打开{0}档案','打开{0}独立档案','正在定位 · {0} {1}','定位 {0}','CITY ARCHIVE / {0}档案','{0} · 治理与地方势力','来源 {0}','{0} · 来源 {1} ↗'];
+const templates=['第{0}章 {1}','第{0}章 · {1}','{0} 条档案','{0} 位干员','{0} 个干员条目','{0} 条','{0} 个故事','访客 {0} · 访问 {1}','阅读{0}的站内介绍','{0}：打开地区档案','{0}：查看{1}资料','{0}游戏头像','{0}官方立绘','{0}图像载入提示','{0}人物档案','查看{0}出身的干员','查看{0}干员','查看{0}地区档案','◉ {0} · 查看地图','《{0}》版本收录','截至《{0}》','国服档案核对：{0} · 截至《{1}》','{0} 国服快照。','{0}月{1}日','打开{0}档案','打开{0}独立档案','正在定位 · {0} {1}','定位 {0}','CITY ARCHIVE / {0}档案','{0} · 治理与地方势力','来源 {0}','{0} · 来源 {1} ↗'];
 templates.forEach(x=>add(x,'runtime-templates'));
 const corrections=path.join(dist,'locales/manual-corrections.json');
 if(fs.existsSync(corrections))Object.keys(JSON.parse(fs.readFileSync(corrections,'utf8')).en||{}).forEach(x=>add(x,'browser-runtime-review',true));

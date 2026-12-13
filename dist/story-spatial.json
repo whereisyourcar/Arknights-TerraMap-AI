@@ -4,7 +4,7 @@
   "policy": {
     "position": "地点及场景关系依据游戏原文；坐标为自绘阅读拓扑。",
     "movement": "只有同时满足同一 key、相邻节点均为 present、并提供 movement 证据的节点才能画路线；其它转移仅为阅读节点切换。",
-    "coverage": "覆盖当前 18 章 72 个已整理关键节点；并非全关卡全剧情所有角色位置。"
+    "coverage": "收录范围：18 章、72 个关键节点中的代表人物位置。"
   },
   "chapters": [
     {
@@ -12,8 +12,8 @@
       "title": "黑暗时代·上",
       "setting": "切尔诺伯格",
       "layoutKind": "city",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c0-p0",
@@ -22,7 +22,7 @@
           "y": 240,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_00-01_beg.txt",
@@ -38,7 +38,7 @@
           "y": 220,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_00-01_beg.txt",
@@ -54,7 +54,7 @@
           "y": 210,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_00-01_beg.txt",
@@ -70,7 +70,7 @@
           "y": 430,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_00-04_beg.txt",
@@ -86,7 +86,7 @@
           "y": 390,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_00-04_beg.txt",
@@ -102,7 +102,7 @@
           "y": 540,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_00-11_end.txt",
@@ -118,7 +118,7 @@
           "y": 520,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_00-11_end.txt",
@@ -299,7 +299,7 @@
                 "浮士德"
               ],
               "locationId": "c0-p6",
-              "sourceLocation": "追击方视角；不与罗德岛同处",
+              "sourceLocation": "追击方视角 · 独立场景",
               "relation": "present",
               "note": "剧情所在场景；图标位置为阅读示意。",
               "sources": [
@@ -343,8 +343,8 @@
       "title": "黑暗时代·下",
       "setting": "切尔诺伯格",
       "layoutKind": "city",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c1-p0",
@@ -353,7 +353,7 @@
           "y": 240,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_01-03_beg.txt",
@@ -369,7 +369,7 @@
           "y": 200,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_01-03_beg.txt",
@@ -385,7 +385,7 @@
           "y": 390,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_01-07_beg.txt",
@@ -401,7 +401,7 @@
           "y": 400,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_01-08_beg.txt",
@@ -417,7 +417,7 @@
           "y": 540,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_01-08_beg.txt",
@@ -643,8 +643,8 @@
       "title": "异卵同生",
       "setting": "龙门",
       "layoutKind": "city",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c2-p0",
@@ -653,7 +653,7 @@
           "y": 280,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_02-03_beg.txt",
@@ -669,7 +669,7 @@
           "y": 500,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_02-03_beg.txt",
@@ -685,7 +685,7 @@
           "y": 240,
           "kind": "landmark",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_02-08_beg.txt",
@@ -701,7 +701,7 @@
           "y": 260,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_02-08_beg.txt",
@@ -717,7 +717,7 @@
           "y": 500,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_02-10_beg.txt",
@@ -733,7 +733,7 @@
           "y": 500,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_02-10_beg.txt",
@@ -982,8 +982,8 @@
       "title": "二次呼吸",
       "setting": "龙门及外围",
       "layoutKind": "wilderness",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c3-p0",
@@ -992,7 +992,7 @@
           "y": 240,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_03-01_beg.txt",
@@ -1008,7 +1008,7 @@
           "y": 250,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_03-01_beg.txt",
@@ -1024,7 +1024,7 @@
           "y": 220,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_03-01_beg.txt",
@@ -1040,7 +1040,7 @@
           "y": 470,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_03-04_beg.txt",
@@ -1056,7 +1056,7 @@
           "y": 400,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_03-04_beg.txt",
@@ -1072,7 +1072,7 @@
           "y": 540,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_03-08_beg.txt",
@@ -1343,8 +1343,8 @@
       "title": "急性衰竭",
       "setting": "罗德岛／切尔诺伯格废城",
       "layoutKind": "city",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c4-p0",
@@ -1353,7 +1353,7 @@
           "y": 230,
           "kind": "ship",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_04-01_beg.txt",
@@ -1369,12 +1369,12 @@
           "y": 240,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_04-06_beg.txt",
               "title": "游戏剧情原文 · 04-06_beg",
-              "evidence": "阿米娅明确区分了分城移动与天灾发生的先后；不能写成受灾废城随后长途移动。"
+              "evidence": "阿米娅说明分城先移动，随后遭遇天灾。"
             }
           ]
         },
@@ -1385,12 +1385,12 @@
           "y": 270,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_04-06_beg.txt",
               "title": "游戏剧情原文 · 04-06_beg",
-              "evidence": "阿米娅明确区分了分城移动与天灾发生的先后；不能写成受灾废城随后长途移动。"
+              "evidence": "阿米娅说明分城先移动，随后遭遇天灾。"
             }
           ]
         },
@@ -1401,7 +1401,7 @@
           "y": 490,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_04-10_beg.txt",
@@ -1417,7 +1417,7 @@
           "y": 510,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_04-10_beg.txt",
@@ -1489,7 +1489,7 @@
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_04-06_beg.txt",
                   "title": "游戏剧情原文 · 04-06_beg",
-                  "evidence": "阿米娅明确区分了分城移动与天灾发生的先后；不能写成受灾废城随后长途移动。"
+                  "evidence": "阿米娅说明分城先移动，随后遭遇天灾。"
                 }
               ]
             },
@@ -1511,7 +1511,7 @@
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_04-06_beg.txt",
                   "title": "游戏剧情原文 · 04-06_beg",
-                  "evidence": "阿米娅明确区分了分城移动与天灾发生的先后；不能写成受灾废城随后长途移动。"
+                  "evidence": "阿米娅说明分城先移动，随后遭遇天灾。"
                 }
               ]
             },
@@ -1530,7 +1530,7 @@
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_04-06_beg.txt",
                   "title": "游戏剧情原文 · 04-06_beg",
-                  "evidence": "阿米娅明确区分了分城移动与天灾发生的先后；不能写成受灾废城随后长途移动。"
+                  "evidence": "阿米娅说明分城先移动，随后遭遇天灾。"
                 }
               ]
             }
@@ -1539,7 +1539,7 @@
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_04-06_beg.txt",
               "title": "游戏剧情原文 · 04-06_beg",
-              "evidence": "阿米娅明确区分了分城移动与天灾发生的先后；不能写成受灾废城随后长途移动。"
+              "evidence": "阿米娅说明分城先移动，随后遭遇天灾。"
             }
           ]
         },
@@ -1632,7 +1632,7 @@
         {
           "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_04-06_beg.txt",
           "title": "游戏剧情原文 · 04-06_beg",
-          "evidence": "阿米娅明确区分了分城移动与天灾发生的先后；不能写成受灾废城随后长途移动。"
+          "evidence": "阿米娅说明分城先移动，随后遭遇天灾。"
         },
         {
           "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_04-10_beg.txt",
@@ -1646,8 +1646,8 @@
       "title": "靶向药物",
       "setting": "龙门",
       "layoutKind": "city",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c5-p0",
@@ -1656,7 +1656,7 @@
           "y": 230,
           "kind": "ship",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_05-01_beg.txt",
@@ -1672,7 +1672,7 @@
           "y": 490,
           "kind": "wilderness",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_05-01_beg.txt",
@@ -1688,7 +1688,7 @@
           "y": 220,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_05-06_beg.txt",
@@ -1704,7 +1704,7 @@
           "y": 470,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_05-06_beg.txt",
@@ -1720,7 +1720,7 @@
           "y": 260,
           "kind": "landmark",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_05-10_beg.txt",
@@ -1736,7 +1736,7 @@
           "y": 510,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_05-10_beg.txt",
@@ -1964,8 +1964,8 @@
       "title": "局部坏死",
       "setting": "龙门／切尔诺伯格废城（插叙）",
       "layoutKind": "city",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c6-p0",
@@ -1974,7 +1974,7 @@
           "y": 240,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_06-01_beg.txt",
@@ -1990,7 +1990,7 @@
           "y": 210,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_06-01_beg.txt",
@@ -2006,7 +2006,7 @@
           "y": 500,
           "kind": "memory",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_06-07_beg.txt",
@@ -2027,7 +2027,7 @@
           "y": 500,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_06-15_end.txt",
@@ -2115,7 +2115,7 @@
               "locationId": "c6-p2",
               "sourceLocation": "废城坍塌区域",
               "relation": "memory",
-              "note": "回忆／插叙，不能与当下场景连接为物理行军线。",
+              "note": "回忆／插叙分区 · 独立时间线",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_06-07_beg.txt",
@@ -2141,7 +2141,7 @@
               "locationId": "c6-p2",
               "sourceLocation": "废城坍塌区域",
               "relation": "memory",
-              "note": "回忆／插叙，不能与当下场景连接为物理行军线。",
+              "note": "回忆／插叙分区 · 独立时间线",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_06-07_beg.txt",
@@ -2256,8 +2256,8 @@
       "title": "苦难摇篮",
       "setting": "龙门 → 切尔诺伯格核心城",
       "layoutKind": "city",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c7-p0",
@@ -2266,12 +2266,12 @@
           "y": 220,
           "kind": "landmark",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_07-01.txt",
               "title": "游戏剧情原文 · 7-1 幕间",
-              "evidence": "W 明言不能进入指挥塔顶部，要求塔露拉下楼见面；随后剑伤与爆炸对话。"
+              "evidence": "W 在指挥塔顶部的入口受阻，要求塔露拉下楼见面；随后谈及剑伤与爆炸。"
             }
           ]
         },
@@ -2282,7 +2282,7 @@
           "y": 220,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_07-02_beg.txt",
@@ -2298,7 +2298,7 @@
           "y": 480,
           "kind": "ship",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_07-02_beg.txt",
@@ -2314,7 +2314,7 @@
           "y": 470,
           "kind": "landmark",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_07-07_end.txt",
@@ -2330,7 +2330,7 @@
           "y": 490,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_07-16_beg.txt",
@@ -2346,7 +2346,7 @@
           "y": 220,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_07-16_beg.txt",
@@ -2380,7 +2380,7 @@
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_07-01.txt",
                   "title": "游戏剧情原文 · 7-1 幕间",
-                  "evidence": "W 明言不能进入指挥塔顶部，要求塔露拉下楼见面；随后剑伤与爆炸对话。"
+                  "evidence": "W 在指挥塔顶部的入口受阻，要求塔露拉下楼见面；随后谈及剑伤与爆炸。"
                 }
               ]
             },
@@ -2401,7 +2401,7 @@
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_07-01.txt",
                   "title": "游戏剧情原文 · 7-1 幕间",
-                  "evidence": "W 明言不能进入指挥塔顶部，要求塔露拉下楼见面；随后剑伤与爆炸对话。"
+                  "evidence": "W 在指挥塔顶部的入口受阻，要求塔露拉下楼见面；随后谈及剑伤与爆炸。"
                 }
               ]
             }
@@ -2410,7 +2410,7 @@
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_07-01.txt",
               "title": "游戏剧情原文 · 7-1 幕间",
-              "evidence": "W 明言不能进入指挥塔顶部，要求塔露拉下楼见面；随后剑伤与爆炸对话。"
+              "evidence": "W 在指挥塔顶部的入口受阻，要求塔露拉下楼见面；随后谈及剑伤与爆炸。"
             }
           ]
         },
@@ -2433,7 +2433,7 @@
               "locationId": "c7-p1",
               "sourceLocation": "龙门街头",
               "relation": "present",
-              "note": "剧情所在场景；图标位置为阅读示意。龙门街头与罗德岛舷侧为并行场景，不能解释为相邻街区。",
+              "note": "剧情场景 · 阅读布局。龙门街头与罗德岛舷侧分别展示为并行场景。",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_07-02_beg.txt",
@@ -2455,7 +2455,7 @@
               "locationId": "c7-p2",
               "sourceLocation": "罗德岛舷侧",
               "relation": "present",
-              "note": "剧情所在场景；图标位置为阅读示意。龙门街头与罗德岛舷侧为并行场景，不能解释为相邻街区。",
+              "note": "剧情场景 · 阅读布局。龙门街头与罗德岛舷侧分别展示为并行场景。",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_07-02_beg.txt",
@@ -2635,7 +2635,7 @@
         {
           "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_07-01.txt",
           "title": "游戏剧情原文 · 7-1 幕间",
-          "evidence": "W 明言不能进入指挥塔顶部，要求塔露拉下楼见面；随后剑伤与爆炸对话。"
+          "evidence": "W 在指挥塔顶部的入口受阻，要求塔露拉下楼见面；随后谈及剑伤与爆炸。"
         },
         {
           "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_07-02_beg.txt",
@@ -2659,8 +2659,8 @@
       "title": "怒号光明",
       "setting": "乌萨斯冻原（回忆）／切尔诺伯格核心城",
       "layoutKind": "narrative",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c8-p0",
@@ -2669,7 +2669,7 @@
           "y": 290,
           "kind": "memory",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_08-01_beg.txt",
@@ -2685,7 +2685,7 @@
           "y": 530,
           "kind": "memory",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_08-01_beg.txt",
@@ -2701,7 +2701,7 @@
           "y": 260,
           "kind": "landmark",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_08-14_beg.txt",
@@ -2717,7 +2717,7 @@
           "y": 490,
           "kind": "landmark",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_08-17_beg.txt",
@@ -2746,7 +2746,7 @@
               "locationId": "c8-p0",
               "sourceLocation": "冻原村落",
               "relation": "memory",
-              "note": "回忆／插叙，不能与当下场景连接为物理行军线。",
+              "note": "回忆／插叙分区 · 独立时间线",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_08-01_beg.txt",
@@ -2765,7 +2765,7 @@
               "locationId": "c8-p1",
               "sourceLocation": "村落盘查处",
               "relation": "memory",
-              "note": "回忆／插叙，不能与当下场景连接为物理行军线。",
+              "note": "回忆／插叙分区 · 独立时间线",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_08-01_beg.txt",
@@ -2943,8 +2943,8 @@
       "title": "风暴瞭望",
       "setting": "维多利亚·小丘郡",
       "layoutKind": "city",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c9-p0",
@@ -2953,7 +2953,7 @@
           "y": 280,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-01_beg.txt",
@@ -2971,7 +2971,7 @@
           "y": 520,
           "kind": "wilderness",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-01_beg.txt",
@@ -2989,7 +2989,7 @@
           "y": 200,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-05_beg.txt",
@@ -3007,7 +3007,7 @@
           "y": 390,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-10_beg.txt",
@@ -3025,7 +3025,7 @@
           "y": 240,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-10_beg.txt",
@@ -3050,7 +3050,7 @@
           "y": 540,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-12_beg.txt",
@@ -3068,7 +3068,7 @@
           "y": 520,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-17_end.txt",
@@ -3086,7 +3086,7 @@
           "y": 400,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-17_end.txt",
@@ -3104,7 +3104,7 @@
           "y": 470,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "9-12 后半段切换街道废墟背景，简妮与志愿者救助伤员，随后深池士兵到场；未给出与空屋的方位。",
+          "basis": "9-12 后半段切换至街道废墟：简妮与志愿者救助伤员，随后深池士兵到场。与空屋的相对方位：待定。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-12_beg.txt",
@@ -3158,7 +3158,7 @@
               "locationId": "c9-p0",
               "sourceLocation": "小丘郡城区（收到城郊通信）",
               "relation": "present",
-              "note": "剧情所在场景；图标位置为阅读示意。号角在城区收听；三角铁在城郊发报，两组并非同处。",
+              "note": "号角在城区收听，三角铁在城郊发报。图标分别标出两处剧情场景。",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-01_beg.txt",
@@ -3181,7 +3181,7 @@
               "locationId": "c9-p1",
               "sourceLocation": "小丘郡城郊",
               "relation": "present",
-              "note": "剧情所在场景；图标位置为阅读示意。号角在城区收听；三角铁在城郊发报，两组并非同处。",
+              "note": "号角在城区收听，三角铁在城郊发报。图标分别标出两处剧情场景。",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-01_beg.txt",
@@ -3371,12 +3371,12 @@
               "locationId": "c9-p5",
               "sourceLocation": "第十区附近空屋",
               "relation": "present",
-              "note": "Outcast 在第十区空屋救治伤者；简妮所在街道是另一场景，不能合并定位。",
+              "note": "Outcast 在第十区空屋救治伤者；简妮位于另一处街道场景。",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-12_beg.txt",
                   "title": "《明日方舟》游戏剧情脚本 09-12",
-                  "evidence": "重读原文：开场字幕为第十区附近空屋，Outcast 在此救治伤者；后半切换街道废墟背景，简妮与志愿者协助伤员并与深池士兵对峙，不能将两组人物归到同一空屋。",
+                  "evidence": "开场位于第十区附近空屋，Outcast 在此救治伤者；后半转至街道废墟，简妮与志愿者协助伤员并与深池士兵对峙。",
                   "type": "游戏原文（第三方托管）",
                   "checkedAt": "2026-09-16"
                 }
@@ -3392,12 +3392,12 @@
               "locationId": "c9-p8",
               "sourceLocation": "空屋周边",
               "relation": "present",
-              "note": "按 9-12 后半场景标示与简妮对峙的深池士兵；不将所有深池人员归入 Outcast 空屋。",
+              "note": "深池士兵位于 9-12 后半段的街道场景，与简妮对峙。",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-12_beg.txt",
                   "title": "《明日方舟》游戏剧情脚本 09-12",
-                  "evidence": "重读原文：开场字幕为第十区附近空屋，Outcast 在此救治伤者；后半切换街道废墟背景，简妮与志愿者协助伤员并与深池士兵对峙，不能将两组人物归到同一空屋。",
+                  "evidence": "开场位于第十区附近空屋，Outcast 在此救治伤者；后半转至街道废墟，简妮与志愿者协助伤员并与深池士兵对峙。",
                   "type": "游戏原文（第三方托管）",
                   "checkedAt": "2026-09-16"
                 }
@@ -3420,7 +3420,7 @@
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-12_beg.txt",
                   "title": "《明日方舟》游戏剧情脚本 09-12",
-                  "evidence": "重读原文：开场字幕为第十区附近空屋，Outcast 在此救治伤者；后半切换街道废墟背景，简妮与志愿者协助伤员并与深池士兵对峙，不能将两组人物归到同一空屋。",
+                  "evidence": "开场位于第十区附近空屋，Outcast 在此救治伤者；后半转至街道废墟，简妮与志愿者协助伤员并与深池士兵对峙。",
                   "type": "游戏原文（第三方托管）",
                   "checkedAt": "2026-09-16"
                 }
@@ -3431,7 +3431,7 @@
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_09-12_beg.txt",
               "title": "《明日方舟》游戏剧情脚本 09-12",
-              "evidence": "重读原文：开场字幕为第十区附近空屋，Outcast 在此救治伤者；后半切换街道废墟背景，简妮与志愿者协助伤员并与深池士兵对峙，不能将两组人物归到同一空屋。",
+              "evidence": "开场位于第十区附近空屋，Outcast 在此救治伤者；后半转至街道废墟，简妮与志愿者协助伤员并与深池士兵对峙。",
               "type": "游戏原文（第三方托管）",
               "checkedAt": "2026-09-16"
             }
@@ -3567,8 +3567,8 @@
       "title": "破碎日冕",
       "setting": "维多利亚·伦蒂尼姆",
       "layoutKind": "city",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c10-p0",
@@ -3577,7 +3577,7 @@
           "y": 260,
           "kind": "wilderness",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_10-01_beg.txt",
@@ -3595,7 +3595,7 @@
           "y": 240,
           "kind": "landmark",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_10-08_beg.txt",
@@ -3613,7 +3613,7 @@
           "y": 230,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_10-15_beg.txt",
@@ -3638,7 +3638,7 @@
           "y": 450,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_10-15_end.txt",
@@ -3656,7 +3656,7 @@
           "y": 530,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_10-04.txt",
@@ -4076,8 +4076,8 @@
       "title": "淬火尘霾",
       "setting": "维多利亚·伦蒂尼姆",
       "layoutKind": "city",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c11-p0",
@@ -4086,7 +4086,7 @@
           "y": 230,
           "kind": "memory",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_11-01_beg.txt",
@@ -4104,7 +4104,7 @@
           "y": 480,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_11-08_beg.txt",
@@ -4122,7 +4122,7 @@
           "y": 500,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_11-08_beg.txt",
@@ -4140,7 +4140,7 @@
           "y": 250,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_11-15_beg.txt",
@@ -4158,7 +4158,7 @@
           "y": 220,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_11-15_beg.txt",
@@ -4176,7 +4176,7 @@
           "y": 490,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_11-17_end.txt",
@@ -4194,7 +4194,7 @@
           "y": 540,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_11-17_end.txt",
@@ -4225,7 +4225,7 @@
               "locationId": "c11-p0",
               "sourceLocation": "坎伯兰公爵府",
               "relation": "memory",
-              "note": "回忆／插叙，不能与当下场景连接为物理行军线。",
+              "note": "回忆／插叙分区 · 独立时间线",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_11-01_beg.txt",
@@ -4521,8 +4521,8 @@
       "title": "惊霆无声",
       "setting": "伦蒂尼姆·诺伯特区",
       "layoutKind": "city",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c12-p0",
@@ -4531,7 +4531,7 @@
           "y": 190,
           "kind": "remote",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_12-01_beg.txt",
@@ -4549,7 +4549,7 @@
           "y": 220,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_12-01_beg.txt",
@@ -4581,7 +4581,7 @@
           "y": 470,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_12-08_beg.txt",
@@ -4599,7 +4599,7 @@
           "y": 490,
           "kind": "landmark",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_12-16_beg.txt",
@@ -4617,7 +4617,7 @@
           "y": 250,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_12-18_end.txt",
@@ -4635,7 +4635,7 @@
           "y": 510,
           "kind": "ship",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_12-18_end.txt",
@@ -4664,9 +4664,9 @@
                 "开斯特公爵"
               ],
               "locationId": "c12-p0",
-              "sourceLocation": "远程情报指挥线（本人不定位在诺伯特区）",
+              "sourceLocation": "远程情报指挥线 · 通信分区",
               "relation": "remote",
-              "note": "远程通信／广播视角；显示叙事联系，不代表人物位于此地图的实际坐标。",
+              "note": "远程通信／广播分区 · 叙事联系",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_12-01_beg.txt",
@@ -4964,8 +4964,8 @@
       "title": "恶兆湍流",
       "setting": "伦蒂尼姆周边·切特雷镇与停靠站",
       "layoutKind": "wilderness",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c13-p0",
@@ -4974,7 +4974,7 @@
           "y": 220,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_13-01_beg.txt",
@@ -4992,7 +4992,7 @@
           "y": 370,
           "kind": "waterfront",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_13-05_beg.txt",
@@ -5010,7 +5010,7 @@
           "y": 200,
           "kind": "landmark",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_13-05_beg.txt",
@@ -5028,7 +5028,7 @@
           "y": 490,
           "kind": "waterfront",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_13-05_beg.txt",
@@ -5046,7 +5046,7 @@
           "y": 230,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_13-15_beg.txt",
@@ -5064,7 +5064,7 @@
           "y": 490,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_13-15_beg.txt",
@@ -5089,7 +5089,7 @@
           "y": 510,
           "kind": "wilderness",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_13-15_beg.txt",
@@ -5417,8 +5417,8 @@
       "title": "慈悲灯塔",
       "setting": "伦蒂尼姆及其上空",
       "layoutKind": "narrative",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c14-p0",
@@ -5427,7 +5427,7 @@
           "y": 530,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_14-01_beg.txt",
@@ -5445,7 +5445,7 @@
           "y": 270,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_14-08_beg.txt",
@@ -5463,7 +5463,7 @@
           "y": 470,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_14-08_beg.txt",
@@ -5481,7 +5481,7 @@
           "y": 220,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_14-16_beg.txt",
@@ -5499,7 +5499,7 @@
           "y": 180,
           "kind": "landmark",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_14-16_beg.txt",
@@ -5517,7 +5517,7 @@
           "y": 390,
           "kind": "nonphysical",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_14-20_end.txt",
@@ -5535,7 +5535,7 @@
           "y": 530,
           "kind": "wilderness",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_14-03.txt",
@@ -5553,7 +5553,7 @@
           "y": 160,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_14-03.txt",
@@ -5571,7 +5571,7 @@
           "y": 550,
           "kind": "wilderness",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_14-03.txt",
@@ -5796,7 +5796,7 @@
               "locationId": "c14-p5",
               "sourceLocation": "源石内化空间",
               "relation": "nonphysical",
-              "note": "源石内化空间；不对应大陆地理位置。",
+              "note": "源石内化空间 · 意识场景",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_14-20_end.txt",
@@ -5819,7 +5819,7 @@
               "locationId": "c14-p5",
               "sourceLocation": "源石内化空间",
               "relation": "nonphysical",
-              "note": "源石内化空间；不对应大陆地理位置。",
+              "note": "源石内化空间 · 意识场景",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_14-20_end.txt",
@@ -5973,8 +5973,8 @@
       "title": "离解复合",
       "setting": "罗德岛本舰／源石内化空间",
       "layoutKind": "interior",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c15-p0",
@@ -5983,7 +5983,7 @@
           "y": 200,
           "kind": "nonphysical",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_15-01_beg.txt",
@@ -6001,7 +6001,7 @@
           "y": 460,
           "kind": "ship",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_15-10_beg.txt",
@@ -6019,7 +6019,7 @@
           "y": 400,
           "kind": "ship",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_15-10_beg.txt",
@@ -6037,7 +6037,7 @@
           "y": 200,
           "kind": "ship",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_15-16_beg.txt",
@@ -6055,7 +6055,7 @@
           "y": 220,
           "kind": "ship",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_15-16_beg.txt",
@@ -6073,7 +6073,7 @@
           "y": 470,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_15-18_end.txt",
@@ -6091,7 +6091,7 @@
           "y": 550,
           "kind": "ship",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_15-18_end.txt",
@@ -6129,7 +6129,7 @@
               "locationId": "c15-p0",
               "sourceLocation": "源石内化空间",
               "relation": "nonphysical",
-              "note": "源石内化空间；不对应大陆地理位置。",
+              "note": "源石内化空间 · 意识场景",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_15-01_beg.txt",
@@ -6454,8 +6454,8 @@
       "title": "反常光谱",
       "setting": "乌萨斯·远北中心矿区",
       "layoutKind": "wilderness",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c16-p0",
@@ -6464,7 +6464,7 @@
           "y": 170,
           "kind": "wilderness",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_16-01_beg.txt",
@@ -6482,7 +6482,7 @@
           "y": 350,
           "kind": "wilderness",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_16-01_beg.txt",
@@ -6507,7 +6507,7 @@
           "y": 530,
           "kind": "wilderness",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_16-10_beg.txt",
@@ -6525,7 +6525,7 @@
           "y": 200,
           "kind": "frontline",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_16-16_beg.txt",
@@ -6543,7 +6543,7 @@
           "y": 380,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_16-16_beg.txt",
@@ -6561,7 +6561,7 @@
           "y": 170,
           "kind": "remote",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_16-17_beg.txt",
@@ -6579,7 +6579,7 @@
           "y": 530,
           "kind": "waterfront",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_16-18_end.txt",
@@ -6597,7 +6597,7 @@
           "y": 440,
           "kind": "waterfront",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_16-18_end.txt",
@@ -6615,7 +6615,7 @@
           "y": 550,
           "kind": "waterfront",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_16-18_end.txt",
@@ -6633,7 +6633,7 @@
           "y": 270,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_16-02.txt",
@@ -6881,7 +6881,7 @@
               "locationId": "c16-p5",
               "sourceLocation": "远北求救行动线",
               "relation": "remote",
-              "note": "远程通信／广播视角；显示叙事联系，不代表人物位于此地图的实际坐标。",
+              "note": "远程通信／广播分区 · 叙事联系",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_16-17_beg.txt",
@@ -7078,8 +7078,8 @@
       "title": "相变临界",
       "setting": "乌萨斯·圣骏堡与泽尔格勒",
       "layoutKind": "narrative",
-      "coordinateSystem": "1200×740 阅读示意图；无真实比例尺",
-      "layoutNote": "区域轮廓与连线是阅读导览图示。地点以原文为据；未公开的方位不作断言。不同地点的图面距离不代表实际距离。",
+      "coordinateSystem": "1200×740 阅读布局；比例尺：未标定",
+      "layoutNote": "地点依据剧情原文；区域轮廓、连线与间距采用阅读布局。方位精度：原文已公开范围。",
       "places": [
         {
           "id": "c17-p0",
@@ -7088,7 +7088,7 @@
           "y": 180,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_17-01_beg.txt",
@@ -7106,7 +7106,7 @@
           "y": 180,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_17-01_beg.txt",
@@ -7124,7 +7124,7 @@
           "y": 400,
           "kind": "landmark",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_17-08_beg.txt",
@@ -7142,7 +7142,7 @@
           "y": 350,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_17-15_beg.txt",
@@ -7160,7 +7160,7 @@
           "y": 260,
           "kind": "landmark",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_17-15_beg.txt",
@@ -7178,7 +7178,7 @@
           "y": 170,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_17-15_beg.txt",
@@ -7196,7 +7196,7 @@
           "y": 430,
           "kind": "landmark",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_17-17_end.txt",
@@ -7221,7 +7221,7 @@
           "y": 540,
           "kind": "wilderness",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_17-17_end.txt",
@@ -7239,7 +7239,7 @@
           "y": 550,
           "kind": "remote",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_17-04.txt",
@@ -7257,7 +7257,7 @@
           "y": 540,
           "kind": "district",
           "accuracy": "topological",
-          "basis": "据对应剧情的具名地点／相对场景归并。图示坐标仅作阅读布局；不表示官方经纬度、街区形状、距离或未公开方位。",
+          "basis": "定位依据：剧情地点名与相对场景。坐标用途：阅读布局。地理精度：场景级。",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_17-04.txt",
@@ -7275,7 +7275,7 @@
           "y": 550,
           "kind": "remote",
           "accuracy": "unlocated",
-          "basis": "原节点只概括处置行动线，无法断定人物留在石棺核心；单独显示为未定址信息。",
+          "basis": "后续处置行动线 · 场外信息 · 地点待定",
           "sources": [
             {
               "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_17-04.txt",
@@ -7578,7 +7578,7 @@
                 "to": "c17-p7",
                 "toLocationId": "c17-p7",
                 "kind": "narrative-route",
-                "basis": "17-17 行动后先标注石棺核心；随后明确叙述罗德岛一行按克利姆手绘地图路线离开地下，抵达拓展地块树林。虚线只表达已确认的转移，不还原道路。",
+                "basis": "17-17 行动后先标注石棺核心；随后明确叙述罗德岛一行按克利姆手绘地图路线离开地下，抵达拓展地块树林。虚线表示已确认的地点转移；连线采用阅读布局。",
                 "sources": [
                   {
                     "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_main_17-17_end.txt",
@@ -7642,7 +7642,7 @@
                 "塔露拉"
               ],
               "locationId": "c17-p8",
-              "sourceLocation": "乌萨斯会谈地点（原文未给坐标）",
+              "sourceLocation": "乌萨斯会谈地点 · 坐标待定",
               "relation": "present",
               "note": "剧情所在场景；图标位置为阅读示意。",
               "sources": [
@@ -7690,7 +7690,7 @@
               "locationId": "c17-p10",
               "sourceLocation": "石棺后续处置行动线",
               "relation": "remote",
-              "note": "后续处置行动线未提供人物即时坐标，单独作为场外地点卡，不沿用此前石棺核心坐标。",
+              "note": "后续处置行动线以独立场外地点卡展示。位置精度：地点待定。",
               "sources": [
                 {
                   "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/obt/main/level_st_17-04.txt",
