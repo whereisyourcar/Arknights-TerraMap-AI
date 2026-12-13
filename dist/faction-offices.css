@@ -1,0 +1,36 @@
+/* A functional index, deliberately not an invented rank tree. */
+.faction-offices{margin:18px 0 24px;border:1px solid #52616b;background:linear-gradient(115deg,#19252dcc,#121b23ee);border-radius:4px;color:#dce5e7}
+.faction-offices summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 18px;list-style:none;min-height:60px}
+.faction-offices summary::-webkit-details-marker{display:none}
+.faction-offices summary>span:first-child{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 18px}
+.faction-offices summary strong{font-size:15px;letter-spacing:.08em;color:#ddd1ae}
+.faction-offices summary small{font-size:12px;color:#a5b5bb}
+.faction-offices summary:hover{background:#ffffff06}
+.faction-offices summary:focus-visible,.faction-offices button:focus-visible,.faction-offices a:focus-visible{outline:2px solid #b6d7db;outline-offset:3px}
+.office-chevron{font-size:22px;color:#b4c3c5;transition:transform .15s}
+.faction-offices[open] .office-chevron{transform:rotate(180deg)}
+.office-body{padding:0 18px 18px;border-top:1px solid #52616b66}
+.office-period{font-size:13px;color:#dccda5;margin:16px 0 8px;line-height:1.65}
+.office-note{font-size:12px!important;color:#a7b7be!important;line-height:1.75;margin:8px 0 14px}
+.office-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}
+.office-card{padding:14px;background:#ffffff04;border:1px solid #46565e80;border-left:2px solid #a59d7a;min-width:0}
+.office-card h3{margin:0 0 8px!important;font-size:14px!important;line-height:1.5;color:#f1e6ca!important;font-weight:600}
+.office-card p{font-size:13px!important;line-height:1.8!important;margin:0 0 12px!important;color:#bfccd2!important;overflow-wrap:anywhere}
+.office-holders{display:flex;flex-wrap:wrap;gap:6px}
+.office-holders button,.office-holders span{font:inherit;font-size:12px;line-height:1.5;padding:6px 8px;border:1px solid #56717b80;border-radius:2px;background:#1d303a;color:#bbdce2;overflow-wrap:anywhere;max-width:100%}
+.office-holders button{cursor:pointer;min-height:34px}
+.office-holders button:hover{background:#29434e;border-color:#abcbd1}
+.office-sources{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;color:#a5b5bb}
+.office-sources a{display:inline-flex;min-width:32px;min-height:32px;align-items:center;justify-content:center;border:1px solid #52616b;color:#d0dedf;text-decoration:none}
+.office-retry{padding:8px 14px;border:1px solid #52616b;background:#243943;color:#dce5e7;cursor:pointer}
+@media(max-width:640px){.faction-offices{margin:14px 0 18px}.faction-offices summary{padding:13px}.faction-offices summary>span:first-child{display:grid;gap:4px}.office-body{padding:0 12px 14px}.office-grid{grid-template-columns:1fr}.office-holders button{min-height:42px}.office-sources a{min-height:40px;min-width:40px}}
+.office-level{display:inline-block;margin:0 0 8px;padding:3px 7px;border:1px solid #657b7c77;border-radius:2px;color:#c9d9cc;font-size:11px;line-height:1.5;letter-spacing:.03em}
+.office-relations{margin:14px 0 18px;padding:14px;border:1px solid #6a746444;background:#a3aa7108}
+.office-relations>h3{margin:0 0 12px;font-size:13px;color:#d9d3b5}
+.office-relation{margin:10px 0}
+.office-relation-label{display:block;font-size:11px;color:#a9b7bc;margin-bottom:5px}
+.office-relation ol{list-style:none;display:flex;align-items:center;flex-wrap:wrap;gap:7px;padding:0;margin:0}
+.office-relation li{display:flex;align-items:center;gap:7px;font-size:12px;line-height:1.6;color:#d8e2dd;min-width:0}
+.office-relation li>span:last-child{border:1px solid #61716888;padding:6px 10px;background:#23322d66;overflow-wrap:anywhere}
+.office-arrow{color:#b1ad83}
+@media(max-width:640px){.office-relations{padding:10px}.office-relation ol{align-items:stretch}.office-relation li{max-width:100%}}

@@ -1,0 +1,462 @@
+[
+  {
+    "eventId": "act10d5",
+    "summary": "主体回忆围绕切尔诺伯格沦陷展开。《在梦中相遇》写到学生在天灾后离开彼得海姆中学；据切城事件年代将这段学校剧情约记在1096年12月。故事集另含事后的回忆框架。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act10d5/level_act10d5_st03.txt"
+      },
+      {
+        "label": "维基百科：切尔诺伯格事件年月份",
+        "url": "https://zh.wikipedia.org/wiki/明日方舟#切尔诺伯格-龙门事件"
+      }
+    ],
+    "date": {"year": 1096, "month": 12, "precision": "approximate"}
+  },
+  {
+    "eventId": "act16side",
+    "summary": "GA-ST-1明确为1099年3月15日，GA-8行动后记载3月18日的教宗讲话；范围连接两处主体剧情锚点。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act16side/level_act16side_st01.txt"
+      },
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act16side/level_act16side_08_end.txt"
+      }
+    ],
+    "date": {
+      "year": 1099,
+      "month": 3,
+      "day": 15,
+      "precision": "range",
+      "endYear": 1099,
+      "endMonth": 3,
+      "endDay": 18
+    }
+  },
+  {
+    "eventId": "act25side",
+    "summary": "CW-ST-1将哥伦比亚开场明确标为1099年；不推定整篇起止日。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act25side/level_act25side_st01.txt"
+      }
+    ],
+    "date": {
+      "year": 1099
+    }
+  },
+  {
+    "eventId": "act29side",
+    "summary": "ZT-ST-1明确标注1100年的费尔斯场景。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act29side/level_act29side_st01.txt"
+      }
+    ],
+    "date": {
+      "year": 1100
+    }
+  },
+  {
+    "eventId": "act30side",
+    "summary": "RS-ST-1明确标注1100年冬，谢拉格圣山脚下。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act30side/level_act30side_st01.txt"
+      }
+    ],
+    "date": {
+      "year": 1100,
+      "season": "冬季"
+    }
+  },
+  {
+    "eventId": "act37side",
+    "summary": "主体行动的日期锚点为12月8日至26日；开篇同时含10月8日回忆，不能把回忆当作现时开场。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act37side/level_act37side_01_beg.txt"
+      },
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act37side/level_act37side_09_end.txt"
+      }
+    ],
+    "date": {
+      "year": 1098,
+      "month": 12,
+      "day": 8,
+      "precision": "range",
+      "endYear": 1098,
+      "endMonth": 12,
+      "endDay": 26
+    }
+  },
+  {
+    "eventId": "act38side",
+    "summary": "PV-ST-1与PV-10明确给出1100年11月5日及9日；PV-1另有1099年12月5日回忆。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act38side/level_act38side_st01.txt"
+      },
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act38side/level_act38side_10_end.txt"
+      }
+    ],
+    "date": {
+      "year": 1100,
+      "month": 11,
+      "day": 5,
+      "precision": "range",
+      "endYear": 1100,
+      "endMonth": 11,
+      "endDay": 9
+    }
+  },
+  {
+    "eventId": "act51side",
+    "summary": "PA-ST-1将圣骏堡听证会开场明确标为1102年初。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act51side/level_act51side_st01.txt"
+      }
+    ],
+    "date": {
+      "year": 1102,
+      "season": "年初"
+    }
+  },
+  {
+    "eventId": "act49side",
+    "summary": "TA-ST-1标注1102年深秋，TA-ST-2推进至同年初冬；不换算成未明示的月份。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act49side/level_act49side_st01.txt"
+      },
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act49side/level_act49side_st02.txt"
+      }
+    ],
+    "date": {
+      "year": 1102,
+      "season": "深秋至初冬"
+    }
+  },
+  {
+    "eventId": "act53side",
+    "summary": "TO-ST-1将罗德岛新基地外勤部会议场景标为1102年7月。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act53side/level_act53side_st01.txt"
+      }
+    ],
+    "date": {
+      "year": 1102,
+      "month": 7
+    }
+  },
+  {
+    "eventId": "act33side",
+    "summary": "巴别塔核心人物线跨1090年博士苏醒至1094年结局；898年等历史回忆另列，不把全篇压成单一年份。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_st02.txt"
+      },
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_st01.txt"
+      },
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act33side/level_act33side_10_end.txt"
+      }
+    ],
+    "date": {
+      "year": 1090,
+      "precision": "range",
+      "endYear": 1094
+    }
+  },
+  {
+    "eventId": "act44side",
+    "summary": "斩业星熊档案将御机锻冶町、仁田街一带的系列冲突记于1099年，星熊重返御机成为事件契机。",
+    "sources": [
+      {
+        "label": "BWIKI·干员档案原文",
+        "url": "https://wiki.biligame.com/arknights/斩业星熊"
+      }
+    ],
+    "date": {
+      "year": 1099
+    }
+  },
+  {
+    "eventId": "act13d5",
+    "summary": "百度百科的卡西米尔历史条目将第二十四届骑士竞技开赛记于1097年6月；此条采用百科纪年，未补写具体开赛日。",
+    "sources": [
+      {
+        "label": "百度百科·国家纪年",
+        "url": "https://bkso.baidu.com/item/卡西米尔/61675818?fromModule=lemma_inlink"
+      }
+    ],
+    "date": {
+      "year": 1097,
+      "month": 6
+    }
+  },
+  {
+    "eventId": "act14side",
+    "summary": "百度百科记载1097年三族议会如期举行，三大家族在喀兰圣女见证下达成和解，推动谢拉格的发展与开放；来源未给出月份。",
+    "sources": [
+      {
+        "label": "百度百科·国家纪年",
+        "url": "https://bkso.baidu.com/item/谢拉格/61560898?fromModule=lemma_inlink"
+      }
+    ],
+    "date": {
+      "year": 1097
+    }
+  },
+  {
+    "eventId": "act46side",
+    "summary": "游戏档案收录的蔓珠院修士日记明确标注1101年冬：圣女提出兴建学校、设立图书馆并逐步分享藏书的议案，在革新派支持下获通过。",
+    "sources": [
+      {
+        "label": "游戏档案原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json"
+      }
+    ],
+    "date": {
+      "year": 1101,
+      "season": "冬季"
+    }
+  },
+  {
+    "eventId": "act26side",
+    "summary": "主体暂按1099—1100年范围理解，非明确起止日：HE-ST-3称修道院预计来年春前抵达拉特兰，官方《主教的日记》则将即将返抵圣城的后续记为1100年。不得仅凭后日谈认定全篇发生于1100年。",
+    "sources": [
+      {
+        "label": "官方补充·主教的日记",
+        "url": "https://t.bilibili.com/946916593761255463"
+      },
+      {
+        "label": "BWIKI·官方剧情补充转载",
+        "url": "https://wiki.biligame.com/arknights/泰拉记事"
+      },
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act26side/level_act26side_st03.txt"
+      }
+    ],
+    "date": {
+      "year": 1099,
+      "precision": "approximate",
+      "endYear": 1100
+    }
+  },
+  {
+    "eventId": "act27side",
+    "summary": "SL-1的1097年是搬迁项目启动年份，1099年初是旧广播中的预计完成时间；暂不将这两个背景年份当作活动主体日期。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act27side/level_act27side_01_beg.txt"
+      }
+    ],
+    "timeline": false
+  },
+  {
+    "eventId": "act18d0",
+    "summary": "多时期叙事；WD-2的1080年是谢尔盖重建研究所的历史说明，不是整篇统一发生年份。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act18d0/level_act18d0_02_beg.txt"
+      }
+    ],
+    "timeline": false
+  },
+  {
+    "eventId": "act22side",
+    "summary": "FC-ST-1在1090年童年回忆后明确转入1098年的红脊镇场景；主体按1098年记录。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act22side/level_act22side_st01.txt"
+      }
+    ],
+    "date": {
+      "year": 1098
+    }
+  },
+  {
+    "eventId": "act10mini",
+    "summary": "首篇从1097年11月16日展开，末篇延续到12月24日；范围覆盖本故事集已核实的日期锚点。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act10mini/level_act10mini_st01.txt"
+      },
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act10mini/level_act10mini_st06.txt"
+      }
+    ],
+    "date": {
+      "year": 1097,
+      "month": 11,
+      "day": 16,
+      "precision": "range",
+      "endYear": 1097,
+      "endMonth": 12,
+      "endDay": 24
+    }
+  },
+  {
+    "eventId": "act9mini",
+    "summary": "艾沃娜在首篇称1072年是二十五年前，由对白推得当前约1097年；这是推算年份，不是日期字幕。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act9mini/level_act9mini_st01.txt"
+      }
+    ],
+    "date": {
+      "year": 1097,
+      "precision": "approximate"
+    }
+  },
+  {
+    "eventId": "act21mini",
+    "summary": "末篇撤离行动第三营地明确标注1101年5月；故事集跨多个片段，尚不把这一节点认作全篇统一日期。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act21mini/level_act21mini_st06.txt"
+      }
+    ],
+    "timeline": false
+  },
+  {
+    "eventId": "act18mini",
+    "summary": "末两篇分别出现1086年巴别塔撤离前夕与1098年10月萨卡兹大撤军，属于多时期故事集，暂不设统一主体年。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act18mini/level_act18mini_st05.txt"
+      },
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act18mini/level_act18mini_st06.txt"
+      }
+    ],
+    "timeline": false
+  },
+  {
+    "eventId": "act21side",
+    "summary": "据后续PV-ST-1的1100年11月新城建城一周年、PV-ST-4拉普兰德提及去年与父亲告别，主体推定约1099年；这不是《叙拉古人》直接显示的年号。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act38side/level_act38side_st01.txt"
+      },
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act38side/level_act38side_st04.txt"
+      }
+    ],
+    "date": {
+      "year": 1099,
+      "precision": "approximate"
+    }
+  },
+  {
+    "eventId": "act31side",
+    "summary": "HS-1明确说当前为六月、次日夏至；与左乐档案1102年五月学习农事、六月谈耕作的记录交叉对应，推定主体约1102年六月。年份属对应推定，月份有剧情明文。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act31side/level_act31side_01_beg.txt"
+      },
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act31side/level_act31side_01_end.txt"
+      },
+      {
+        "label": "BWIKI·干员档案原文",
+        "url": "https://wiki.biligame.com/arknights/左乐"
+      }
+    ],
+    "date": {
+      "year": 1102,
+      "month": 6,
+      "precision": "approximate"
+    }
+  },
+  {
+    "eventId": "act23side",
+    "summary": "左乐档案1102年3月记载铸剑坊修复完毕与葬礼，因此本篇相关冲突至迟在此之前发生；此处是时间上界，不声称全篇均发生于三月。",
+    "sources": [
+      {
+        "label": "BWIKI·干员档案原文",
+        "url": "https://wiki.biligame.com/arknights/左乐"
+      }
+    ],
+    "date": {
+      "year": 1102,
+      "month": 3,
+      "precision": "by"
+    }
+  },
+  {
+    "eventId": "act15side",
+    "summary": "WB-ST-1已将尚蜀事件作为过去讨论，而左乐档案将玉门铸剑坊后续记于1102年3月；据此仅给出《将进酒》早于该节点的上界，暂不补造二月日期。",
+    "sources": [
+      {
+        "label": "游戏剧情原文（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act23side/level_act23side_st01.txt"
+      },
+      {
+        "label": "BWIKI·干员档案原文",
+        "url": "https://wiki.biligame.com/arknights/左乐"
+      }
+    ],
+    "date": {
+      "year": 1102,
+      "month": 3,
+      "precision": "by"
+    }
+  },
+  {
+    "eventId": "act13side",
+    "summary": "百度百科的卡西米尔历史将该年特锦赛与大断电阶段列在1097年9—11月；这是百科范围归年，不是游戏直接给出的精确赛程。",
+    "sources": [
+      {
+        "label": "百度百科·国家纪年",
+        "url": "https://bkso.baidu.com/item/卡西米尔/61675818?fromModule=lemma_inlink"
+      }
+    ],
+    "date": {
+      "year": 1097,
+      "month": 9,
+      "endYear": 1097,
+      "endMonth": 11,
+      "precision": "approximate"
+    }
+  }
+]

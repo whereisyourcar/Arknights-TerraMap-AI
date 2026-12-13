@@ -1,4 +1,4 @@
-#calendar-page {
+:is(#calendar-page, #release-calendar-page) {
   --calendar-gold: #dec18a;
   --calendar-muted: #a9b8c1;
   --calendar-line: #31434e;
@@ -6,6 +6,34 @@
   background: radial-gradient(ellipse at 85% -10%, #2e3b45 0, transparent 45%), #101a22;
   color: #f0eee6;
 }
+
+.events-view-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: min(1380px, 100%);
+  margin-inline: auto;
+  padding: 18px clamp(16px, 4vw, 56px) 0;
+}
+.events-view-nav[hidden] { display: none; }
+.events-view-nav a {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  border: 1px solid #354956;
+  border-radius: 4px;
+  background: #142530;
+  color: #daebe9;
+  padding: 8px 14px;
+  text-decoration: none;
+}
+.events-view-nav a[aria-current='page'] {
+  background: #dec18a;
+  border-color: #dec18a;
+  color: #182029;
+  font-weight: 700;
+}
+.events-view-nav a:focus-visible { outline: 2px solid #f5dba9; outline-offset: 3px; }
 
 .calendar-wrap { width: min(1080px, 100%); margin-inline: auto; padding: 42px 30px 88px; }
 .calendar-hero { padding: 10px 0 24px; }

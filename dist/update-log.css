@@ -1,0 +1,52 @@
+.topbar-actions { display: flex; flex: none; align-items: center; gap: 8px; margin-left: auto; }
+.topbar-actions .language-switch { margin-left: 0; }
+.update-log-trigger {
+  border: 1px solid #52616b;
+  border-radius: 4px;
+  padding: 7px 10px;
+  min-height: 34px;
+  color: #dec18a;
+  background: #17252f;
+  white-space: nowrap;
+  font-size: 12px;
+}
+.update-log-trigger:hover { background: #233844; }
+.update-log-trigger:focus-visible, .update-log :focus-visible { outline: 2px solid #dec18a; outline-offset: 3px; }
+
+.update-log {
+  margin: auto;
+  width: min(670px, calc(100vw - 28px));
+  max-height: min(820px, calc(100dvh - 28px));
+  padding: 0;
+  border: 1px solid #52616b;
+  border-radius: 8px;
+  color: #f0eee6;
+  background: #14222c;
+  box-shadow: 0 22px 80px #0009;
+}
+.update-log[open] { display: flex; flex-direction: column; }
+.update-log::backdrop { background: #07111ad4; }
+.update-log header, .update-log footer { padding: 16px 24px; flex: none; }
+.update-log header { border-bottom: 1px solid #354956; }
+.update-log h2 { font-size: clamp(1.25rem, 4vw, 1.75rem); margin: 0; }
+.update-log h2:focus { outline: none; }
+.update-log-content { padding: 0 24px; overflow: auto; min-height: 0; overscroll-behavior: contain; }
+.update-log-content ol { list-style: none; margin: 0; padding: 0; }
+.update-log-content li { padding: 16px 0; border-bottom: 1px solid #354956; }
+.update-log-content li:last-child { border-bottom: 0; }
+.update-log-content time, .update-log-version { color: #dec18a; font-size: .85rem; font-variant-numeric: tabular-nums; }
+.update-log-version { margin-inline-start: 10px; }
+.update-log-content h3 { margin: 4px 0 6px; font-size: 1.07rem; }
+.update-log-content p { margin: 0; color: #c6d3da; line-height: 1.6; }
+.update-log-content > p { padding-block: 16px; }
+.update-log footer { display: flex; justify-content: flex-end; border-top: 1px solid #354956; }
+.update-log button { min-height: 40px; padding: 7px 20px; border-radius: 4px; font-weight: 700; color: #132029; background: #dec18a; }
+.update-log-content > button { margin-bottom: 16px; }
+
+@media (max-width: 480px) {
+  .topbar-actions { gap: 6px; }
+  .topbar-actions .language-switch label { display: none; }
+  .topbar-actions .language-switch select { max-width: 104px; }
+  .update-log header, .update-log footer { padding: 13px 16px; }
+  .update-log-content { padding-inline: 16px; }
+}

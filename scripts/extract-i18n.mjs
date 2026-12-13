@@ -14,8 +14,8 @@ const decode=s=>s.replace(/&(amp|lt|gt|quot|apos|#39|nbsp);/g,(_,x)=>({amp:'&',l
 function add(value,source,force=false){
  if(typeof value!=='string')return;
  let text=decode(value).trim();
- if(!text||(!hasHan(text)&&!force)||/^https?:|^data:|\.(png|jpg|webp|svg|json|txt)(?:\?|$)/i.test(text))return;
- if(/^[{\d}\s·/／→↗★＋−⌖|:—–-]+$/.test(text))return;
+ if(!text||text==='NFKC'||(!hasHan(text)&&!force)||/^https?:|^data:|\.(png|jpg|webp|svg|json|txt)(?:\?|$)/i.test(text))return;
+ if(/^[{\d}\s·/／→↗★＋−⌖⌄|:—–-]+$/.test(text))return;
  const keys=new Map();text=text.replace(/\{\d+\}/g,k=>{if(!keys.has(k))keys.set(k,`{${keys.size}}`);return keys.get(k);});
  if(!strings.has(text))strings.set(text,new Set());strings.get(text).add(source);
 }
@@ -61,6 +61,15 @@ function visibleData(filename,data){
  if(/^terra-calendar-(early|late)\.json$/.test(filename))return data.map(row=>({...pick(row,['title','summary','arc','sources']),label:row.date.season}));
  if(filename==='activity-calendar.json')return data.map(row=>pick(row,['title','kind','sources']));
  if(filename==='activity-calendar-meta.json')return pick(data,['note','sources']);
+ if(filename==='story-activity-dates.json')return data.map(row=>({...pick(row,['summary','sources']),label:row.date?.season}));
+ if(filename==='faction-offices.json')return Object.values(data.entries).map(entry=>({
+  ...pick(entry,['period','note','relationships']),
+  nodes:entry.nodes?.map(node=>pick(node,['title','duty','levelLabel','holders'])),
+ }));
+ if(filename==='operator-real-names.json')return Object.values(data.operators).map(record=>({
+  ...pick(record,['display','note']), label:record.realName,
+ }));
+ if(filename==='update-log.json')return data.map(row=>pick(row,['title','summary']));
  if(filename==='operators.json')return {cutoffEvent:data.cutoffEvent,operators:data.operators.map(o=>pick(o,['name','origin','race','sex','birthday','originLabel','birthdayLabel','newEvent']))};
  if(filename==='biographies.json')return Object.fromEntries(Object.entries(data.people).map(([name,p])=>[name,{sentences:p.sentences}]));
  if(filename==='chapters.json')return data.chapters.map(c=>({...pick(c,['title','place','summary','chronologyNote']),nodes:c.nodes.map(n=>pick(n,['title','stage','stageName','place','summary','time','sources']))}));

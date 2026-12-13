@@ -1,0 +1,5971 @@
+{
+  "checked": "2026-12-14",
+  "scope": "本项目438个干员条目；本名按已公开姓名记录，保留更名、化名及部分公开说明。",
+  "policy": "不把代号、型号或未经证实的推测直接当作本名；资料不足不等于游戏从未公开。",
+  "operators": {
+    "char_285_medic2": {
+      "realName": null,
+      "display": "作业平台（无可核实本名）",
+      "status": "not-applicable",
+      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/Lancet-2"
+      ],
+      "evidence": "游戏客观履历说明该条目为作业平台。",
+      "operatorName": "Lancet-2",
+      "retainedLanguages": []
+    },
+    "char_286_cast3": {
+      "realName": null,
+      "display": "作业平台（无可核实本名）",
+      "status": "not-applicable",
+      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/Castle-3"
+      ],
+      "evidence": "游戏客观履历说明该条目为作业平台。",
+      "operatorName": "Castle-3",
+      "retainedLanguages": []
+    },
+    "char_4220_kormr": {
+      "realName": "虎狼丸",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%99%8E%E7%8B%BC%E4%B8%B8"
+      ],
+      "evidence": "游戏基础档案或客观履历明确记录姓名。",
+      "operatorName": "虎狼丸",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_376_therex": {
+      "realName": null,
+      "display": "作业平台（无可核实本名）",
+      "status": "not-applicable",
+      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/THRM-EX"
+      ],
+      "evidence": "游戏客观履历说明该条目为作业平台。",
+      "operatorName": "THRM-EX",
+      "retainedLanguages": []
+    },
+    "char_4000_jnight": {
+      "realName": null,
+      "display": "作业平台（无可核实本名）",
+      "status": "not-applicable",
+      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%AD%A3%E4%B9%89%E9%AA%91%E5%A3%AB%E5%8F%B7"
+      ],
+      "evidence": "游戏客观履历说明该条目为作业平台。",
+      "operatorName": "正义骑士号",
+      "retainedLanguages": []
+    },
+    "char_4077_palico": {
+      "realName": null,
+      "display": "多人编组（无单一本名）",
+      "status": "not-applicable",
+      "note": "该条目由学者猫、工匠猫及随从艾露猫组成。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%B3%B0%E6%8B%89%E5%A4%A7%E9%99%86%E8%B0%83%E6%9F%A5%E5%9B%A2"
+      ],
+      "evidence": "游戏客观履历明确为多名成员组成的编组。",
+      "operatorName": "泰拉大陆调查团",
+      "retainedLanguages": []
+    },
+    "char_4091_ulika": {
+      "realName": "尤里卡",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/U-Official",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "尤里卡的客观履历",
+      "operatorName": "U-Official",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4093_frston": {
+      "realName": null,
+      "display": "作业平台（无可核实本名）",
+      "status": "not-applicable",
+      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/Friston-3"
+      ],
+      "evidence": "游戏客观履历说明该条目为作业平台。",
+      "operatorName": "Friston-3",
+      "retainedLanguages": []
+    },
+    "char_4136_phonor": {
+      "realName": null,
+      "display": "作业平台（无可核实本名）",
+      "status": "not-applicable",
+      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/PhonoR-0"
+      ],
+      "evidence": "游戏客观履历说明该条目为作业平台。",
+      "operatorName": "PhonoR-0",
+      "retainedLanguages": []
+    },
+    "char_4188_confes": {
+      "realName": null,
+      "display": "作业平台（无可核实本名）",
+      "status": "not-applicable",
+      "note": "档案所列为作业平台名称，不将型号或相关人物姓名当作本名。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/CONFESS-47"
+      ],
+      "evidence": "游戏客观履历说明该条目为作业平台。",
+      "operatorName": "CONFESS-47",
+      "retainedLanguages": []
+    },
+    "char_4227_gallus": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "GALLUS²",
+      "retainedLanguages": []
+    },
+    "char_4215_buddy": {
+      "realName": null,
+      "display": "多人编组（无单一本名）",
+      "status": "not-applicable",
+      "note": "成员姓名：政宗、义经。",
+      "aliases": [
+        "政宗",
+        "义经"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%BD%97%E5%BE%B7%E5%B2%9B%E9%9A%90%E7%A7%98%E9%98%9F"
+      ],
+      "evidence": "游戏客观履历明确为多名成员组成的编组。",
+      "operatorName": "罗德岛隐秘队",
+      "retainedLanguages": []
+    },
+    "char_502_nblade": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "夜刀",
+      "retainedLanguages": []
+    },
+    "char_500_noirc": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "黑角",
+      "retainedLanguages": []
+    },
+    "char_503_rang": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "巡林者",
+      "retainedLanguages": []
+    },
+    "char_501_durin": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "杜林",
+      "retainedLanguages": []
+    },
+    "char_009_12fce": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "12F",
+      "retainedLanguages": []
+    },
+    "char_123_fang": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "芬",
+      "retainedLanguages": []
+    },
+    "char_240_wyvern": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "香草",
+      "retainedLanguages": []
+    },
+    "char_192_falco": {
+      "realName": "蕾亚",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%BF%8E%E7%BE%BD",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "翎羽干员密录 1-1剧情",
+      "operatorName": "翎羽",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_208_melan": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "玫兰莎",
+      "retainedLanguages": []
+    },
+    "char_281_popka": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "泡普卡",
+      "retainedLanguages": []
+    },
+    "char_209_ardign": {
+      "realName": "梅莉卡缇",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%8D%A1%E7%BC%87",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "卡缇的档案资料四",
+      "operatorName": "卡缇",
+      "archiveSection": "档案资料四",
+      "retainedLanguages": [
+        "en"
+      ]
+    },
+    "char_122_beagle": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "米格鲁",
+      "retainedLanguages": []
+    },
+    "char_284_spot": {
+      "realName": "伯克依·博尔努",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%96%91%E7%82%B9",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "斑点干员密录 1-1剧情",
+      "operatorName": "斑点",
+      "retainedLanguages": []
+    },
+    "char_124_kroos": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "克洛丝",
+      "retainedLanguages": []
+    },
+    "char_211_adnach": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "安德切尔",
+      "retainedLanguages": []
+    },
+    "char_121_lava": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "炎熔",
+      "retainedLanguages": []
+    },
+    "char_120_hibisc": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "芙蓉",
+      "retainedLanguages": []
+    },
+    "char_212_ansel": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "安赛尔",
+      "retainedLanguages": []
+    },
+    "char_210_stward": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "史都华德",
+      "retainedLanguages": []
+    },
+    "char_278_orchid": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "梓兰",
+      "retainedLanguages": []
+    },
+    "char_141_nights": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "夜烟",
+      "retainedLanguages": []
+    },
+    "char_109_fmout": {
+      "realName": "拉格娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%BF%9C%E5%B1%B1",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "眠于树影之中 FD-ST-5剧情",
+      "operatorName": "远山",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_253_greyy": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "格雷伊",
+      "retainedLanguages": []
+    },
+    "char_4051_akkord": {
+      "realName": "托妮娅·克朗",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%8D%8F%E5%BE%8B"
+      ],
+      "evidence": "游戏基础档案或客观履历明确记录姓名。",
+      "operatorName": "协律",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_328_cammou": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "卡达",
+      "retainedLanguages": []
+    },
+    "char_469_indigo": {
+      "realName": "艾莉亚",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%B7%B1%E9%9D%9B",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "深靛的档案资料二",
+      "operatorName": "深靛",
+      "archiveSection": "档案资料二",
+      "retainedLanguages": []
+    },
+    "char_4004_pudd": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "布丁",
+      "retainedLanguages": []
+    },
+    "char_235_jesica": {
+      "realName": "杰西卡·布林雷",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%9D%B0%E8%A5%BF%E5%8D%A1",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "涤火杰西卡 的客观履历",
+      "operatorName": "杰西卡",
+      "retainedLanguages": []
+    },
+    "char_126_shotst": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "流星",
+      "retainedLanguages": []
+    },
+    "char_190_clour": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "红云",
+      "retainedLanguages": []
+    },
+    "char_133_mm": {
+      "realName": "梅缇丝·杰拉尔丁",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%A2%85",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "梅干员密录 1-1剧情",
+      "operatorName": "梅",
+      "retainedLanguages": []
+    },
+    "char_118_yuki": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "白雪",
+      "retainedLanguages": []
+    },
+    "char_440_pinecn": {
+      "realName": "米娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%9D%BE%E6%9E%9C",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "松果干员密录 1-1剧情",
+      "operatorName": "松果",
+      "retainedLanguages": []
+    },
+    "char_302_glaze": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "安比尔",
+      "retainedLanguages": []
+    },
+    "char_366_acdrop": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "酸糖",
+      "retainedLanguages": []
+    },
+    "char_4062_totter": {
+      "realName": "托特尔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%93%85%E8%B8%9D",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "铅踝的客观履历",
+      "operatorName": "铅踝",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4100_caper": {
+      "realName": "卡莉·兰德",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%B7%83%E8%B7%83",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "跃跃的客观履历",
+      "operatorName": "跃跃",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_198_blackd": {
+      "realName": "魏斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%AE%AF%E4%BD%BF",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "风雪过境 BI-1 行动前剧情",
+      "operatorName": "讯使",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_149_scave": {
+      "realName": "哈莫琳",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%B8%85%E9%81%93%E5%A4%AB",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "清道夫干员密录 1-1剧情",
+      "operatorName": "清道夫",
+      "retainedLanguages": []
+    },
+    "char_290_vigna": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "红豆",
+      "retainedLanguages": []
+    },
+    "char_151_myrtle": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "桃金娘",
+      "retainedLanguages": []
+    },
+    "char_452_bstalk": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "豆苗",
+      "retainedLanguages": []
+    },
+    "char_4208_wintim": {
+      "realName": "科谢尼娅·马尔科芙娜·涅留朵娃",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%86%AC%E6%97%B6",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "冬时的客观履历",
+      "operatorName": "冬时",
+      "archiveSection": "客观履历",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_130_doberm": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "杜宾",
+      "retainedLanguages": []
+    },
+    "char_289_gyuki": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "缠丸",
+      "retainedLanguages": []
+    },
+    "char_159_peacok": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "断罪者",
+      "retainedLanguages": []
+    },
+    "char_193_frostl": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "霜叶",
+      "retainedLanguages": []
+    },
+    "char_127_estell": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "艾丝黛尔",
+      "retainedLanguages": []
+    },
+    "char_185_frncat": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "慕斯",
+      "retainedLanguages": []
+    },
+    "char_301_cutter": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "刻刀",
+      "retainedLanguages": []
+    },
+    "char_337_utage": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "宴",
+      "retainedLanguages": []
+    },
+    "char_271_spikes": {
+      "realName": "兰道尔·霍夫斯塔特",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%8A%B3%E6%B1%80",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "芳汀的干员密录",
+      "operatorName": "芳汀",
+      "retainedLanguages": []
+    },
+    "char_4067_lolxh": {
+      "realName": "罗小黑",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%BD%97%E5%B0%8F%E9%BB%91",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "《罗小黑战记》动画官方资料",
+      "operatorName": "罗小黑",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4063_quartz": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "石英",
+      "retainedLanguages": []
+    },
+    "char_491_humus": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "休谟斯",
+      "retainedLanguages": []
+    },
+    "char_445_wscoot": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "骋风",
+      "retainedLanguages": []
+    },
+    "char_237_gravel": {
+      "realName": "塞诺蜜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%A0%BE",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "砾的信赖提升后交谈3语音",
+      "operatorName": "砾",
+      "retainedLanguages": []
+    },
+    "char_272_strong": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "孑",
+      "retainedLanguages": []
+    },
+    "char_236_rope": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "暗索",
+      "retainedLanguages": []
+    },
+    "char_4170_hdbell": {
+      "realName": "梅里塔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%A1%8C%E9%93%83"
+      ],
+      "evidence": "游戏基础档案或客观履历明确记录姓名。",
+      "operatorName": "行铃",
+      "archiveSection": "客观履历",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_117_myrrh": {
+      "realName": "阿德莱",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%9C%AB%E8%8D%AF",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "末药干员密录 1-1剧情",
+      "operatorName": "末药",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_187_ccheal": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "嘉维尔",
+      "retainedLanguages": []
+    },
+    "char_298_susuro": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "苏苏洛",
+      "retainedLanguages": []
+    },
+    "char_181_flower": {
+      "realName": "莱娜·阿苏普欧洛",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%B0%83%E9%A6%99%E5%B8%88",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "撷英调香师的周年庆典语音",
+      "operatorName": "调香师",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_385_finlpp": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "清流",
+      "retainedLanguages": []
+    },
+    "char_4041_chnut": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "褐果",
+      "retainedLanguages": []
+    },
+    "char_199_yak": {
+      "realName": "马特洪·耶克",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%A7%92%E5%B3%B0",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "风雪过境 BI-8 行动后剧情",
+      "operatorName": "角峰",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_150_snakek": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "蛇屠箱",
+      "retainedLanguages": []
+    },
+    "char_381_bubble": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "泡泡",
+      "retainedLanguages": []
+    },
+    "char_4130_luton": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "露托",
+      "retainedLanguages": []
+    },
+    "char_196_sunbr": {
+      "realName": "拉达·瓦卢耶娃",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%8F%A4%E7%B1%B3",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "乌萨斯的孩子们 SV-ST-3剧情、主题曲17-15行动前剧情",
+      "operatorName": "古米",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_260_durnar": {
+      "realName": "玛凯拉·春雷",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%9D%9A%E9%9B%B7",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "坚雷干员密录 2-1剧情",
+      "operatorName": "坚雷",
+      "retainedLanguages": []
+    },
+    "char_110_deepcl": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "深海色",
+      "retainedLanguages": []
+    },
+    "char_183_skgoat": {
+      "realName": "格拉西艾尔·魏格妮",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%9C%B0%E7%81%B5",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "地灵干员密录 1-1剧情",
+      "operatorName": "地灵",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_258_podego": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "波登可",
+      "retainedLanguages": []
+    },
+    "char_484_robrta": {
+      "realName": "罗比菈塔·贝克",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%BD%97%E6%AF%94%E8%8F%88%E5%A1%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "罗比菈塔的档案资料四",
+      "operatorName": "罗比菈塔",
+      "archiveSection": "档案资料四",
+      "retainedLanguages": []
+    },
+    "char_355_ethan": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "伊桑",
+      "retainedLanguages": []
+    },
+    "char_277_sqrrel": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "阿消",
+      "retainedLanguages": []
+    },
+    "char_4107_vrdant": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "维荻",
+      "retainedLanguages": []
+    },
+    "char_4165_ctrail": {
+      "realName": "克劳迪娅",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E4%BA%91%E8%BF%B9",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "云迹的干员密录剧情",
+      "operatorName": "云迹",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_128_plosis": {
+      "realName": "乔伊丝·摩尔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%99%BD%E9%9D%A2%E9%B8%AE",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "蚀刻章 “深暗之梦” 的介绍",
+      "operatorName": "白面鸮",
+      "retainedLanguages": []
+    },
+    "char_275_breeze": {
+      "realName": "格蕾丝·亚利桑那",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%BE%AE%E9%A3%8E",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "微风的客观履历",
+      "operatorName": "微风",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4163_rosesa": {
+      "realName": "帕斯卡拉",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%91%B0%E7%9B%90",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "出苍白海 EP-ST-1剧情",
+      "operatorName": "瑰盐",
+      "archiveSection": "档案资料三",
+      "retainedLanguages": []
+    },
+    "char_115_headbr": {
+      "realName": "索尼娅·米哈伊里芙娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%87%9B%E5%86%AC",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "乌萨斯的孩子们 SV-ST-3剧情、【人们，我们】活动宣传PV",
+      "operatorName": "凛冬",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_102_texas": {
+      "realName": "切利尼娜·德克萨斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "叙拉古人 IS-1 行动前剧情",
+      "operatorName": "德克萨斯",
+      "retainedLanguages": []
+    },
+    "char_349_chiave": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "贾维",
+      "retainedLanguages": []
+    },
+    "char_488_buildr": {
+      "realName": "安麦尔·安蒂萝丝",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%9D%92%E6%9E%B3",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "青枳的档案资料一",
+      "operatorName": "青枳",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_4023_rfalcn": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "红隼",
+      "retainedLanguages": []
+    },
+    "char_4199_makiri": {
+      "realName": "森内彻",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%9D%BE%E6%A1%90",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "松桐的客观履历",
+      "operatorName": "松桐",
+      "archiveSection": "客观履历",
+      "retainedLanguages": [
+        "en"
+      ]
+    },
+    "char_261_sddrag": {
+      "realName": "拉芙希妮·都柏林",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%8B%87%E8%8D%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲 9-19 行动前剧情，焰影苇草的档案资料三、四，挽歌燃烧殆尽 EA-7 行动前剧情",
+      "operatorName": "苇草",
+      "retainedLanguages": []
+    },
+    "char_496_wildmn": {
+      "realName": "艾沃娜·克鲁科夫斯卡",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%87%8E%E9%AC%83",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "红松林 PS-ST-3剧情",
+      "operatorName": "野鬃",
+      "archiveSection": "档案资料二",
+      "retainedLanguages": []
+    },
+    "char_1036_fang2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "历阵锐枪芬",
+      "retainedLanguages": []
+    },
+    "char_401_elysm": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "极境",
+      "retainedLanguages": []
+    },
+    "char_4119_wanqin": {
+      "realName": "禾生",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E4%B8%87%E9%A1%B7",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "怀黍离 HS-1 行动前剧情",
+      "operatorName": "万顷",
+      "archiveSection": "客观履历",
+      "retainedLanguages": [
+        "ja"
+      ]
+    },
+    "char_4237_jcinta": {
+      "realName": "嘉辛塔·坎贝尔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%98%89%E8%BE%9B%E5%A1%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "嘉辛塔的干员报到语音",
+      "operatorName": "嘉辛塔",
+      "retainedLanguages": []
+    },
+    "char_476_blkngt": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "夜半",
+      "retainedLanguages": []
+    },
+    "char_4147_mitm": {
+      "realName": "珀耳",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%B8%A1%E6%A1%A5",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "渡桥的客观履历",
+      "operatorName": "渡桥",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_497_ctable": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "晓歌",
+      "retainedLanguages": []
+    },
+    "char_4017_puzzle": {
+      "realName": "菲舍尔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%B0%9C%E5%9B%BE",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "照我以火 FC-2 行动前剧情",
+      "operatorName": "谜图",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4144_chilc": {
+      "realName": "齐尔查克·蒂姆斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%BD%90%E5%B0%94%E6%9F%A5%E5%85%8B",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "《迷宫饭》漫画官方资料",
+      "operatorName": "齐尔查克",
+      "retainedLanguages": []
+    },
+    "char_4052_surfer": {
+      "realName": "蒂拉",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%AF%BB%E6%BE%9C",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "不义之财 CV-ST-2剧情",
+      "operatorName": "寻澜",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_308_swire": {
+      "realName": "碧翠克斯·施怀雅",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%AF%97%E6%80%80%E9%9B%85",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲 5-2 行动前剧情",
+      "operatorName": "诗怀雅",
+      "retainedLanguages": []
+    },
+    "char_265_sophia": {
+      "realName": "佐菲娅",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%9E%AD%E5%88%83",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "鞭刃的客观履历",
+      "operatorName": "鞭刃",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4106_bryota": {
+      "realName": "埃尼斯·维瑟",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%8B%8D%E8%8B%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "苍苔的客观履历",
+      "operatorName": "苍苔",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4125_rdoc": {
+      "realName": "古斯塔夫·卡特伯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%8C%BB%E7%94%9F",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "医生的档案资料一、彩虹六号：围攻游戏资料",
+      "operatorName": "医生",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_4245_alga": {
+      "realName": "奥尔佳·达尼洛夫娜·特里波列娃",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%A5%A5%E5%B0%94%E4%BD%B3"
+      ],
+      "evidence": "游戏基础档案或客观履历明确记录姓名。",
+      "operatorName": "奥尔佳",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_106_franka": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "芙兰卡",
+      "retainedLanguages": []
+    },
+    "char_131_flameb": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "炎客",
+      "retainedLanguages": []
+    },
+    "char_154_morgan": {
+      "realName": "凯特·“摩根”·莫瑞根",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%91%A9%E6%A0%B9",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲 11-12 行动后剧情",
+      "operatorName": "摩根",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4142_laios": {
+      "realName": "莱欧斯·图丁",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%8E%B1%E6%AC%A7%E6%96%AF",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "《迷宫饭》漫画官方资料",
+      "operatorName": "莱欧斯",
+      "retainedLanguages": []
+    },
+    "char_155_tiger": {
+      "realName": "汉娜·“因陀罗”·杰克森",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%9B%A0%E9%99%80%E7%BD%97",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲【破碎日冕】 未署名的笔记本 第七记录点",
+      "operatorName": "因陀罗",
+      "retainedLanguages": []
+    },
+    "char_415_flint": {
+      "realName": "克玛尔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%87%A7%E7%9F%B3",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "密林悍将归来 RI-6 行动前剧情",
+      "operatorName": "燧石",
+      "retainedLanguages": []
+    },
+    "char_157_dagda": {
+      "realName": "伊莎贝尔·“达格达”·孟塔古",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%BE%BE%E6%A0%BC%E8%BE%BE",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "达格达的信物描述",
+      "operatorName": "达格达",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_140_whitew": {
+      "realName": "拉普兰德·萨卢佐",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%8B%89%E6%99%AE%E5%85%B0%E5%BE%B7",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "叙拉古人 IS-ST-1剧情",
+      "operatorName": "拉普兰德",
+      "retainedLanguages": []
+    },
+    "char_294_ayer": {
+      "realName": "艾尔斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%96%AD%E5%B4%96",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "莱恩哈特 的档案资料四",
+      "operatorName": "断崖",
+      "retainedLanguages": []
+    },
+    "char_194_leto": {
+      "realName": "罗莎琳·塔季扬诺夫娜·拉里娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%83%88%E5%A4%8F",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "烈夏的客观履历",
+      "operatorName": "烈夏",
+      "archiveSection": "客观履历",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4083_chimes": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "铎铃",
+      "retainedLanguages": []
+    },
+    "char_252_bibeak": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "柏喙",
+      "retainedLanguages": []
+    },
+    "char_459_tachak": {
+      "realName": "亚历山大·塞纳维耶夫",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%88%98%E8%BD%A6",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "战车的档案资料一、彩虹六号：围攻游戏资料",
+      "operatorName": "战车",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_143_ghost": {
+      "realName": "劳伦缇娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%B9%BD%E7%81%B5%E9%B2%A8",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "幽灵鲨干员密录 2-1剧情",
+      "operatorName": "幽灵鲨",
+      "retainedLanguages": []
+    },
+    "char_356_broca": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "布洛卡",
+      "retainedLanguages": []
+    },
+    "char_4126_fuze": {
+      "realName": "舒赫拉特·柯西克巴耶夫",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%AF%BC%E7%81%AB%E7%B4%A2",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "导火索的档案资料一、彩虹六号：围攻游戏资料",
+      "operatorName": "导火索",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_4166_varkis": {
+      "realName": "赞索斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%91%86%E6%B8%A1%E4%BA%BA",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "摆渡人的客观履历",
+      "operatorName": "摆渡人",
+      "archiveSection": "客观履历",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_274_astesi": {
+      "realName": "阿丝忒希娅·乌比卡",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%98%9F%E6%9E%81",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "特米米干员密录 1-1剧情",
+      "operatorName": "星极",
+      "retainedLanguages": []
+    },
+    "char_333_sidero": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "铸铁",
+      "retainedLanguages": []
+    },
+    "char_475_akafyu": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "赤冬",
+      "retainedLanguages": []
+    },
+    "char_1030_noirc2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "火龙S黑角",
+      "retainedLanguages": []
+    },
+    "char_421_crow": {
+      "realName": "拉菲艾拉·席尔瓦",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%BE%BD%E6%AF%9B%E7%AC%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "羽毛笔的档案资料二",
+      "operatorName": "羽毛笔",
+      "archiveSection": "档案资料二",
+      "retainedLanguages": []
+    },
+    "char_4066_highmo": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "海沫",
+      "retainedLanguages": []
+    },
+    "char_486_takila": {
+      "realName": "埃内斯托·萨拉斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%BE%99%E8%88%8C%E5%85%B0",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "龙舌兰的客观履历",
+      "operatorName": "龙舌兰",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4131_odda": {
+      "realName": "奥达",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%A5%A5%E8%BE%BE",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "奥达的干员报到语音",
+      "operatorName": "奥达",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_4187_graceb": {
+      "realName": "努艾达",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%81%86%E9%9F%B3",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "众生行记 MT-ST-1剧情",
+      "operatorName": "聆音",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_4185_amoris": {
+      "realName": "祐天寺若麦",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%A5%90%E5%A4%A9%E5%AF%BA%E8%8B%A5%E9%BA%A6",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "《Ave Mujica》动画官方资料",
+      "operatorName": "祐天寺若麦",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_394_hadiya": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "哈蒂娅",
+      "retainedLanguages": []
+    },
+    "char_1049_catap2": {
+      "realName": "阿莱塔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "空爆"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%9B%B7%E7%8B%BC%E9%BE%99S%E7%A9%BA%E7%88%86",
+        "https://wiki.biligame.com/arknights/%E7%A9%BA%E7%88%86",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "空爆干员密录 1-1剧情",
+      "samePersonAs": "空爆",
+      "operatorName": "雷狼龙S空爆",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_129_bluep": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "蓝毒",
+      "retainedLanguages": []
+    },
+    "char_204_platnm": {
+      "realName": "欣特莱雅",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%99%BD%E9%87%91",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "红松林 PS-ST-7剧情",
+      "operatorName": "白金",
+      "retainedLanguages": []
+    },
+    "char_367_swllow": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "灰喉",
+      "retainedLanguages": []
+    },
+    "char_365_aprl": {
+      "realName": "爱尔莉",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%9B%9B%E6%9C%88",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "四月干员密录 1-1剧情",
+      "operatorName": "四月",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_1021_kroos2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "寒芒克洛丝",
+      "retainedLanguages": []
+    },
+    "char_498_inside": {
+      "realName": "里凯莱·科伦波",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%9A%90%E7%8E%B0",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "空想花庭 HE-2 行动后剧情",
+      "operatorName": "隐现",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_219_meteo": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "陨星",
+      "retainedLanguages": []
+    },
+    "char_379_sesa": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "慑砂",
+      "retainedLanguages": []
+    },
+    "char_4078_bdhkgt": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "截云",
+      "retainedLanguages": []
+    },
+    "char_279_excu": {
+      "realName": "费德里科·吉亚洛",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%80%81%E8%91%AC%E4%BA%BA",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "圣约送葬人 官方介绍动态",
+      "operatorName": "送葬人",
+      "retainedLanguages": []
+    },
+    "char_346_aosta": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "奥斯塔",
+      "retainedLanguages": []
+    },
+    "char_4203_kichi": {
+      "realName": "吉星",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%90%89%E6%98%9F",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "吉星的档案资料四",
+      "operatorName": "吉星",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_4213_skybx": {
+      "realName": "高登·谭农",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%A4%A9%E7%A9%BA%E7%9B%92",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "天空盒的客观履历",
+      "operatorName": "天空盒",
+      "archiveSection": "客观履历",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4218_aigis": {
+      "realName": "埃癸斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%9F%83%E7%99%B8%E6%96%AF"
+      ],
+      "evidence": "游戏基础档案或客观履历明确记录姓名。",
+      "operatorName": "埃癸斯",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_002_amiya": {
+      "realName": "阿米娅",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%98%BF%E7%B1%B3%E5%A8%85",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "巴别塔 BB-ST-3剧情",
+      "operatorName": "阿米娅",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_405_absin": {
+      "realName": "卓娅",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%8B%A6%E8%89%BE",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "乌萨斯的孩子们 SV-ST-7剧情",
+      "operatorName": "苦艾",
+      "retainedLanguages": []
+    },
+    "char_411_tomimi": {
+      "realName": "特米米",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%89%B9%E7%B1%B3%E7%B1%B3",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "森蚺 的档案资料一",
+      "operatorName": "特米米",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_466_qanik": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "雪绒",
+      "retainedLanguages": []
+    },
+    "char_166_skfire": {
+      "realName": "艾塞尔芙蕾·尤利叶·蒙贝兰",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%A4%A9%E7%81%AB",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "阴云火花 TB-ST-1剧情",
+      "operatorName": "天火",
+      "retainedLanguages": []
+    },
+    "char_306_leizi": {
+      "realName": "麟青砚",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%83%8A%E8%9B%B0",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "将进酒 IW-9 行动后剧情",
+      "operatorName": "惊蛰",
+      "retainedLanguages": []
+    },
+    "char_135_halo": {
+      "realName": "阿丝忒吉妮·乌比卡",
+      "status": "confirmed",
+      "note": "入学后改用埃琳娜·乌比卡一名。",
+      "aliases": [
+        "埃琳娜·乌比卡"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%98%9F%E6%BA%90",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "星源的档案资料二＆ 星极 干员密录 1-1剧情整合",
+      "operatorName": "星源",
+      "retainedLanguages": []
+    },
+    "char_344_beewax": {
+      "realName": "安克赫娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%9C%9C%E8%9C%A1",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "卡涅利安 干员密录 1-1剧情",
+      "operatorName": "蜜蜡",
+      "retainedLanguages": []
+    },
+    "char_373_lionhd": {
+      "realName": "莱恩哈特",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%8E%B1%E6%81%A9%E5%93%88%E7%89%B9",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "莱恩哈特模组1 背景故事",
+      "operatorName": "莱恩哈特",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_341_sntlla": {
+      "realName": "西蒙娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%AF%92%E6%AA%80",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "战地秘闻 「北极星」剧情",
+      "operatorName": "寒檀",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4031_liesel": {
+      "realName": "莉泽尔·梅明格",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%A4%8D%E5%A5%8F",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "十字路口故事集-未至之音剧情",
+      "operatorName": "复奏",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_388_mint": {
+      "realName": "埃莉诺",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%96%84%E7%BB%BF",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "薄绿干员密录 1-1剧情",
+      "operatorName": "薄绿",
+      "retainedLanguages": []
+    },
+    "char_338_iris": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "爱丽丝",
+      "retainedLanguages": []
+    },
+    "char_297_hamoni": {
+      "realName": "洛西莉",
+      "status": "confirmed",
+      "note": "进入情报系统后使用阿赫茉妮一名。",
+      "aliases": [
+        "阿赫茉妮"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%92%8C%E5%BC%A6",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "和弦干员密录 1-1剧情",
+      "operatorName": "和弦",
+      "retainedLanguages": []
+    },
+    "char_4110_delphn": {
+      "realName": "戴菲恩·温德米尔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%88%B4%E8%8F%B2%E6%81%A9",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲 12-20 行动前剧情",
+      "operatorName": "戴菲恩",
+      "archiveSection": "档案资料三",
+      "retainedLanguages": []
+    },
+    "char_1011_lava2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "炎狱炎熔",
+      "retainedLanguages": []
+    },
+    "char_489_serum": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "蚀清",
+      "retainedLanguages": []
+    },
+    "char_446_aroma": {
+      "realName": "阿罗玛·里纳迪",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%98%BF%E7%BD%97%E7%8E%9B",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "阿罗玛的客观履历",
+      "operatorName": "阿罗玛",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4013_kjera": {
+      "realName": "耶拉冈德",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%80%B6%E6%8B%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "耶拉的档案资料四",
+      "operatorName": "耶拉",
+      "archiveSection": "档案资料四",
+      "retainedLanguages": []
+    },
+    "char_4040_rockr": {
+      "realName": "罗谢尔·洛克威尔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%B4%9B%E6%B4%9B",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "洛洛干员密录 1-1剧情",
+      "operatorName": "洛洛",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4054_malist": {
+      "realName": "斯第奇·画布",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%87%B3%E7%AE%80",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "百炼嘉维尔 的档案资料二",
+      "operatorName": "至简",
+      "retainedLanguages": []
+    },
+    "char_4236_tmslot": {
+      "realName": "阿梅利亚",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%97%B6%E9%9A%99",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "直到大地变成一颗酸橙 TO-3剧情",
+      "operatorName": "时隙",
+      "archiveSection": "档案资料三",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_499_kaitou": {
+      "realName": "海因茨",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%8A%98%E5%85%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "折光的客观履历",
+      "operatorName": "折光",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4081_warmy": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "温米",
+      "retainedLanguages": []
+    },
+    "char_4198_christ": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "Miss.Christine",
+      "retainedLanguages": []
+    },
+    "char_4164_tecno": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "特克诺",
+      "retainedLanguages": []
+    },
+    "char_242_otter": {
+      "realName": "梅尔·斯托尼",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%A2%85%E5%B0%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "梅尔模组1 背景故事",
+      "operatorName": "梅尔",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_336_folivo": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "稀音",
+      "retainedLanguages": []
+    },
+    "char_4140_lasher": {
+      "realName": "拉恕尔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%A1%A1%E6%B2%99",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "衡沙模组1 背景故事",
+      "operatorName": "衡沙",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_108_silent": {
+      "realName": "奥利维亚·赫默",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%B5%AB%E9%BB%98",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "赫默的干员报到语音",
+      "operatorName": "赫默",
+      "retainedLanguages": []
+    },
+    "char_171_bldsk": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "华法琳",
+      "retainedLanguages": []
+    },
+    "char_345_folnic": {
+      "realName": "路易莎",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E4%BA%9A%E5%8F%B6",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "遗尘漫步 WD-2 行动前剧情",
+      "operatorName": "亚叶",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4196_reckpr": {
+      "realName": "云青萍",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%BD%95%E6%AD%A6%E5%AE%98",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "录武官的客观履历",
+      "operatorName": "录武官",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_348_ceylon": {
+      "realName": "锡兰·道尔科斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%94%A1%E5%85%B0",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "火蓝之心 OF-1 行动后剧情",
+      "operatorName": "锡兰",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_436_whispr": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "絮雨",
+      "retainedLanguages": []
+    },
+    "char_4173_nowell": {
+      "realName": "诺威尔·米尔特内",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%AF%BA%E5%A8%81%E5%B0%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "诺威尔的档案资料三",
+      "operatorName": "诺威尔",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_402_tuye": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "图耶",
+      "retainedLanguages": []
+    },
+    "char_473_mberry": {
+      "realName": "谷宁宁",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%A1%91%E8%91%9A",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "桑葚干员密录 1-1剧情",
+      "operatorName": "桑葚",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_449_glider": {
+      "realName": "佐伊·伯里斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%9C%9C%E8%8E%93",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "蜜莓干员密录 1-1剧情",
+      "operatorName": "蜜莓",
+      "retainedLanguages": []
+    },
+    "char_4114_harold": {
+      "realName": "哈洛德·克雷加文",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%93%88%E6%B4%9B%E5%BE%B7",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "银心湖列车 RS-ST-1剧情",
+      "operatorName": "哈洛德",
+      "retainedLanguages": []
+    },
+    "char_1024_hbisc2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "濯尘芙蓉",
+      "retainedLanguages": []
+    },
+    "char_494_vendla": {
+      "realName": "玛格达尔·肖",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%88%BA%E7%8E%AB",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "刺玫的客观履历",
+      "operatorName": "刺玫",
+      "archiveSection": "客观履历",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4071_peper": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "明椒",
+      "retainedLanguages": []
+    },
+    "char_4139_papyrs": {
+      "realName": "阿娜特·艾尔-艾伊丁",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%8E%8E%E8%8D%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "太阳甩在身后 AS-1 行动前剧情",
+      "operatorName": "莎草",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4224_turdus": {
+      "realName": "乌克西克",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E4%B9%8C%E5%95%BE",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "乌啾的档案资料一",
+      "operatorName": "乌啾",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_4222_taraxa": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "风絮",
+      "retainedLanguages": []
+    },
+    "char_148_nearl": {
+      "realName": "玛嘉烈·临光",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E4%B8%B4%E5%85%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "临光的干员报到语音",
+      "operatorName": "临光",
+      "retainedLanguages": []
+    },
+    "char_226_hmau": {
+      "realName": "高希声",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%90%BD",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "吽干员密录 1-1剧情",
+      "operatorName": "吽",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4109_baslin": {
+      "realName": "米夏埃尔·沃尔夫冈",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%B7%B1%E5%BE%8B",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "众生行记 MT-5 行动前剧情",
+      "operatorName": "深律",
+      "retainedLanguages": []
+    },
+    "char_4143_sensi": {
+      "realName": "森西",
+      "status": "confirmed",
+      "note": "伊兹甘达是其出身地称谓。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%A3%AE%E8%A5%BF",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "《迷宫饭》漫画官方资料",
+      "operatorName": "森西",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_144_red": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "红",
+      "retainedLanguages": []
+    },
+    "char_243_waaifu": {
+      "realName": "槐琥",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%A7%90%E7%90%A5",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "槐琥干员密录 1-1剧情",
+      "operatorName": "槐琥",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_214_kafka": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "卡夫卡",
+      "retainedLanguages": []
+    },
+    "char_455_nothin": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "乌有",
+      "retainedLanguages": []
+    },
+    "char_4155_talr": {
+      "realName": "卢奇诺·德蒙塔诺",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%A3%81%E5%BA%A6",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "裁度的客观履历档案",
+      "operatorName": "裁度",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_107_liskam": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "雷蛇",
+      "retainedLanguages": []
+    },
+    "char_4137_udflow": {
+      "realName": "西昆妲",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%B7%B1%E5%B7%A1",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "深巡的客观履历",
+      "operatorName": "深巡",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_201_moeshd": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "可颂",
+      "retainedLanguages": []
+    },
+    "char_325_bison": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "拜松",
+      "retainedLanguages": []
+    },
+    "char_163_hpsts": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "火神",
+      "retainedLanguages": []
+    },
+    "char_4207_branch": {
+      "realName": "安雅·伊万诺夫娜·斯米尔诺娃",
+      "status": "confirmed",
+      "note": "别乔克为常用名。",
+      "aliases": [
+        "别乔克"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%8A%98%E6%A1%A0",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "折桠的档案资料一、折桠的客观履历",
+      "operatorName": "折桠",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_378_asbest": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "石棉",
+      "retainedLanguages": []
+    },
+    "char_4025_aprot2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "暮落",
+      "retainedLanguages": []
+    },
+    "char_4047_pianst": {
+      "realName": "威廉·菲赫特·车尔尼",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%BD%A6%E5%B0%94%E5%B0%BC",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "车尔尼的档案资料一",
+      "operatorName": "车尔尼",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_457_blitz": {
+      "realName": "伊莱亚斯·库兹",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%97%AA%E5%87%BB",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "闪击的档案资料一、彩虹六号：围攻游戏资料",
+      "operatorName": "闪击",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_304_zebra": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "暴雨",
+      "retainedLanguages": []
+    },
+    "char_431_ashlok": {
+      "realName": "格蕾纳蒂·卡利斯卡",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%81%B0%E6%AF%AB",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "灰毫的客观履历",
+      "operatorName": "灰毫",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_493_firwhl": {
+      "realName": "阿格妮",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%81%AB%E5%93%A8",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "火哨干员密录 1-1剧情",
+      "operatorName": "火哨",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_422_aurora": {
+      "realName": "洛拉",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%9E%81%E5%85%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "极光的晋升记录",
+      "operatorName": "极光",
+      "archiveSection": "晋升记录",
+      "retainedLanguages": []
+    },
+    "char_464_cement": {
+      "realName": "夏娜·穆伊曼",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%B4%8B%E7%81%B0",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "洋灰的客观履历",
+      "operatorName": "洋灰",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4148_philae": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "菲莱",
+      "retainedLanguages": []
+    },
+    "char_4225_tanya": {
+      "realName": "瑭雅·艾利卢耶娃",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%A3%82%E5%93%8D",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲17-5剧情",
+      "operatorName": "裂响",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4169_caledo": {
+      "realName": "卡莱朵",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%95%9C%E5%8C%A0"
+      ],
+      "evidence": "游戏基础档案或客观履历明确记录姓名。",
+      "operatorName": "镜匠",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_145_prove": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "普罗旺斯",
+      "retainedLanguages": []
+    },
+    "char_4006_melnte": {
+      "realName": "布雷娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%8E%AB%E6%8B%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "玫拉干员密录 1-1剧情",
+      "operatorName": "玫拉",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_158_milu": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "守林人",
+      "retainedLanguages": []
+    },
+    "char_218_cuttle": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "安哲拉",
+      "retainedLanguages": []
+    },
+    "char_4014_lunacu": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "子月",
+      "retainedLanguages": []
+    },
+    "char_363_toddi": {
+      "realName": "阿丽安罗特·布洛德韦德",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%86%94%E6%B3%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "熔泉的干员报到语音",
+      "operatorName": "熔泉",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4043_erato": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "埃拉托",
+      "retainedLanguages": []
+    },
+    "char_4221_ju": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "矩",
+      "retainedLanguages": []
+    },
+    "char_1027_greyy2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "承曦格雷伊",
+      "retainedLanguages": []
+    },
+    "char_4104_coldst": {
+      "realName": "安娜·米特朗",
+      "status": "confirmed",
+      "note": "海伦娜、玛德琳为其先后使用的化名。",
+      "aliases": [
+        "海伦娜",
+        "玛德琳"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%86%B0%E9%85%BF",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "冰酿的档案资料三 由冰酿档案三可知，寻人启事和三份悬赏令描述的人物均为冰酿。根据四份文件中提到的人物年龄，可知安娜·米特朗为其本名，海伦娜、玛德琳均为化名",
+      "operatorName": "冰酿",
+      "archiveSection": "档案资料三",
+      "retainedLanguages": []
+    },
+    "char_4211_snhunt": {
+      "realName": "茱安娜·佩尔罗契",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%9B%AA%E7%8C%8E",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "雪猎的档案资料三、宣传介绍",
+      "operatorName": "雪猎",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4177_brigid": {
+      "realName": "布莉吉",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%B0%B4%E7%81%AF%E5%BF%83",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "挽歌燃烧殆尽 EA-1 行动前剧情",
+      "operatorName": "水灯心",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4015_spuria": {
+      "realName": "斯普莉雅",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%A9%BA%E6%9E%84",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "空构的客观履历档案",
+      "operatorName": "空构",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_173_slchan": {
+      "realName": "恩希亚·希瓦艾什",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%B4%96%E5%BF%83",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "崖心的档案资料三 & 风雪过境 BI-1 行动前剧情整合",
+      "operatorName": "崖心",
+      "retainedLanguages": []
+    },
+    "char_383_snsant": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "雪雉",
+      "retainedLanguages": []
+    },
+    "char_4105_almond": {
+      "realName": "罗拉·阿里亚斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%9D%8F%E4%BB%81",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "杏仁的客观履历档案",
+      "operatorName": "杏仁",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_174_slbell": {
+      "realName": "恩雅·希瓦艾什",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%88%9D%E9%9B%AA",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "初雪的档案资料四 & 风雪过境 BI-4 行动前剧情整合",
+      "operatorName": "初雪",
+      "retainedLanguages": []
+    },
+    "char_254_vodfox": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "巫恋",
+      "retainedLanguages": []
+    },
+    "char_4079_haini": {
+      "realName": "卢契拉",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%B5%B7%E9%9C%93",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "海霓的客观履历",
+      "operatorName": "海霓",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_393_toledo": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "德·托莱多",
+      "retainedLanguages": []
+    },
+    "char_195_glassb": {
+      "realName": "安娜·莫罗佐娃",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E7%90%86",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "乌萨斯的孩子们 SV-ST-2剧情",
+      "operatorName": "真理",
+      "retainedLanguages": []
+    },
+    "char_326_glacus": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "格劳克斯",
+      "retainedLanguages": []
+    },
+    "char_4032_provs": {
+      "realName": "黛丝特",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E4%BD%86%E4%B9%A6",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "但书客观履历",
+      "operatorName": "但书",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4122_grabds": {
+      "realName": "小满",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%B0%8F%E6%BB%A1",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "小满的晋升记录",
+      "operatorName": "小满",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_433_windft": {
+      "realName": "甘特",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%8E%A0%E9%A3%8E",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "掠风干员密录 1-1剧情",
+      "operatorName": "掠风",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4162_cathy": {
+      "realName": "凯瑟琳·弗莱彻",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%87%AF%E7%91%9F%E7%90%B3",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "凯瑟琳的干员密录剧情",
+      "operatorName": "凯瑟琳",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4178_alanna": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "阿兰娜",
+      "retainedLanguages": []
+    },
+    "char_101_sora": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "空",
+      "retainedLanguages": []
+    },
+    "char_4045_heidi": {
+      "realName": "海蒂·汤姆森",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%B5%B7%E8%92%82",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "海蒂的档案资料二",
+      "operatorName": "海蒂",
+      "archiveSection": "档案资料二",
+      "retainedLanguages": []
+    },
+    "char_4184_dolris": {
+      "realName": "三角初华",
+      "status": "confirmed",
+      "note": "采用合作活动游戏基础档案的姓名记录。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E4%B8%89%E8%A7%92%E5%88%9D%E5%8D%8E",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "《Ave Mujica》动画官方资料",
+      "operatorName": "三角初华",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_343_tknogi": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "月禾",
+      "retainedLanguages": []
+    },
+    "char_4019_ncdeer": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "九色鹿",
+      "retainedLanguages": []
+    },
+    "char_492_quercu": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "夏栎",
+      "retainedLanguages": []
+    },
+    "char_4172_xingzh": {
+      "realName": "宁茵",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%A1%8C%E7%AE%B8",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "相见欢 OR-6 行动前剧情",
+      "operatorName": "行箸",
+      "retainedLanguages": []
+    },
+    "char_1022_flwr2": {
+      "realName": "莱娜·阿苏普欧洛",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "调香师"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%92%B7%E8%8B%B1%E8%B0%83%E9%A6%99%E5%B8%88",
+        "https://wiki.biligame.com/arknights/%E8%B0%83%E9%A6%99%E5%B8%88",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "撷英调香师的周年庆典语音",
+      "samePersonAs": "调香师",
+      "operatorName": "撷英调香师",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4102_threye": {
+      "realName": "艾尔启",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%87%9B%E8%A7%86",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "眠于树影之中 FD-ST-7剧情",
+      "operatorName": "凛视",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_487_bobb": {
+      "realName": "埃利西奥",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%B3%A2%E5%8D%9C",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "波卜的客观履历",
+      "operatorName": "波卜",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4223_botany": {
+      "realName": "季申娜·维克托罗夫娜·别利亚耶娃",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E4%BC%AF%E5%A1%94%E5%B0%BC",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "伯塔尼的客观履历",
+      "operatorName": "伯塔尼",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4219_yukari": {
+      "realName": "岳羽由加莉",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%B2%B3%E7%BE%BD%E7%94%B1%E5%8A%A0%E8%8E%89"
+      ],
+      "evidence": "游戏基础档案或客观履历明确记录姓名。",
+      "operatorName": "岳羽由加莉",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_4234_pedro": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "佩德洛",
+      "retainedLanguages": []
+    },
+    "char_4244_tocka": {
+      "realName": "费奥多尔·弗拉基米罗维奇",
+      "status": "partial",
+      "note": "档案另有被遮蔽的姓氏，此处仅列已公开部分。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%86%BB%E6%B2%B3"
+      ],
+      "evidence": "游戏基础档案或客观履历明确记录姓名。",
+      "operatorName": "冻河",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_215_mantic": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "狮蝎",
+      "retainedLanguages": []
+    },
+    "char_478_kirara": {
+      "realName": "云母",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%BB%AE%E8%89%AF",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "绮良密录 2-1剧情",
+      "operatorName": "绮良",
+      "retainedLanguages": []
+    },
+    "char_4186_tmoris": {
+      "realName": "八幡海铃",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%85%AB%E5%B9%A1%E6%B5%B7%E9%93%83",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "《Ave Mujica》动画官方资料",
+      "operatorName": "八幡海铃",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_241_panda": {
+      "realName": "万笙笙",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%A3%9F%E9%93%81%E5%85%BD",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "食铁兽干员密录 1-1剧情",
+      "operatorName": "食铁兽",
+      "retainedLanguages": []
+    },
+    "char_4036_forcer": {
+      "realName": "艾泽尔·帕斯托莱",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%A7%81%E8%A1%8C%E8%80%85",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "见行者的档案资料一",
+      "operatorName": "见行者",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_451_robin": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "罗宾",
+      "retainedLanguages": []
+    },
+    "char_458_rfrost": {
+      "realName": "蒂娜",
+      "status": "confirmed",
+      "note": "外文全名为 Tina Lin Tsang。",
+      "aliases": [
+        "Tina Lin Tsang"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%9C%9C%E5%8D%8E",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "霜华的档案资料一、彩虹六号：围攻游戏资料",
+      "operatorName": "霜华",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_4171_wulfen": {
+      "realName": "穆丽儿",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%92%BC%E9%93%85",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "钼铅的模组故事",
+      "operatorName": "钼铅",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_369_bena": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "贝娜",
+      "retainedLanguages": []
+    },
+    "char_4016_kazema": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "风丸",
+      "retainedLanguages": []
+    },
+    "char_4124_iana": {
+      "realName": "妮科·梅捷",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%8F%8C%E6%9C%88",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "双月的档案资料一、彩虹六号：围攻游戏资料",
+      "operatorName": "双月",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_4183_mortis": {
+      "realName": "若叶睦",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%8B%A5%E5%8F%B6%E7%9D%A6",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "《Ave Mujica》动画官方资料",
+      "operatorName": "若叶睦",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_4151_tinman": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "锡人",
+      "retainedLanguages": []
+    },
+    "char_4232_hbound": {
+      "realName": "纳乔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%97%85%E9%AA%A8"
+      ],
+      "evidence": "游戏基础档案或客观履历明确记录姓名。",
+      "operatorName": "旅骨",
+      "archiveSection": "客观履历",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4191_tippi": {
+      "realName": "蒂比·布克",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%92%82%E6%AF%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "蒂比的干员报到语音",
+      "operatorName": "蒂比",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_103_angel": {
+      "realName": "蕾缪乐",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%83%BD%E5%A4%A9%E4%BD%BF",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "莫斯提马 干员密录 1-1剧情",
+      "operatorName": "能天使",
+      "retainedLanguages": []
+    },
+    "char_332_archet": {
+      "realName": "席德佳",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%A9%BA%E5%BC%A6",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "空弦的客观履历",
+      "operatorName": "空弦",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_456_ash": {
+      "realName": "艾丽萨·科恩",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%81%B0%E7%83%AC",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "灰烬的档案资料一、彩虹六号：围攻游戏资料",
+      "operatorName": "灰烬",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_340_shwaz": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "黑",
+      "retainedLanguages": []
+    },
+    "char_4055_bgsnow": {
+      "realName": "阿芙朵嘉·尼古拉耶芙娜·伊万诺娃",
+      "status": "confirmed",
+      "note": "入职时使用阿芙朵嘉·锐笔，完整姓名见活动剧情。",
+      "aliases": [
+        "阿芙朵嘉",
+        "阿芙朵嘉·锐笔"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%B8%BF%E9%9B%AA",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "长夏狂欢季 IC-8 行动前剧情",
+      "operatorName": "鸿雪",
+      "retainedLanguages": []
+    },
+    "char_1048_orchd2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "焰狐龙梓兰",
+      "retainedLanguages": []
+    },
+    "char_430_fartth": {
+      "realName": "查丝汀娜·瓦伦泰",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%BF%9C%E7%89%99",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "远牙的档案资料三",
+      "operatorName": "远牙",
+      "archiveSection": "档案资料三",
+      "retainedLanguages": []
+    },
+    "char_4193_lemuen": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "蕾缪安",
+      "retainedLanguages": []
+    },
+    "char_113_cqbw": {
+      "realName": "维什戴尔",
+      "status": "confirmed",
+      "note": "特蕾西娅赋予的名字；W为曾使用的代号。",
+      "aliases": [
+        "W",
+        "维什戴尔"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/W",
+        "https://wiki.biligame.com/arknights/%E7%BB%B4%E4%BB%80%E6%88%B4%E5%B0%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "维什戴尔的档案资料四",
+      "samePersonAs": "维什戴尔",
+      "operatorName": "W",
+      "retainedLanguages": []
+    },
+    "char_300_phenxi": {
+      "realName": "菲亚梅塔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%8F%B2%E4%BA%9A%E6%A2%85%E5%A1%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "菲亚梅塔的精英化晋升1语音",
+      "operatorName": "菲亚梅塔",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_197_poca": {
+      "realName": "娜塔莉娅·安德烈耶维娜·罗斯托娃",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%97%A9%E9%9C%B2",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "乌萨斯的孩子们 SV-ST-4剧情",
+      "operatorName": "早露",
+      "retainedLanguages": []
+    },
+    "char_2012_typhon": {
+      "realName": "提丰",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%8F%90%E4%B8%B0",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "提丰的干员报到语音",
+      "operatorName": "提丰",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_391_rosmon": {
+      "realName": "纳西莎",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%BF%B7%E8%BF%AD%E9%A6%99",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "孤星 CW-ST-2剧情",
+      "operatorName": "迷迭香",
+      "retainedLanguages": []
+    },
+    "char_1035_wisdel": {
+      "realName": "维什戴尔",
+      "status": "confirmed",
+      "note": "特蕾西娅赋予的名字；W为曾使用的代号。",
+      "aliases": [
+        "W"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%BB%B4%E4%BB%80%E6%88%B4%E5%B0%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "维什戴尔的档案资料四",
+      "operatorName": "维什戴尔",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_1013_chen2": {
+      "realName": "陈晖洁",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "陈"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%81%87%E6%97%A5%E5%A8%81%E9%BE%99%E9%99%88",
+        "https://wiki.biligame.com/arknights/%E9%99%88",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "蚀刻章 “决心” 的介绍 ",
+      "samePersonAs": "陈",
+      "operatorName": "假日威龙陈",
+      "retainedLanguages": []
+    },
+    "char_4117_ray": {
+      "realName": "莱叶菈",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%8E%B1%E4%BC%8A",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "莱伊的档案资料二",
+      "operatorName": "莱伊",
+      "archiveSection": "档案资料二",
+      "retainedLanguages": []
+    },
+    "char_4138_narant": {
+      "realName": "娜仁图亚·卡普丹",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%A8%9C%E4%BB%81%E5%9B%BE%E4%BA%9A",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "娜仁图亚的干员报到语音",
+      "operatorName": "娜仁图亚",
+      "archiveSection": "档案资料三",
+      "retainedLanguages": []
+    },
+    "char_112_siege": {
+      "realName": "亚历山德莉娜·维娜·维多利亚",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%8E%A8%E8%BF%9B%E4%B9%8B%E7%8E%8B",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲 11-10 剧情",
+      "operatorName": "推进之王",
+      "retainedLanguages": []
+    },
+    "char_222_bpipe": {
+      "realName": "菲奥娜·杨",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%A3%8E%E7%AC%9B",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "照我以火 FC-7 行动前剧情",
+      "operatorName": "风笛",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_362_saga": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "嵯峨",
+      "retainedLanguages": []
+    },
+    "char_4026_vulpis": {
+      "realName": "英格丽",
+      "status": "confirmed",
+      "note": "已按本人意愿省略旧姓氏。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%BF%8D%E5%86%AC",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "忍冬的客观履历",
+      "operatorName": "忍冬",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_479_sleach": {
+      "realName": "简·薇洛",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%90%B4%E6%9F%B3",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲 9-3 行动后剧情",
+      "operatorName": "琴柳",
+      "archiveSection": "档案资料三",
+      "retainedLanguages": []
+    },
+    "char_420_flamtl": {
+      "realName": "索娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%84%B0%E5%B0%BE",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "焰尾招聘合同 介绍",
+      "operatorName": "焰尾",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_427_vigil": {
+      "realName": "莱昂图索·贝洛内",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E4%BC%BA%E5%A4%9C",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "叙拉古人 IS-1 行动前剧情",
+      "operatorName": "伺夜",
+      "retainedLanguages": []
+    },
+    "char_249_mlyss": {
+      "realName": "缪尔赛思",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%BC%AA%E5%B0%94%E8%B5%9B%E6%80%9D",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "缪尔赛思的档案资料一",
+      "operatorName": "缪尔赛思",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_4228_closur": {
+      "realName": "阿达·“可露希尔”·丘奇",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%8F%AF%E9%9C%B2%E5%B8%8C%E5%B0%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "首次进入基建系统时可露希尔的自我介绍剧情背景",
+      "operatorName": "可露希尔",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_1045_svash2": {
+      "realName": "恩希欧迪斯·希瓦艾什",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "银灰"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%87%9B%E5%BE%A1%E9%93%B6%E7%81%B0",
+        "https://wiki.biligame.com/arknights/%E9%93%B6%E7%81%B0",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "银灰的档案资料四",
+      "samePersonAs": "银灰",
+      "operatorName": "凛御银灰",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_4087_ines": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "伊内丝",
+      "retainedLanguages": []
+    },
+    "char_134_ifrit": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "伊芙利特",
+      "retainedLanguages": []
+    },
+    "char_4229_aphris": {
+      "realName": "托妮·洛伦茨",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%B0%AC%E5%9B%A0",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "谬因的干员晋升记录",
+      "operatorName": "谬因",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_213_mostma": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "莫斯提马",
+      "retainedLanguages": []
+    },
+    "char_180_amgoat": {
+      "realName": "阿黛尔·瑙曼",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%89%BE%E9%9B%85%E6%B3%95%E6%8B%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "艾雅法拉干员密录 2-1剧情",
+      "operatorName": "艾雅法拉",
+      "retainedLanguages": []
+    },
+    "char_2013_cerber": {
+      "realName": "刻俄柏",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%88%BB%E4%BF%84%E6%9F%8F",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "刻俄柏的档案资料四",
+      "operatorName": "刻俄柏",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_4027_heyak": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "霍尔海雅",
+      "retainedLanguages": []
+    },
+    "char_4133_logos": {
+      "realName": "哀珐尼尔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%80%BB%E5%90%84%E6%96%AF",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "巴别塔 BB-3 行动后剧情",
+      "operatorName": "逻各斯",
+      "archiveSection": "档案资料二",
+      "retainedLanguages": []
+    },
+    "char_2015_dusk": {
+      "realName": "夕",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%A4%95",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "将进酒 IW-9 行动前剧情",
+      "operatorName": "夕",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_4141_marcil": {
+      "realName": "玛露西尔·多纳托",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%8E%9B%E9%9C%B2%E8%A5%BF%E5%B0%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "《迷宫饭》漫画官方资料",
+      "operatorName": "玛露西尔",
+      "retainedLanguages": []
+    },
+    "char_472_pasngr": {
+      "realName": "艾利奥特·格罗夫",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%BC%82%E5%AE%A2",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "异客的信赖提升后交谈2语音",
+      "operatorName": "异客",
+      "retainedLanguages": []
+    },
+    "char_426_billro": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "卡涅利安",
+      "retainedLanguages": []
+    },
+    "char_4080_lin": {
+      "realName": "林雨霞",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%9E%97",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "林的客观履历",
+      "operatorName": "林",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_1046_sbell2": {
+      "realName": "恩雅·希瓦艾什",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "初雪"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%9C%A3%E8%81%86%E5%88%9D%E9%9B%AA",
+        "https://wiki.biligame.com/arknights/%E5%88%9D%E9%9B%AA",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "初雪的档案资料四 & 风雪过境 BI-4 行动前剧情整合",
+      "samePersonAs": "初雪",
+      "operatorName": "圣聆初雪",
+      "retainedLanguages": []
+    },
+    "char_377_gdglow": {
+      "realName": "苏茜·格里特",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%BE%84%E9%97%AA",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "澄闪的档案资料一",
+      "operatorName": "澄闪",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_1038_whitw2": {
+      "realName": "拉普兰德·萨卢佐",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "拉普兰德"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%8D%92%E8%8A%9C%E6%8B%89%E6%99%AE%E5%85%B0%E5%BE%B7",
+        "https://wiki.biligame.com/arknights/%E6%8B%89%E6%99%AE%E5%85%B0%E5%BE%B7",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "叙拉古人 IS-ST-1剧情",
+      "samePersonAs": "拉普兰德",
+      "operatorName": "荒芜拉普兰德",
+      "retainedLanguages": []
+    },
+    "char_4046_ebnhlz": {
+      "realName": "弗朗茨",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%BB%91%E9%94%AE",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "止颂 的干员报到语音",
+      "operatorName": "黑键",
+      "retainedLanguages": []
+    },
+    "char_4226_veen": {
+      "realName": "斯乔帕·拉辛",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%BB%B4%E4%BC%8A",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "维伊的客观履历",
+      "operatorName": "维伊",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4146_nymph": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "妮芙",
+      "retainedLanguages": []
+    },
+    "char_1040_blaze2": {
+      "realName": "顾烛煌",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "煌"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%83%9B%E7%85%8C",
+        "https://wiki.biligame.com/arknights/%E7%85%8C",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "烛煌 的干员报到语音",
+      "samePersonAs": "煌",
+      "operatorName": "烛煌",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4204_mantra": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "真言",
+      "retainedLanguages": []
+    },
+    "char_450_necras": {
+      "realName": "爱布拉娜·都柏林",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%AD%BB%E8%8A%92",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "挽歌燃烧殆尽 EA-7 行动前剧情",
+      "operatorName": "死芒",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_206_gnosis": {
+      "realName": "诺希斯·埃德怀斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%81%B5%E7%9F%A5",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "灵知的档案资料一",
+      "operatorName": "灵知",
+      "retainedLanguages": []
+    },
+    "char_291_aglina": {
+      "realName": "安心院安洁莉娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%AE%89%E6%B4%81%E8%8E%89%E5%A8%9C",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "安洁莉娜的客观履历",
+      "operatorName": "安洁莉娜",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_358_lisa": {
+      "realName": "丽萨",
+      "status": "partial",
+      "note": "姓氏应监护人要求隐去。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%93%83%E5%85%B0",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "铃兰的客观履历",
+      "operatorName": "铃兰",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_1047_halo2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "溯光星源",
+      "retainedLanguages": []
+    },
+    "char_248_mgllan": {
+      "realName": "薇恩塔·麦哲伦",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%BA%A6%E5%93%B2%E4%BC%A6",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "眠于树影之中 FD-ST-1剧情",
+      "operatorName": "麦哲伦",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4195_radian": {
+      "realName": "塞拉菲娜·伊万诺夫娜·彼得罗娃",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%94%B5%E5%BC%A7",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "电弧的档案资料一",
+      "operatorName": "电弧",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_1012_skadi2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "浊心斯卡蒂",
+      "retainedLanguages": []
+    },
+    "char_4134_cetsyr": {
+      "realName": null,
+      "display": "影像投影（非本人）",
+      "status": "not-applicable",
+      "note": "此条目为特蕾西娅留下的影像，不与特蕾西娅本人等同。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%AD%94%E7%8E%8B"
+      ],
+      "evidence": "人物档案与第十四章剧情说明影像投影身份。",
+      "operatorName": "魔王",
+      "retainedLanguages": []
+    },
+    "char_1031_slent2": {
+      "realName": "奥利维亚·赫默",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "赫默"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%B7%AC%E7%BE%BD%E8%B5%AB%E9%BB%98",
+        "https://wiki.biligame.com/arknights/%E8%B5%AB%E9%BB%98",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "赫默的干员报到语音",
+      "samePersonAs": "赫默",
+      "operatorName": "淬羽赫默",
+      "retainedLanguages": []
+    },
+    "char_4202_haruka": {
+      "realName": "紫野遥",
+      "status": "confirmed",
+      "note": "羽生萌萌香为艺名。",
+      "aliases": [
+        "羽生萌萌香"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%81%A5",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "遥的客观履历",
+      "operatorName": "遥",
+      "archiveSection": "客观履历",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_2023_ling": {
+      "realName": "令",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E4%BB%A4",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "将进酒 IW-9 行动前剧情",
+      "operatorName": "令",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_4072_ironmn": {
+      "realName": "费斯特",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%99%BD%E9%93%81",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲 10-5 行动前剧情",
+      "operatorName": "白铁",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_4212_nasti": {
+      "realName": "娜斯提·鲁诺瑞伊",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%A8%9C%E6%96%AF%E6%8F%90",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "娜斯提的客观履历",
+      "operatorName": "娜斯提",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_245_cello": {
+      "realName": "阿尔图罗·吉亚洛",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%A1%91%E5%BF%83",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "圣约送葬人 的档案资料三",
+      "operatorName": "塑心",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_1042_phatm2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "酒神",
+      "retainedLanguages": []
+    },
+    "char_250_phatom": {
+      "realName": "卢西恩",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%82%80%E5%BD%B1",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "敌方 卢西恩，“猩红血钻” 的介绍",
+      "operatorName": "傀影",
+      "retainedLanguages": []
+    },
+    "char_1028_texas2": {
+      "realName": "切利尼娜·德克萨斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "德克萨斯"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%BC%84%E9%BB%98%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF",
+        "https://wiki.biligame.com/arknights/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "叙拉古人 IS-1 行动前剧情",
+      "samePersonAs": "德克萨斯",
+      "operatorName": "缄默德克萨斯",
+      "retainedLanguages": []
+    },
+    "char_1029_yato2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "麒麟R夜刀",
+      "retainedLanguages": []
+    },
+    "char_1502_crosly": {
+      "realName": "柳德米拉·伊里尼奇娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%BC%91%E5%90%9B%E8%80%85",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "弑君者的客观履历",
+      "operatorName": "弑君者",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_322_lmlee": {
+      "realName": "鲤",
+      "status": "partial",
+      "note": "仅姓氏公开，名字已被本人隐去。",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%80%81%E9%B2%A4",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "老鲤的档案资料四",
+      "operatorName": "老鲤",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_1033_swire2": {
+      "realName": "碧翠克斯·施怀雅",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "诗怀雅"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%90%B3%E7%90%85%E8%AF%97%E6%80%80%E9%9B%85",
+        "https://wiki.biligame.com/arknights/%E8%AF%97%E6%80%80%E9%9B%85",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲 5-2 行动前剧情",
+      "samePersonAs": "诗怀雅",
+      "operatorName": "琳琅诗怀雅",
+      "archiveSection": "晋升记录",
+      "retainedLanguages": []
+    },
+    "char_400_weedy": {
+      "realName": "温蒂·佩尼亚",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%B8%A9%E8%92%82",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "温蒂的干员密录剧情",
+      "operatorName": "温蒂",
+      "retainedLanguages": []
+    },
+    "char_225_haak": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "阿",
+      "retainedLanguages": []
+    },
+    "char_1041_angel2": {
+      "realName": "蕾缪乐",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "能天使"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%96%B0%E7%BA%A6%E8%83%BD%E5%A4%A9%E4%BD%BF",
+        "https://wiki.biligame.com/arknights/%E8%83%BD%E5%A4%A9%E4%BD%BF",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "莫斯提马 干员密录 1-1剧情",
+      "samePersonAs": "能天使",
+      "operatorName": "新约能天使",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_474_glady": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "歌蕾蒂娅",
+      "retainedLanguages": []
+    },
+    "char_437_mizuki": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "水月",
+      "retainedLanguages": []
+    },
+    "char_4132_ascln": {
+      "realName": "阿斯卡纶",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%98%BF%E6%96%AF%E5%8D%A1%E7%BA%B6",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "巴别塔 BB-2 行动后剧情",
+      "operatorName": "阿斯卡纶",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_4246_dminon": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "国度",
+      "retainedLanguages": []
+    },
+    "char_1023_ghost2": {
+      "realName": "劳伦缇娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "幽灵鲨"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%BD%92%E6%BA%9F%E5%B9%BD%E7%81%B5%E9%B2%A8",
+        "https://wiki.biligame.com/arknights/%E5%B9%BD%E7%81%B5%E9%B2%A8",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "幽灵鲨干员密录 2-1剧情",
+      "samePersonAs": "幽灵鲨",
+      "operatorName": "归溟幽灵鲨",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4217_makoto": {
+      "realName": "结城理",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%BB%93%E5%9F%8E%E7%90%86"
+      ],
+      "evidence": "游戏基础档案或客观履历明确记录姓名。",
+      "operatorName": "结城理",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_4048_doroth": {
+      "realName": "多萝西·弗兰克斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%A4%9A%E8%90%9D%E8%A5%BF",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "多萝西的客观履历",
+      "operatorName": "多萝西",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4123_ela": {
+      "realName": "艾姿碧塔·博萨克",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%89%BE%E6%8B%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "艾拉的档案资料一、彩虹六号：围攻游戏资料",
+      "operatorName": "艾拉",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_2027_wang": {
+      "realName": "望",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%9C%9B",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "将进酒 IW-9 行动前剧情",
+      "operatorName": "望",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_1039_thorn2": {
+      "realName": "伊西多",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "棘刺"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%BC%95%E6%98%9F%E6%A3%98%E5%88%BA",
+        "https://wiki.biligame.com/arknights/%E6%A3%98%E5%88%BA",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "出苍白海 EP-ST-1剧情",
+      "samePersonAs": "棘刺",
+      "operatorName": "引星棘刺",
+      "retainedLanguages": []
+    },
+    "char_1015_aglna2": {
+      "realName": "安心院安洁莉娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "安洁莉娜"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E4%BA%88%E6%84%BF%E5%AE%89%E6%B4%81%E8%8E%89%E5%A8%9C",
+        "https://wiki.biligame.com/arknights/%E5%AE%89%E6%B4%81%E8%8E%89%E5%A8%9C",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "安洁莉娜的客观履历",
+      "samePersonAs": "安洁莉娜",
+      "operatorName": "予愿安洁莉娜",
+      "retainedLanguages": []
+    },
+    "char_147_shining": {
+      "realName": "奎萨辛娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%97%AA%E7%81%B5",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲 13-9 剧情",
+      "operatorName": "闪灵",
+      "retainedLanguages": []
+    },
+    "char_179_cgbird": {
+      "realName": "丽兹",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%A4%9C%E8%8E%BA",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "夜莺的干员报道语音",
+      "operatorName": "夜莺",
+      "retainedLanguages": []
+    },
+    "char_003_kalts": {
+      "realName": "凯尔希·思衡托",
+      "status": "confirmed",
+      "note": "现采用的完整姓名；AMa-10为旧识别编号。",
+      "aliases": [
+        "凯尔希",
+        "AMa-10"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%87%AF%E5%B0%94%E5%B8%8C",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "凯尔希·思衡托档案资料四：主动选择完整姓名。",
+      "operatorName": "凯尔希",
+      "retainedLanguages": []
+    },
+    "char_4042_lumen": {
+      "realName": "乔迪·方塔纳罗萨",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%B5%81%E6%98%8E",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "流明的档案资料一",
+      "operatorName": "流明",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_1016_agoat2": {
+      "realName": "阿黛尔·瑙曼",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "艾雅法拉"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%BA%AF%E7%83%AC%E8%89%BE%E9%9B%85%E6%B3%95%E6%8B%89",
+        "https://wiki.biligame.com/arknights/%E8%89%BE%E9%9B%85%E6%B3%95%E6%8B%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "艾雅法拉干员密录 2-1剧情",
+      "samePersonAs": "艾雅法拉",
+      "operatorName": "纯烬艾雅法拉",
+      "retainedLanguages": []
+    },
+    "char_1020_reed2": {
+      "realName": "拉芙希妮·都柏林",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "苇草"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%84%B0%E5%BD%B1%E8%8B%87%E8%8D%89",
+        "https://wiki.biligame.com/arknights/%E8%8B%87%E8%8D%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲 9-19 行动前剧情，焰影苇草的档案资料三、四，挽歌燃烧殆尽 EA-7 行动前剧情",
+      "samePersonAs": "苇草",
+      "operatorName": "焰影苇草",
+      "retainedLanguages": []
+    },
+    "char_4056_titi": {
+      "realName": "梅捷缇克缇-娜苏图-玛夏耶尔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%BC%87%E7%BC%87",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "缇缇的干员宣传介绍",
+      "operatorName": "缇缇",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4179_monstr": {
+      "realName": "Mon3tr",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/Mon3tr",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲 15-20 剧情",
+      "operatorName": "Mon3tr",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_1052_kalts2": {
+      "realName": "凯尔希·思衡托",
+      "status": "confirmed",
+      "note": "档案记录她主动选择的完整姓名。",
+      "aliases": [
+        "凯尔希",
+        "AMa-10"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%87%AF%E5%B0%94%E5%B8%8C%C2%B7%E6%80%9D%E8%A1%A1%E6%89%98",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "凯尔希·思衡托的档案资料四",
+      "operatorName": "凯尔希·思衡托",
+      "archiveSection": "档案资料四",
+      "retainedLanguages": []
+    },
+    "char_136_hsguma": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "星熊",
+      "retainedLanguages": []
+    },
+    "char_202_demkni": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "塞雷娅",
+      "retainedLanguages": []
+    },
+    "char_423_blemsh": {
+      "realName": "玛莉娅·临光",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%91%95%E5%85%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "瑕光的客观履历",
+      "operatorName": "瑕光",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_2025_shu": {
+      "realName": "黍",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%BB%8D",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "将进酒 IW-9 行动前剧情",
+      "operatorName": "黍",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_2014_nian": {
+      "realName": "年",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%B9%B4",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "将进酒 IW-9 行动前剧情",
+      "operatorName": "年",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_311_mudrok": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "泥岩",
+      "retainedLanguages": []
+    },
+    "char_4065_judge": {
+      "realName": "拉维妮娅·法尔科内",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%96%A5%E7%BD%AA",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "斥罪的干员报到语音",
+      "operatorName": "斥罪",
+      "retainedLanguages": []
+    },
+    "char_416_zumama": {
+      "realName": "祖玛玛",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%A3%AE%E8%9A%BA",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "森蚺的档案资料一",
+      "operatorName": "森蚺",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": []
+    },
+    "char_4039_horn": {
+      "realName": "丽塔·斯卡曼德罗斯",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%8F%B7%E8%A7%92",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲 9-1 行动前剧情",
+      "operatorName": "号角",
+      "retainedLanguages": []
+    },
+    "char_1034_jesca2": {
+      "realName": "杰西卡·布林雷",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "杰西卡"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%B6%A4%E7%81%AB%E6%9D%B0%E8%A5%BF%E5%8D%A1",
+        "https://wiki.biligame.com/arknights/%E6%9D%B0%E8%A5%BF%E5%8D%A1",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "涤火杰西卡 的客观履历",
+      "samePersonAs": "杰西卡",
+      "operatorName": "涤火杰西卡",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4194_rmixer": {
+      "realName": "帕特里奇昂·波佐",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E4%BF%A1%E4%BB%B0%E6%90%85%E6%8B%8C%E6%9C%BA",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "信仰搅拌机的档案资料四",
+      "operatorName": "信仰搅拌机",
+      "archiveSection": "档案资料四",
+      "retainedLanguages": []
+    },
+    "char_4230_mcnist": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "机械师",
+      "retainedLanguages": []
+    },
+    "char_2026_yu": {
+      "realName": "余",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E4%BD%99",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "将进酒 IW-9 行动前剧情",
+      "operatorName": "余",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_4235_thumpy": {
+      "realName": "塔妮",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%8F%8A%E6%AF%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "直到大地变成一颗酸橙 TO-ST-1剧情",
+      "operatorName": "珊比",
+      "archiveSection": "档案资料三",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_1044_hsgma2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "斩业星熊",
+      "retainedLanguages": []
+    },
+    "char_264_f12yin": {
+      "realName": "安东尼·西蒙",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E5%B1%B1",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "孤岛风云 MB-1 行动前剧情",
+      "operatorName": "山",
+      "retainedLanguages": []
+    },
+    "char_2024_chyue": {
+      "realName": "朔",
+      "status": "confirmed",
+      "note": "重岳为后来采用的名字。",
+      "aliases": [
+        "重岳"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E9%87%8D%E5%B2%B3",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "登临意 WB-ST-1剧情",
+      "operatorName": "重岳",
+      "archiveSection": "档案资料四",
+      "retainedLanguages": []
+    },
+    "char_4037_demetr": {
+      "realName": "德米特里·切塔尔多·贝洛内",
+      "status": "confirmed",
+      "note": "继任家主后增添家族姓氏，原姓名见档案。",
+      "aliases": [
+        "德米特里·切塔尔多",
+        "德米特里·贝洛内"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%B4%9D%E6%B4%9B%E5%86%85",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "贝洛内的档案资料三、贝洛内的问候语音",
+      "operatorName": "贝洛内",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_172_svrash": {
+      "realName": "恩希欧迪斯·希瓦艾什",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%93%B6%E7%81%B0",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "银灰的档案资料四",
+      "operatorName": "银灰",
+      "retainedLanguages": []
+    },
+    "char_293_thorns": {
+      "realName": "伊西多",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%A3%98%E5%88%BA",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "出苍白海 EP-ST-1剧情",
+      "operatorName": "棘刺",
+      "retainedLanguages": []
+    },
+    "char_4082_qiubai": {
+      "realName": "仇白",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E4%BB%87%E7%99%BD",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "登临意 WB-ST-2剧情",
+      "operatorName": "仇白",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_4182_oblvns": {
+      "realName": "丰川祥子",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E4%B8%B0%E5%B7%9D%E7%A5%A5%E5%AD%90",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "《Ave Mujica》动画官方资料",
+      "operatorName": "丰川祥子",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_4088_hodrer": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "赫德雷",
+      "retainedLanguages": []
+    },
+    "char_4145_ulpia": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "乌尔比安",
+      "retainedLanguages": []
+    },
+    "char_4058_pepe": {
+      "realName": "珠娜佩卡佩-萨琪特-哈特谢普苏特",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E4%BD%A9%E4%BD%A9",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "佩佩的干员报到语音",
+      "operatorName": "佩佩",
+      "retainedLanguages": []
+    },
+    "char_1051_headb2": {
+      "realName": "索尼娅·米哈伊里芙娜",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "凛冬"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%80%92%E6%BD%AE%E5%87%9B%E5%86%AC",
+        "https://wiki.biligame.com/arknights/%E5%87%9B%E5%86%AC",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "乌萨斯的孩子们 SV-ST-3剧情、【人们，我们】活动宣传PV",
+      "samePersonAs": "凛冬",
+      "operatorName": "怒潮凛冬",
+      "archiveSection": "档案资料一",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_010_chen": {
+      "realName": "陈晖洁",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E9%99%88",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "蚀刻章 “决心” 的介绍 ",
+      "operatorName": "陈",
+      "retainedLanguages": []
+    },
+    "char_4009_irene": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "艾丽妮",
+      "retainedLanguages": []
+    },
+    "char_4116_blkkgt": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "锏",
+      "retainedLanguages": []
+    },
+    "char_017_huang": {
+      "realName": "顾烛煌",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%85%8C",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "烛煌 的干员报到语音",
+      "operatorName": "煌",
+      "retainedLanguages": []
+    },
+    "char_1026_gvial2": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "百炼嘉维尔",
+      "retainedLanguages": []
+    },
+    "char_350_surtr": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "史尔特尔",
+      "retainedLanguages": []
+    },
+    "char_4098_vvana": {
+      "realName": "薇薇安娜·德罗斯特",
+      "status": "confirmed",
+      "note": "曾使用姓名薇薇安娜·冯·霍赫贝格。",
+      "aliases": [
+        "薇薇安娜·冯·霍赫贝格"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E8%96%87%E8%96%87%E5%AE%89%E5%A8%9C",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "崔林特尔梅之金 ZT-ST-1剧情 & 长夜临光 NL-2 行动后剧情整合",
+      "operatorName": "薇薇安娜",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_1019_siege2": {
+      "realName": "亚历山德莉娜·维娜·维多利亚",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "推进之王"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%BB%B4%E5%A8%9C%C2%B7%E7%BB%B4%E5%A4%9A%E5%88%A9%E4%BA%9A",
+        "https://wiki.biligame.com/arknights/%E6%8E%A8%E8%BF%9B%E4%B9%8B%E7%8E%8B",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲 11-10 剧情",
+      "samePersonAs": "推进之王",
+      "operatorName": "维娜·维多利亚",
+      "archiveSection": "档案资料二",
+      "retainedLanguages": []
+    },
+    "char_1050_chen3": {
+      "realName": "陈晖洁",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "陈"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%B5%A4%E5%88%83%E6%98%8E%E9%9C%84%E9%99%88",
+        "https://wiki.biligame.com/arknights/%E9%99%88",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "蚀刻章 “决心” 的介绍 ",
+      "samePersonAs": "陈",
+      "operatorName": "赤刃明霄陈",
+      "retainedLanguages": []
+    },
+    "char_188_helage": {
+      "realName": "阿法纳西·伊戈里耶维奇·赫拉托夫",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%B5%AB%E6%8B%89%E6%A0%BC",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "主题曲17-21剧情",
+      "operatorName": "赫拉格",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_4121_zuole": {
+      "realName": "左乐",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%B7%A6%E4%B9%90",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "将进酒 IW-2 行动前剧情",
+      "operatorName": "左乐",
+      "archiveSection": "基础档案",
+      "retainedLanguages": []
+    },
+    "char_485_pallas": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "帕拉斯",
+      "retainedLanguages": []
+    },
+    "char_1014_nearl2": {
+      "realName": "玛嘉烈·临光",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "临光"
+      ],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E8%80%80%E9%AA%91%E5%A3%AB%E4%B8%B4%E5%85%89",
+        "https://wiki.biligame.com/arknights/%E4%B8%B4%E5%85%89",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "临光的干员报到语音",
+      "samePersonAs": "临光",
+      "operatorName": "耀骑士临光",
+      "retainedLanguages": []
+    },
+    "char_4011_lessng": {
+      "realName": "莱辛·梅耶尔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E6%AD%A2%E9%A2%82",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "止颂的客观履历",
+      "operatorName": "止颂",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_1032_excu2": {
+      "realName": "费德里科·吉亚洛",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "送葬人"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%9C%A3%E7%BA%A6%E9%80%81%E8%91%AC%E4%BA%BA",
+        "https://wiki.biligame.com/arknights/%E9%80%81%E8%91%AC%E4%BA%BA",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "圣约送葬人 官方介绍动态",
+      "samePersonAs": "送葬人",
+      "operatorName": "圣约送葬人",
+      "archiveSection": "档案资料四",
+      "retainedLanguages": []
+    },
+    "char_4010_etlchi": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "隐德来希",
+      "retainedLanguages": []
+    },
+    "char_4064_mlynar": {
+      "realName": "玛恩纳·临光",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E7%8E%9B%E6%81%A9%E7%BA%B3",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "玛恩纳的干员报到语音",
+      "operatorName": "玛恩纳",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_1043_leizi2": {
+      "realName": "麟青砚",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [
+        "惊蛰"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%8F%B8%E9%9C%86%E6%83%8A%E8%9B%B0",
+        "https://wiki.biligame.com/arknights/%E6%83%8A%E8%9B%B0",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "将进酒 IW-9 行动后剧情",
+      "samePersonAs": "惊蛰",
+      "operatorName": "司霆惊蛰",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_4247_oxi": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "塔露拉",
+      "retainedLanguages": []
+    },
+    "char_4231_clemnt": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "克莱门莎",
+      "retainedLanguages": []
+    },
+    "char_4214_cairn": {
+      "realName": "费尔南·伯恩",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%93%8D%E7%9F%B3",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "响石的客观履历",
+      "operatorName": "响石",
+      "archiveSection": "客观履历",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_230_savage": {
+      "realName": "夏洛特",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E6%9A%B4%E8%A1%8C",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "巴别塔 BB-4 行动前剧情",
+      "operatorName": "暴行",
+      "retainedLanguages": []
+    },
+    "char_282_catap": {
+      "realName": "阿莱塔",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%A9%BA%E7%88%86",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "空爆干员密录 1-1剧情",
+      "operatorName": "空爆",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_283_midn": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "月见夜",
+      "retainedLanguages": []
+    },
+    "char_137_brownb": {
+      "realName": "舒拉·奥洛夫",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://wiki.biligame.com/arknights/%E7%8C%8E%E8%9C%82",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "猎蜂干员密录 1-1剧情",
+      "operatorName": "猎蜂",
+      "retainedLanguages": [
+        "en",
+        "ja"
+      ]
+    },
+    "char_347_jaksel": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "杰克",
+      "retainedLanguages": []
+    },
+    "char_164_nightm": {
+      "realName": "瑞贝尔·帕斯贝莱蒂·葛罗莉亚",
+      "status": "confirmed",
+      "note": "",
+      "aliases": [],
+      "sources": [
+        "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/excel/handbook_info_table.json",
+        "https://wiki.biligame.com/arknights/%E5%A4%9C%E9%AD%94",
+        "https://wiki.biligame.com/arknights/%E7%9C%9F%E5%AE%9E%E5%A7%93%E5%90%8D"
+      ],
+      "evidence": "夜魔的客观履历",
+      "operatorName": "夜魔",
+      "archiveSection": "客观履历",
+      "retainedLanguages": []
+    },
+    "char_220_grani": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "格拉尼",
+      "retainedLanguages": []
+    },
+    "char_263_skadi": {
+      "realName": null,
+      "display": "未公开或暂无可靠资料",
+      "status": "unverified",
+      "note": "",
+      "aliases": [],
+      "sources": [],
+      "evidence": "现有核对资料不足以将代号确认为本名。",
+      "operatorName": "斯卡蒂",
+      "retainedLanguages": []
+    }
+  }
+}

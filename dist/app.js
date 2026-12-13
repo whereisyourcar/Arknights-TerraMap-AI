@@ -5,12 +5,14 @@ import {createOperatorsPage} from './operators-page.js';
 import {createLeadersPage} from './leaders-page.js';
 import {createEventsPage} from './events-page.js';
 import {createCalendarPage} from './calendar-page.js';
+import {initUpdateLog} from './update-log.js';
 import {regions as regionBase,sources,version} from './data.js';
 import {baseMaps,regionPoint,citySeeds,specialPoints,removedCityAliases} from './atlas-v3.js';
 import {storyWorld,overview,overviewCamera,destination,sceneTransform,focusCamera,interpolateCamera,configureDestinations} from './map-navigation.js';
 import {createTacticalMap,relationLabels} from './tactical-map.js';
 const language=initI18n();
 const $=s=>document.querySelector(s),NS='http://www.w3.org/2000/svg';
+initUpdateLog($('#open-update-log'), $('#update-log'));
 const [chapterData,maps,assets,government,cityData,portraitData,spatialData,geography,operatorData]=await Promise.all(['chapters.json','map-assets.json','assets.json','governance.json','cities.json','portrait-aliases.json','story-spatial.json','city-geography.json','operators.json'].map(p=>fetch(p).then(r=>{if(!r.ok)throw Error(p);return r.json();})));
 const chapters=chapterData.chapters;
 const regions=regionBase.map(r=>({...r,...(government.regions||[]).find(g=>g.id===r.id)}));
@@ -87,19 +89,32 @@ const renderCalendar = createCalendarPage($('#calendar-page'), {
   onEvent: eventId => setMode('events', {eventId}),
   onActivityView: activities => setMode(activities ? 'activity-calendar' : 'calendar'),
 });
+const renderReleaseCalendar = createCalendarPage($('#release-calendar-page'), {
+  releaseOnly: true,
+  onEvent: eventId => setMode('events', {eventId}),
+});
 const leaders=createLeadersPage($('#leaders-page'),{regions,chapters,portrait,entities:portraitData.nonPortraitEntities||[],onRegion:id=>{setMode('atlas');renderRegion(id);}});
 const operatorPage=createOperatorsPage($('#operators-page'),{data:operatorData});
 $('#operators-page').addEventListener('operator-mode',e=>setMode(e.detail));
-const pageModes = ['atlas', 'story', 'sources', 'events', 'leaders', 'origins', 'races', 'guestbook', 'calendar', 'activity-calendar'];
+const pageModes = ['atlas', 'story', 'sources', 'events', 'leaders', 'origins', 'races', 'guestbook', 'calendar', 'activity-calendar', 'event-releases'];
 function setMode(mode, {eventId} = {}){
  if (!pageModes.includes(mode)) return;
  const calendarMode = mode === 'calendar' || mode === 'activity-calendar';
- const navMode = calendarMode ? 'calendar' : mode;
+ const releaseMode = mode === 'event-releases';
+ const eventsMode = mode === 'events' || releaseMode;
+ const navMode = calendarMode ? 'calendar' : eventsMode ? 'events' : mode;
+ $('#events-view-nav').hidden = !eventsMode;
+ $('#release-calendar-page').hidden = !releaseMode;
+ for (const tab of $('#events-view-nav').querySelectorAll('a')) {
+   if (tab.hash === '#' + mode) tab.setAttribute('aria-current', 'page');
+   else tab.removeAttribute('aria-current');
+ }
  $('#calendar-page').hidden = !calendarMode;stopPlayback();$('#actor-inspector').hidden=true;state.mode=mode;++state.animation;transitionState('idle');document.body.classList.toggle('story-mode',mode==='story');$('#workspace').hidden=mode!=='atlas'&&mode!=='story';$('#operators-page').hidden=!['origins','races'].includes(mode);$('#leaders-page').hidden=mode!=='leaders';$('#events-page').hidden=mode!=='events';$('#sources-page').hidden=mode!=='sources';$('#guestbook-page').hidden=mode!=='guestbook';$('#timeline').hidden=mode!=='story';$('#map-basemaps').hidden=mode!=='atlas';$('#story-tools').hidden=mode!=='story';$('#story-legend').hidden=mode!=='story';$('#region-strip').hidden=mode!=='atlas';$('#map-search').closest('label').hidden=mode!=='atlas';$('#search-results').hidden=true;$('#close-details').hidden=mode==='story';document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.mode===navMode);b.setAttribute('aria-current',b.dataset.mode===navMode?'page':'false');});history.replaceState(null,'','#'+mode);
  if(mode==='atlas'){state.sceneChapter=null;tactical=null;$('#land').style.opacity='1';$('#local-map').style.opacity='1';$('#local-map').removeAttribute('transform');$('#local-map').replaceChildren();$('#markers').replaceChildren();$('#land').style.display='';$('#places').style.display='';$('#zone-tabs').hidden=true;$('#node-panel').hidden=true;$('#map-title').textContent='泰拉大陆';$('#map-subtitle').textContent='初探布局 / 2020 · 国家与城邦';$('#eyebrow').textContent='EXPLORE TERRA';closeDetails();setCamera({x:600,y:355,scale:homeScale()});}
  if(mode==='story'){$('#eyebrow').textContent='MAIN THEME / 剧情行迹';renderStory();selectChapter(state.chapter);}
  if(['origins','races'].includes(mode))operatorPage.render(mode);if(mode==='leaders')leaders.render();if(mode==='sources')renderSources();if(mode==='events')renderEvents(eventId);if(mode==='guestbook')guestbook.render();
  if (calendarMode) renderCalendar(mode === 'activity-calendar');
+ if (releaseMode) renderReleaseCalendar();
 }
 document.addEventListener('error',e=>{const img=e.target;if(!(img instanceof HTMLImageElement))return;const fallback=document.createElement('span');fallback.className='portrait-missing';fallback.setAttribute('role','img');fallback.setAttribute('aria-label',img.alt+'图片暂不可用');fallback.textContent='图片暂不可用';img.replaceWith(fallback);},true);
 $('#chapter-buttons').innerHTML=chapters.map(c=>`<button data-chapter="${c.id}" aria-label="第${c.id}章 ${c.title}" title="${c.title}">${String(c.id).padStart(2,'0')}</button>`).join('');

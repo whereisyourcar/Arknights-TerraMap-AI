@@ -30,15 +30,37 @@ export function createLeadersPage(root,{regions,chapters,portrait,entities,onReg
  const rank=p=>ranks[p.name]||p.role?.split(/[；，、]/)[0]||'身份未明确';
  const organizations=[...new Set(Object.values(affiliations))];
  let selection='region:kjerag',query='';
+ let offices=null,officeError=false,officeRequest=null;
+ const expandedOffices=new Set();
+ function loadOffices(){
+  if(officeRequest)return officeRequest;
+  officeError=false;
+  officeRequest=fetch(new URL('./faction-offices.json',import.meta.url)).then(r=>{if(!r.ok)throw new Error('Office data unavailable');return r.json();}).then(data=>{offices=data.entries;renderOffices();}).catch(()=>{officeError=true;renderOffices();}).finally(()=>{officeRequest=null;});
+  return officeRequest;
+ }
+ function renderOffices(){
+  const host=root.querySelector('#faction-offices');if(!host)return;
+  const item=offices?.[selection];
+  const base=item?.ref?offices[item.ref]:item;
+  const nodes=item?.ref?base?.nodes.filter(n=>item.nodeIds.includes(n.id)):base?.nodes;
+  const relationships=item?.ref?(item.relationships||[]):(base?.relationships||[]);
+  host.innerHTML=`<details class="faction-offices" ${expandedOffices.has(selection)?'open':''}><summary><span><strong>官职与层级</strong><small>展开机构、职责与剧情时期</small></span><span class="office-chevron" aria-hidden="true">⌄</span></summary><div class="office-body">${!offices?`<p role="status">${officeError?'官职资料暂时无法载入。':'正在载入官职资料…'}</p>${officeError?'<button type="button" class="office-retry">重试</button>':''}`:!base?'<p>该势力暂无独立官职条目，请参阅人物档案中的职务与时期。</p>':`<p class="office-period">${esc(base.period)}</p><p class="office-note">${esc(base.note)}</p>${relationships.length?`<section class="office-relations"><h3>职权与指挥关系</h3>${relationships.map(r=>`<div class="office-relation"><span class="office-relation-label">${esc(r.label)}</span><ol>${r.steps.map((step,i)=>`<li>${i?'<span class="office-arrow" aria-hidden="true">→</span>':''}<span>${esc(step)}</span></li>`).join('')}</ol></div>`).join('')}<p class="office-note">箭头只表示所述职权或指挥关系，不代表所有中间官阶。</p></section>`:''}<div class="office-grid">${nodes.map(n=>`<section class="office-card">${n.levelLabel?`<span class="office-level">${esc(n.levelLabel)}</span>`:''}<h3>${esc(n.title)}</h3><p>${esc(n.duty)}</p>${n.holders?.length?`<div class="office-holders">${n.holders.map(name=>records.some(p=>[p.name,p.portraitQuery].includes(name))?`<button type="button" data-office-person="${esc(name)}">${esc(name)}</button>`:`<span>${esc(name)}</span>`).join('')}</div>`:''}</section>`).join('')}</div><p class="office-note">层级未公开时仅列职能，不补造上下级。</p><div class="office-sources"><span>资料来源</span>${[...new Set(base.sources||[])].filter(url=>/^https:\/\//.test(url)).map((url,i)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(localize('资料来源'))} ${i+1}">${i+1} ↗</a>`).join('')}</div>`}</div></details>`;
+  const details=host.querySelector('details');const key=selection;
+  details.addEventListener('toggle',()=>{if(details.open)expandedOffices.add(key);else expandedOffices.delete(key);});
+  host.querySelectorAll('[data-office-person]').forEach(b=>b.onclick=()=>open(b.dataset.officePerson));
+  const retry=host.querySelector('.office-retry');if(retry)retry.onclick=()=>{loadOffices();renderOffices();};
+ }
+
  const inSelection=p=>selection.startsWith('region:')?p.region.id===selection.slice(7):faction(p)===selection.slice(4);
  const distinct=list=>list.filter((p,i,a)=>a.findIndex(x=>x.name===p.name)===i);
- function render(){root.innerHTML=`<div class="leaders-wrap leaders-layout"><aside class="leader-sidebar" aria-label="势力列表"><span class="eyebrow">FACTION INDEX</span><h1>势力领袖</h1><p>选择势力，查看权力与人物。</p><h2>国家与地区</h2>${[...regions].sort((a,b)=>localize(a.name).localeCompare(localize(b.name),currentLanguage())).map(r=>`<button data-leader-selection="region:${esc(r.id)}"><span>${esc(r.name)}</span><small>${(r.people||[]).length}</small></button>`).join('')}<h2>组织与地方势力</h2>${[...organizations].sort((a,b)=>localize(a).localeCompare(localize(b),currentLanguage())).map(f=>`<button data-leader-selection="org:${esc(f)}"><span>${esc(f)}</span><small>${distinct(records.filter(p=>faction(p)===f)).length}</small></button>`).join('')}</aside><div class="leader-main"><header id="leader-selection-heading"></header><div class="leader-filters"><label>人物检索 <input type="search" aria-label="搜索当前势力人物" placeholder="在当前势力中搜索姓名、代号、职位…" value="${esc(query)}"></label><span id="leader-count" aria-live="polite"></span></div><div class="leader-groups"></div></div></div>`;
- root.querySelectorAll('[data-leader-selection]').forEach(b=>b.onclick=()=>{selection=b.dataset.leaderSelection;query='';root.querySelector('input').value='';update();root.querySelector('.leader-main').scrollIntoView({block:'start',behavior:'instant'});});root.querySelector('input').oninput=e=>{query=e.target.value;update();};update();}
+ function render(){root.innerHTML=`<div class="leaders-wrap leaders-layout"><aside class="leader-sidebar" aria-label="势力列表"><span class="eyebrow">FACTION INDEX</span><h1>势力领袖</h1><p>选择势力，查看权力与人物。</p><h2>国家与地区</h2>${[...regions].sort((a,b)=>localize(a.name).localeCompare(localize(b.name),currentLanguage())).map(r=>`<button data-leader-selection="region:${esc(r.id)}"><span>${esc(r.name)}</span><small>${(r.people||[]).length}</small></button>`).join('')}<h2>组织与地方势力</h2>${[...organizations].sort((a,b)=>localize(a).localeCompare(localize(b),currentLanguage())).map(f=>`<button data-leader-selection="org:${esc(f)}"><span>${esc(f)}</span><small>${distinct(records.filter(p=>faction(p)===f)).length}</small></button>`).join('')}</aside><div class="leader-main"><header id="leader-selection-heading"></header><div id="faction-offices"></div><div class="leader-filters"><label>人物检索 <input type="search" aria-label="搜索当前势力人物" placeholder="在当前势力中搜索姓名、代号、职位…" value="${esc(query)}"></label><span id="leader-count" aria-live="polite"></span></div><div class="leader-groups"></div></div></div>`;
+ root.querySelectorAll('[data-leader-selection]').forEach(b=>b.onclick=()=>{selection=b.dataset.leaderSelection;query='';root.querySelector('input').value='';update();root.querySelector('.leader-main').scrollIntoView({block:'start',behavior:'instant'});});root.querySelector('input').oninput=e=>{query=e.target.value;update();};update();if(!offices&&!officeRequest)loadOffices();}
  function update(){
  const region=selection.startsWith('region:')?regions.find(r=>r.id===selection.slice(7)):null;
  const title=region?.name||selection.slice(4);
  root.querySelectorAll('[data-leader-selection]').forEach(b=>{const active=b.dataset.leaderSelection===selection;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
  root.querySelector('#leader-selection-heading').innerHTML=`<span class="eyebrow">PEOPLE & POWER / ${region?'REGION':'FACTION'}</span><h2>${esc(title)}</h2><p>${esc(region?.summary||region?.description||'按本站已有治理档案整理的组织与地方势力人物。')}</p><small>职务以所列剧情时期为准，历史人物不等同于现任领导者。</small>`;
+ renderOffices();
  const found=distinct(records.filter(p=>inSelection(p)&&searchable([p.name,p.portraitQuery,p.role],query)));
  root.querySelector('#leader-count').textContent=`${found.length} 条档案`;
  const groups=[...new Set(found.map(faction))].sort((a,b)=>localize(a).localeCompare(localize(b),currentLanguage()));
