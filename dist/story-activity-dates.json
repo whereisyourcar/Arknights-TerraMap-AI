@@ -146,6 +146,32 @@
     }
   },
   {
+    "eventId": "act55side",
+    "summary": "1102年二月，圣骏堡宫变迫使费奥多尔撤离。三月，整合运动遭第一集团军合围。开春后革命胜利，米拉娜宣布乌萨斯新政府成立。",
+    "sources": [
+      {
+        "label": "游戏剧情 · TL-ST-1（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act55side/level_act55side_st01.txt"
+      },
+      {
+        "label": "游戏剧情 · TL-6（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act55side/level_act55side_06_end.txt"
+      },
+      {
+        "label": "游戏剧情 · TL-ST-3（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act55side/level_act55side_st03.txt"
+      },
+      {
+        "label": "游戏剧情 · TL-ST-4（公开镜像）",
+        "url": "https://raw.githubusercontent.com/Kengxxiao/ArknightsGameData/master/zh_CN/gamedata/story/activities/act55side/level_act55side_st04.txt"
+      }
+    ],
+    "date": {
+      "year": 1102,
+      "month": 2
+    }
+  },
+  {
     "eventId": "act49side",
     "summary": "1102年深秋的故事由 TA-ST-1 开篇，TA-ST-2 推进至当年初冬。",
     "sources": [

@@ -23,7 +23,9 @@
     "最迟在 {0}": "By {0}",
     "BWIKI 主线资料": "BWIKI main story archive",
     "iOS 公测首开。5 月 1 日 10:00 开启全平台公测。": "First released in the iOS open beta. The all-platform open beta started at 10:00 on May 1.",
-    "异格独立展示，阿米娅职业升变合并计数。{0} 国服快照。": "Alter operators appear separately. Amiya’s class forms count as one entry. CN archive snapshot: {0}."
+    "异格独立展示，阿米娅职业升变合并计数。{0} 国服快照。": "Alter operators appear separately. Amiya’s class forms count as one entry. CN archive snapshot: {0}.",
+    "补录《时间啊，向前！》泰拉纪年": "Added the Terra dates of Time, Forward!",
+    "泰拉纪年与活动历新增《时间啊，向前！》的剧情日期和原文出处。时间线搜索支持省略活动标题中的标点。": "The Terra timeline and event calendar now cover Time, Forward! with story dates and links to the script. Timeline search also accepts event titles without punctuation."
   },
   "ja": {
     "{0}的剧情出场顺序 · 阅读连线": "{0}の登場順・閲覧用の線",
@@ -49,6 +51,8 @@
     "最迟在 {0}": "{0}まで",
     "BWIKI 主线资料": "BWIKI メインストーリー資料",
     "iOS 公测首开。5 月 1 日 10:00 开启全平台公测。": "iOS版オープンベータで先行公開。全プラットフォームのオープンベータは5月1日10:00に開始。",
-    "异格独立展示，阿米娅职业升变合并计数。{0} 国服快照。": "異格オペレーターは個別に掲載し、アーミヤの昇格形態は1件に集約。中国版資料の基準日：{0}。"
+    "异格独立展示，阿米娅职业升变合并计数。{0} 国服快照。": "異格オペレーターは個別に掲載し、アーミヤの昇格形態は1件に集約。中国版資料の基準日：{0}。",
+    "补录《时间啊，向前！》泰拉纪年": "『時よ、前へ！』のテラ紀年を追加",
+    "泰拉纪年与活动历新增《时间啊，向前！》的剧情日期和原文出处。时间线搜索支持省略活动标题中的标点。": "テラ年表とイベント年表に『時よ、前へ！』の劇中年代と原文へのリンクを追加。イベント名は句読点を省いても検索できます。"
   }
 }

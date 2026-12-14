@@ -1,7 +1,7 @@
 {
-  "checked": "2026-12-13T17:41:50.374Z",
+  "checked": "2026-12-14T09:50:24.045Z",
   "source": "dist/locales/source.json",
-  "totalSourceStrings": 5311,
+  "totalSourceStrings": 5328,
   "locales": {
     "en": {
       "file": "dist/locales/en.json",

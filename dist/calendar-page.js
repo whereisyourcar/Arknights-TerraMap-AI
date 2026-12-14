@@ -4,6 +4,7 @@ const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 })[char]);
 const t = text => escape(localize(text));
+const foldTitle = text => String(text ?? '').normalize('NFKC').replace(/[\p{P}\s]+/gu, '').toLocaleLowerCase(currentLanguage());
 const seasonOrder = {'年初': 1, '春季': 3, '夏季': 6, '秋季': 9, '深秋至初冬': 11, '冬季': 12, '年末': 12};
 
 function terraOrder(date) {
@@ -142,6 +143,7 @@ export function createCalendarPage(root, {onEvent, onActivityView, releaseOnly =
 
   function renderResults() {
     const {year, query} = filters[view];
+    const titleQuery = foldTitle(query);
     const groups = new Map();
     let count = 0;
     for (const row of data[view]) {
@@ -151,7 +153,12 @@ export function createCalendarPage(root, {onEvent, onActivityView, releaseOnly =
       if (year && year !== 'null' && (startYear === null || Number(year) < startYear || Number(year) > endYearOf(row))) continue;
       const activity = data.byEvent.get(row.eventId);
       const chapterTerms = isChapter(row) ? [`第${row.chapter}章`, `EP${String(row.chapter).padStart(2, '0')}`, ...(row.chapter === 0 ? ['序章'] : [])] : [];
-      if (query && !searchable([row.title, row.arc, row.kind, row.summary, activity?.title, startYear ?? '纪年待考', ...chapterTerms], query)) continue;
+      if (query) {
+        const titles = [row.title, row.arc, activity?.title];
+        const matchesText = searchable([...titles, row.kind, row.summary, startYear ?? '纪年待考', ...chapterTerms], query);
+        const matchesTitle = titleQuery && titles.some(title => [title, localize(title)].some(text => foldTitle(text).includes(titleQuery)));
+        if (!matchesText && !matchesTitle) continue;
+      }
       if (!groups.has(startYear)) groups.set(startYear, []);
       groups.get(startYear).push(row);
       count++;
