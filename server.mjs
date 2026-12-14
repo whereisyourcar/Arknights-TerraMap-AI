@@ -4,12 +4,12 @@ import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 import {createVisitorStore} from './visitor-store.mjs';
 import {createGuestbookStore} from './guestbook-store.mjs';
-import {createGuestbookHandler} from './guestbook-http.mjs';
+import {createGuestbookHandler,sameOrigin} from './guestbook-http.mjs';
 const root=fileURLToPath(new URL('./dist/',import.meta.url));
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png','.svg':'image/svg+xml','.webp':'image/webp'};
-export function createServer({visitorFile=process.env.VISITOR_DATA_FILE||fileURLToPath(new URL('./var/visitors.json',import.meta.url)),guestbookFile=process.env.GUESTBOOK_DATA_FILE||fileURLToPath(new URL('./var/guestbook.json',import.meta.url)),publicOrigin=process.env.PUBLIC_ORIGIN,guestbookRateLimit}={}){
+export function createServer({visitorFile=process.env.VISITOR_DATA_FILE||fileURLToPath(new URL('./var/visitors.json',import.meta.url)),guestbookFile=process.env.GUESTBOOK_DATA_FILE||fileURLToPath(new URL('./var/guestbook.json',import.meta.url)),publicOrigin=process.env.PUBLIC_ORIGIN,behindCaddy=process.env.TERRAMAP_BEHIND_CADDY==='1',guestbookRateLimit}={}){
 const visitors=createVisitorStore(visitorFile);
-const guestbook=createGuestbookHandler({store:createGuestbookStore(guestbookFile),publicOrigin,rateLimit:guestbookRateLimit});
+const guestbook=createGuestbookHandler({store:createGuestbookStore(guestbookFile),publicOrigin,behindCaddy,rateLimit:guestbookRateLimit});
 return http.createServer(async(req,res)=>{
  if(req.url?.split('?')[0]==='/api/guestbook'){await guestbook(req,res);return;}
  if(req.url?.split('?')[0]==='/api/visits'){
@@ -17,11 +17,10 @@ return http.createServer(async(req,res)=>{
   if(!['GET','POST'].includes(req.method)){res.writeHead(405).end();return;}
   try{
    if(req.method==='GET'){res.end(JSON.stringify(await visitors.get()));return;}
-   let origin;try{origin=new URL(req.headers.origin);}catch{res.writeHead(403).end();return;}
-   if(origin.host!==req.headers.host||!['http:','https:'].includes(origin.protocol)){res.writeHead(403).end();return;}
+   if(!sameOrigin(req,publicOrigin)){req.resume();res.writeHead(403).end();return;}
    const cookie=(req.headers.cookie||'').split(';').map(s=>s.trim()).find(s=>s.startsWith('terramap_visitor='))?.slice(17);
    const {cookie:issued,...counts}=await visitors.record(cookie);
-   if(issued)res.setHeader('Set-Cookie',`terramap_visitor=${issued}; Path=/; Max-Age=31536000; HttpOnly; SameSite=Lax${process.env.PUBLIC_ORIGIN?.startsWith('https:')?'; Secure':''}`);
+   if(issued||publicOrigin?.startsWith('https:'))res.setHeader('Set-Cookie',`terramap_visitor=${issued||cookie}; Path=/; Max-Age=31536000; HttpOnly; SameSite=Lax${publicOrigin?.startsWith('https:')?'; Secure':''}`);
    res.end(JSON.stringify(counts));
   }catch{res.writeHead(503).end(JSON.stringify({error:'Visitor statistics temporarily unavailable'}));}
   return;

@@ -1,0 +1,35 @@
+{
+	# Browsers usually omit SNI for IP literals. The container has a private IP.
+	default_sni {$TERRAMAP_IP}
+	auto_https disable_redirects
+	servers {
+		protocols h1 h2
+	}
+}
+
+# Both public HTTP ports route here. The redirect target is always canonical.
+:80 {
+	redir https://{$TERRAMAP_IP}{uri} 308
+}
+
+https://{$TERRAMAP_IP} {
+	tls {
+		issuer acme https://acme-v02.api.letsencrypt.org/directory {
+			profile shortlived
+		}
+	}
+	encode zstd gzip
+	header {
+		-Server
+		X-Frame-Options DENY
+		Referrer-Policy strict-origin-when-cross-origin
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+	}
+	request_body /api/* {
+		max_size 8192
+	}
+	reverse_proxy web:4185 {
+		header_up X-Real-IP {remote_host}
+	}
+}

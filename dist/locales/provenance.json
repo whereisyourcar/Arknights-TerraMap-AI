@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-14",
-  "sourceCount": 5328,
+  "sourceCount": 5675,
   "method": "Editorial English/Japanese translations, official names and story titles aligned by stable game IDs; OpenCC s2twp for Traditional Chinese.",
   "sources": [
     "manual-bios-1.json",
@@ -24,6 +24,10 @@
     "manual-copy-release.json",
     "manual-copy-shell.json",
     "manual-copy-story.json",
+    "manual-defense-pacts.json",
+    "manual-defense-strategies.json",
+    "manual-defense-team.json",
+    "manual-defense-ui.json",
     "manual-events-enrichment-a.json",
     "manual-events-enrichment-b.json",
     "manual-events-enrichment-new.json",

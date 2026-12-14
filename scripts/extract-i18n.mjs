@@ -59,6 +59,7 @@ function jsWalk(node,file,parent){
 const pick=(object,keys)=>Object.fromEntries(keys.filter(k=>object?.[k]!==undefined).map(k=>[k,object[k]]));
 function visibleData(filename,data){
  if(/^terra-calendar-(early|late)\.json$/.test(filename))return data.map(row=>({...pick(row,['title','summary','arc','sources']),label:row.date.season}));
+ if(filename==='defense-lineups.json')return {references:data.references,lineups:data.lineups.map(({video,...team})=>team)};
  if(filename==='activity-calendar.json')return data.map(row=>pick(row,['title','kind','sources']));
  if(filename==='main-story-releases.json')return data.map(row=>pick(row,['summary','sources']));
  if(filename==='activity-calendar-meta.json')return pick(data,['note','sources']);

@@ -12,10 +12,11 @@
 
 🗓️ [泰拉纪年](http://149.28.232.82:30020/#calendar) · [剧情活动历](http://149.28.232.82:30020/#activity-calendar) · [国服首开时间线](http://149.28.232.82:30020/#event-releases)
 
-> v0.10.3 补录《时间啊，向前！》的泰拉纪年与剧情出处。时间线搜索支持省略活动标题中的标点。
+> v0.11.0 新增 [卫戍协议](http://149.28.232.82:30020/#defense)。按干员、盟约或 UP 主找阵容，点开「开局与运营」看每个阶段的关键选择。
 
 ## 在这里可以看到什么
 
+- **卫戍协议**：国服「规程·序列Ⅰ」的 10 项核心盟约、16 项附加盟约、44 项泛用型策略与 17 项盟约型策略。按 [12 月 2 日官方调整](https://ak.hypergryph.com/news/6239) 整理效果、解锁条件和成员，选编 6 位 B 站 UP 主的攻略，附视频链接与 2026 年 12 月 14 日的点赞快照。
 - **泰拉大地图**：地理绘卷与官方地图对照，点击国家、地区和城邦查看介绍、人物、干员及资料来源。
 - **势力领袖档案**：左侧按国家、地区与组织切换。展开「官职与层级」查看机构职责、已知上下级、代表人物和对应剧情时期。
 - **干员来自哪里与干员种族**：438 个干员条目，按出身地或种族筛选，可搜代号及已核实的本名。星级使用「一星」至「六星」文字标注。未公开的姓名保留资料状态。
@@ -54,7 +55,20 @@ npm run check
 
 ## 自行部署与访客计数
 
-当前公网部署使用独立 Docker Compose 项目，映射 `30020:4185`，不占用同服务器 TGMap 的端口或容器：
+### 公网 HTTPS
+
+公网 IPv4 部署使用独立的 Caddy 网关。先确认 IP 使用权、80 和 443 端口可用，并阅读 [Let’s Encrypt 订户协议](https://letsencrypt.org/repository/)。以环境变量 `TERRAMAP_IP` 指定服务器公网 IPv4，在仓库根目录用支持 `!reset` 的 Docker Compose 运行以下命令。
+
+```bash
+docker compose -f deploy/compose.yaml -f deploy/compose.https.yaml config --quiet
+docker compose -f deploy/compose.yaml -f deploy/compose.https.yaml up -d --build
+```
+
+后续更新沿用这两个配置文件。网关负责申请和自动续签短期 IP 证书，HTTP 80 与旧入口 30020 均以 308 跳转到固定的 HTTPS 地址，保留路径和查询参数。Node 仅在 Compose 网络中提供服务。证书与账户保存在 `caddy-data` 卷，访客和留言继续使用 `visitor-data` 卷。可用 `curl -I "https://$TERRAMAP_IP/"` 核对信任链和可用性，再用 `curl -I "http://$TERRAMAP_IP:30020/"` 核对跳转。
+
+### 独立 HTTP 部署
+
+基础配置映射 `30020:4185`，适合单独验证。
 
 ```bash
 docker compose -f deploy/compose.yaml up -d --build

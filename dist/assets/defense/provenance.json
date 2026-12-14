@@ -1,0 +1,775 @@
+{
+  "checked": "2026-12-14",
+  "rights": "图像权利归上海鹰角网络科技有限公司及相关权利人，作为卫戍协议·规程·序列I的资料图示。",
+  "catalogs": {
+    "banner": "https://ak.hypergryph.com/news/0787.html",
+    "pacts": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/盟约报告",
+    "strategies": "https://prts.wiki/w/卫戍协议·规程/PRTS盟约记录/策略报告"
+  },
+  "files": {
+    "banner.webp": {
+      "category": "banner",
+      "title": "卫戍协议·规程·序列I",
+      "sourceImage": "https://web.hycdn.cn/upload/image/20261023/853ea354e92afa68208c94eaebfed919.JPG",
+      "width": 1560,
+      "height": 500
+    },
+    "pact-01.png": {
+      "category": "pacts",
+      "title": "炎",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_炎.png",
+      "sourceImage": "https://media.prts.wiki/7/70/卫戍协议_盟约_炎.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-02.png": {
+      "category": "pacts",
+      "title": "萨尔贡",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_萨尔贡.png",
+      "sourceImage": "https://media.prts.wiki/b/bb/卫戍协议_盟约_萨尔贡.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-03.png": {
+      "category": "pacts",
+      "title": "维多利亚",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_维多利亚.png",
+      "sourceImage": "https://media.prts.wiki/2/24/卫戍协议_盟约_维多利亚.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-04.png": {
+      "category": "pacts",
+      "title": "谢拉格",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_谢拉格.png",
+      "sourceImage": "https://media.prts.wiki/f/fc/卫戍协议_盟约_谢拉格.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-05.png": {
+      "category": "pacts",
+      "title": "阿戈尔",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_阿戈尔.png",
+      "sourceImage": "https://media.prts.wiki/a/a2/卫戍协议_盟约_阿戈尔.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-06.png": {
+      "category": "pacts",
+      "title": "叙拉古",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_叙拉古.png",
+      "sourceImage": "https://media.prts.wiki/0/0d/卫戍协议_盟约_叙拉古.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-07.png": {
+      "category": "pacts",
+      "title": "卡西米尔",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_卡西米尔.png",
+      "sourceImage": "https://media.prts.wiki/9/9c/卫戍协议_盟约_卡西米尔.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-08.png": {
+      "category": "pacts",
+      "title": "乌萨斯",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_乌萨斯.png",
+      "sourceImage": "https://media.prts.wiki/f/fb/卫戍协议_盟约_乌萨斯.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-09.png": {
+      "category": "pacts",
+      "title": "伊比利亚",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_伊比利亚.png",
+      "sourceImage": "https://media.prts.wiki/2/2c/卫戍协议_盟约_伊比利亚.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-10.png": {
+      "category": "pacts",
+      "title": "莱塔尼亚",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_莱塔尼亚.png",
+      "sourceImage": "https://media.prts.wiki/6/6f/卫戍协议_盟约_莱塔尼亚.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-11.png": {
+      "category": "pacts",
+      "title": "精准",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_精准.png",
+      "sourceImage": "https://media.prts.wiki/1/10/卫戍协议_盟约_精准.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-12.png": {
+      "category": "pacts",
+      "title": "迅捷",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_迅捷.png",
+      "sourceImage": "https://media.prts.wiki/7/73/卫戍协议_盟约_迅捷.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-13.png": {
+      "category": "pacts",
+      "title": "灵巧",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_灵巧.png",
+      "sourceImage": "https://media.prts.wiki/4/43/卫戍协议_盟约_灵巧.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-14.png": {
+      "category": "pacts",
+      "title": "坚守",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_坚守.png",
+      "sourceImage": "https://media.prts.wiki/d/db/卫戍协议_盟约_坚守.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-15.png": {
+      "category": "pacts",
+      "title": "助力",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_助力.png",
+      "sourceImage": "https://media.prts.wiki/e/e0/卫戍协议_盟约_助力.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-16.png": {
+      "category": "pacts",
+      "title": "远见",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_远见.png",
+      "sourceImage": "https://media.prts.wiki/4/42/卫戍协议_盟约_远见.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-17.png": {
+      "category": "pacts",
+      "title": "奇迹",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_奇迹.png",
+      "sourceImage": "https://media.prts.wiki/5/5e/卫戍协议_盟约_奇迹.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-18.png": {
+      "category": "pacts",
+      "title": "投资人",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_投资人.png",
+      "sourceImage": "https://media.prts.wiki/7/72/卫戍协议_盟约_投资人.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-19.png": {
+      "category": "pacts",
+      "title": "突袭",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_突袭.png",
+      "sourceImage": "https://media.prts.wiki/e/e1/卫戍协议_盟约_突袭.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-20.png": {
+      "category": "pacts",
+      "title": "不屈",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_不屈.png",
+      "sourceImage": "https://media.prts.wiki/9/9d/卫戍协议_盟约_不屈.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-21.png": {
+      "category": "pacts",
+      "title": "调和",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_调和.png",
+      "sourceImage": "https://media.prts.wiki/c/cd/卫戍协议_盟约_调和.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-22.png": {
+      "category": "pacts",
+      "title": "协防干员",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_协防干员.png",
+      "sourceImage": "https://media.prts.wiki/5/57/卫戍协议_盟约_协防干员.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-23.png": {
+      "category": "pacts",
+      "title": "独行",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_独行.png",
+      "sourceImage": "https://media.prts.wiki/a/ae/卫戍协议_盟约_独行.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-24.png": {
+      "category": "pacts",
+      "title": "绝技",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_绝技.png",
+      "sourceImage": "https://media.prts.wiki/1/13/卫戍协议_盟约_绝技.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-25.png": {
+      "category": "pacts",
+      "title": "聚合",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_聚合.png",
+      "sourceImage": "https://media.prts.wiki/b/b5/卫戍协议_盟约_聚合.png",
+      "width": 132,
+      "height": 132
+    },
+    "pact-26.png": {
+      "category": "pacts",
+      "title": "奥术",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议_盟约_奥术.png",
+      "sourceImage": "https://media.prts.wiki/7/79/卫戍协议_盟约_奥术.png",
+      "width": 132,
+      "height": 132
+    },
+    "strategy-01.webp": {
+      "category": "strategies",
+      "title": "众志合一",
+      "initiator": "阿米娅",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_阿米娅.png",
+      "sourceImage": "https://media.prts.wiki/5/5d/卫戍协议：盟约_策略发起人_阿米娅.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-02.webp": {
+      "category": "strategies",
+      "title": "坚不可摧",
+      "initiator": "歌利亚",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_歌利亚.png",
+      "sourceImage": "https://media.prts.wiki/1/13/卫戍协议：盟约_策略发起人_歌利亚.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-03.webp": {
+      "category": "strategies",
+      "title": "加急调派",
+      "initiator": "大帝",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_大帝.png",
+      "sourceImage": "https://media.prts.wiki/e/ec/卫戍协议：盟约_策略发起人_大帝.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-04.webp": {
+      "category": "strategies",
+      "title": "食腐之蝶",
+      "initiator": "卡莱莎",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_卡莱莎.png",
+      "sourceImage": "https://media.prts.wiki/0/0d/卫戍协议：盟约_策略发起人_卡莱莎.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-05.webp": {
+      "category": "strategies",
+      "title": "统御号令",
+      "initiator": "伊奥莱塔·罗素",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_伊奥莱塔·罗素.png",
+      "sourceImage": "https://media.prts.wiki/2/28/卫戍协议：盟约_策略发起人_伊奥莱塔·罗素.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-06.webp": {
+      "category": "strategies",
+      "title": "意志鼓舞",
+      "initiator": "百炼嘉维尔",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_百炼嘉维尔.png",
+      "sourceImage": "https://media.prts.wiki/6/66/卫戍协议：盟约_策略发起人_百炼嘉维尔.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-07.webp": {
+      "category": "strategies",
+      "title": "内部货源",
+      "initiator": "天空盒",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_天空盒.png",
+      "sourceImage": "https://media.prts.wiki/d/d8/卫戍协议：盟约_策略发起人_天空盒.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-08.webp": {
+      "category": "strategies",
+      "title": "纸片替身",
+      "initiator": "风丸",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_风丸.png",
+      "sourceImage": "https://media.prts.wiki/d/d1/卫戍协议：盟约_策略发起人_风丸.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-09.webp": {
+      "category": "strategies",
+      "title": "溃心领域",
+      "initiator": "妮芙",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_妮芙.png",
+      "sourceImage": "https://media.prts.wiki/b/bd/卫戍协议：盟约_策略发起人_妮芙.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-10.webp": {
+      "category": "strategies",
+      "title": "幻画为真",
+      "initiator": "夕",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_夕.png",
+      "sourceImage": "https://media.prts.wiki/d/d5/卫戍协议：盟约_策略发起人_夕.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-11.webp": {
+      "category": "strategies",
+      "title": "条文修正",
+      "initiator": "但书",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_但书.png",
+      "sourceImage": "https://media.prts.wiki/4/42/卫戍协议：盟约_策略发起人_但书.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-12.webp": {
+      "category": "strategies",
+      "title": "全场聚焦",
+      "initiator": "大嘴莫布",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_大嘴莫布.png",
+      "sourceImage": "https://media.prts.wiki/0/0d/卫戍协议：盟约_策略发起人_大嘴莫布.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-13.webp": {
+      "category": "strategies",
+      "title": "集结指示",
+      "initiator": "杰西卡",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_杰西卡.png",
+      "sourceImage": "https://media.prts.wiki/8/81/卫戍协议：盟约_策略发起人_杰西卡.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-14.webp": {
+      "category": "strategies",
+      "title": "重点监护",
+      "initiator": "华法琳",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_华法琳.png",
+      "sourceImage": "https://media.prts.wiki/9/94/卫戍协议：盟约_策略发起人_华法琳.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-15.webp": {
+      "category": "strategies",
+      "title": "药枚实验",
+      "initiator": "桑葚",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_桑葚.png",
+      "sourceImage": "https://media.prts.wiki/f/fe/卫戍协议：盟约_策略发起人_桑葚.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-16.webp": {
+      "category": "strategies",
+      "title": "全力熔铸",
+      "initiator": "奥达",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_奥达.png",
+      "sourceImage": "https://media.prts.wiki/e/e8/卫戍协议：盟约_策略发起人_奥达.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-17.webp": {
+      "category": "strategies",
+      "title": "以己之长",
+      "initiator": "陈",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_陈.png",
+      "sourceImage": "https://media.prts.wiki/a/a4/卫戍协议：盟约_策略发起人_陈.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-18.webp": {
+      "category": "strategies",
+      "title": "得闲饮茶",
+      "initiator": "老鲤",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_老鲤.png",
+      "sourceImage": "https://media.prts.wiki/4/43/卫戍协议：盟约_策略发起人_老鲤.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-19.webp": {
+      "category": "strategies",
+      "title": "协力共进",
+      "initiator": "芬",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_芬.png",
+      "sourceImage": "https://media.prts.wiki/4/48/卫戍协议：盟约_策略发起人_芬.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-20.webp": {
+      "category": "strategies",
+      "title": "外勤医疗",
+      "initiator": "Touch",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_Touch.png",
+      "sourceImage": "https://media.prts.wiki/6/62/卫戍协议：盟约_策略发起人_Touch.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-21.webp": {
+      "category": "strategies",
+      "title": "暴躁铁皮",
+      "initiator": "森蚺",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_森蚺.png",
+      "sourceImage": "https://media.prts.wiki/4/44/卫戍协议：盟约_策略发起人_森蚺.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-22.webp": {
+      "category": "strategies",
+      "title": "宝藏探机",
+      "initiator": "寻宝人",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_寻宝人.png",
+      "sourceImage": "https://media.prts.wiki/4/4b/卫戍协议：盟约_策略发起人_寻宝人.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-23.webp": {
+      "category": "strategies",
+      "title": "至纯凝结",
+      "initiator": "缪尔赛思",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_缪尔赛思.png",
+      "sourceImage": "https://media.prts.wiki/d/d2/卫戍协议：盟约_策略发起人_缪尔赛思.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-24.webp": {
+      "category": "strategies",
+      "title": "消解空间",
+      "initiator": "Misery",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_Misery.png",
+      "sourceImage": "https://media.prts.wiki/4/44/卫戍协议：盟约_策略发起人_Misery.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-25.webp": {
+      "category": "strategies",
+      "title": "变形同构",
+      "initiator": "“变形者集群”",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_“变形者集群”.png",
+      "sourceImage": "https://media.prts.wiki/c/c7/卫戍协议：盟约_策略发起人_“变形者集群”.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-26.webp": {
+      "category": "strategies",
+      "title": "私募基金",
+      "initiator": "小贾斯汀",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_小贾斯汀.png",
+      "sourceImage": "https://media.prts.wiki/2/26/卫戍协议：盟约_策略发起人_小贾斯汀.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-27.webp": {
+      "category": "strategies",
+      "title": "御守之力",
+      "initiator": "铃兰",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_铃兰.png",
+      "sourceImage": "https://media.prts.wiki/1/11/卫戍协议：盟约_策略发起人_铃兰.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-28.webp": {
+      "category": "strategies",
+      "title": "强制休整",
+      "initiator": "苏苏洛",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_苏苏洛.png",
+      "sourceImage": "https://media.prts.wiki/f/f8/卫戍协议：盟约_策略发起人_苏苏洛.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-29.webp": {
+      "category": "strategies",
+      "title": "不稳定要素",
+      "initiator": "昆图斯",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_昆图斯.png",
+      "sourceImage": "https://media.prts.wiki/d/d4/卫戍协议：盟约_策略发起人_昆图斯.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-30.webp": {
+      "category": "strategies",
+      "title": "献身护卫",
+      "initiator": "信仰搅拌机",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_信仰搅拌机.png",
+      "sourceImage": "https://media.prts.wiki/5/56/卫戍协议：盟约_策略发起人_信仰搅拌机.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-31.webp": {
+      "category": "strategies",
+      "title": "好多委托！",
+      "initiator": "“追随者们”",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_“追随者们”.png",
+      "sourceImage": "https://media.prts.wiki/a/a9/卫戍协议：盟约_策略发起人_“追随者们”.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-32.webp": {
+      "category": "strategies",
+      "title": "利滚利",
+      "initiator": "坎诺特",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_坎诺特.png",
+      "sourceImage": "https://media.prts.wiki/1/15/卫戍协议：盟约_策略发起人_坎诺特.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-33.webp": {
+      "category": "strategies",
+      "title": "“神秘顾客”",
+      "initiator": "鸭爵",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_鸭爵.png",
+      "sourceImage": "https://media.prts.wiki/0/0d/卫戍协议：盟约_策略发起人_鸭爵.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-34.webp": {
+      "category": "strategies",
+      "title": "最佳品味",
+      "initiator": "琳琅诗怀雅",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_琳琅诗怀雅.png",
+      "sourceImage": "https://media.prts.wiki/c/cb/卫戍协议：盟约_策略发起人_琳琅诗怀雅.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-35.webp": {
+      "category": "strategies",
+      "title": "替身娃娃",
+      "initiator": "巫恋",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_巫恋.png",
+      "sourceImage": "https://media.prts.wiki/4/4a/卫戍协议：盟约_策略发起人_巫恋.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-36.webp": {
+      "category": "strategies",
+      "title": "东之极道",
+      "initiator": "三船光平",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_三船光平.png",
+      "sourceImage": "https://media.prts.wiki/2/23/卫戍协议：盟约_策略发起人_三船光平.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-37.webp": {
+      "category": "strategies",
+      "title": "人才锁定",
+      "initiator": "雅拉",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_雅拉.png",
+      "sourceImage": "https://media.prts.wiki/6/6e/卫戍协议：盟约_策略发起人_雅拉.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-38.webp": {
+      "category": "strategies",
+      "title": "专享情报",
+      "initiator": "渡桥",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_渡桥.png",
+      "sourceImage": "https://media.prts.wiki/7/77/卫戍协议：盟约_策略发起人_渡桥.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-39.webp": {
+      "category": "strategies",
+      "title": "精巧设计",
+      "initiator": "Mechanist",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_Mechanist.png",
+      "sourceImage": "https://media.prts.wiki/a/a4/卫戍协议：盟约_策略发起人_Mechanist.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-40.webp": {
+      "category": "strategies",
+      "title": "电气化！",
+      "initiator": "布丁",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_布丁.png",
+      "sourceImage": "https://media.prts.wiki/f/fe/卫戍协议：盟约_策略发起人_布丁.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-41.webp": {
+      "category": "strategies",
+      "title": "打包速递",
+      "initiator": "拜松",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_拜松.png",
+      "sourceImage": "https://media.prts.wiki/d/d3/卫戍协议：盟约_策略发起人_拜松.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-42.webp": {
+      "category": "strategies",
+      "title": "优等生",
+      "initiator": "Pith",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_Pith.png",
+      "sourceImage": "https://media.prts.wiki/6/6d/卫戍协议：盟约_策略发起人_Pith.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-43.webp": {
+      "category": "strategies",
+      "title": "正直教官",
+      "initiator": "坚雷",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_坚雷.png",
+      "sourceImage": "https://media.prts.wiki/0/02/卫戍协议：盟约_策略发起人_坚雷.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-44.webp": {
+      "category": "strategies",
+      "title": "二重奏",
+      "initiator": "复奏",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_复奏.png",
+      "sourceImage": "https://media.prts.wiki/c/c5/卫戍协议：盟约_策略发起人_复奏.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-45.webp": {
+      "category": "strategies",
+      "title": "黑白相易",
+      "initiator": "望",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_望.png",
+      "sourceImage": "https://media.prts.wiki/7/78/卫戍协议：盟约_策略发起人_望.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-46.webp": {
+      "category": "strategies",
+      "title": "广交豪杰",
+      "initiator": "杜遥夜",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_杜遥夜.png",
+      "sourceImage": "https://media.prts.wiki/6/68/卫戍协议：盟约_策略发起人_杜遥夜.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-47.webp": {
+      "category": "strategies",
+      "title": "沙洲梦魇",
+      "initiator": "娜仁图亚",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_娜仁图亚.png",
+      "sourceImage": "https://media.prts.wiki/1/1b/卫戍协议：盟约_策略发起人_娜仁图亚.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-48.webp": {
+      "category": "strategies",
+      "title": "博学多通",
+      "initiator": "佩佩",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_佩佩.png",
+      "sourceImage": "https://media.prts.wiki/d/d9/卫戍协议：盟约_策略发起人_佩佩.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-49.webp": {
+      "category": "strategies",
+      "title": "自发制造",
+      "initiator": "洛洛",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_洛洛.png",
+      "sourceImage": "https://media.prts.wiki/4/40/卫戍协议：盟约_策略发起人_洛洛.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-50.webp": {
+      "category": "strategies",
+      "title": "人才盲盒",
+      "initiator": "哈洛德",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_哈洛德.png",
+      "sourceImage": "https://media.prts.wiki/1/14/卫戍协议：盟约_策略发起人_哈洛德.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-51.webp": {
+      "category": "strategies",
+      "title": "猎人战法",
+      "initiator": "歌蕾蒂娅",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_歌蕾蒂娅.png",
+      "sourceImage": "https://media.prts.wiki/1/11/卫戍协议：盟约_策略发起人_歌蕾蒂娅.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-52.webp": {
+      "category": "strategies",
+      "title": "崇高牺牲",
+      "initiator": "克莱门莎",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_克莱门莎.png",
+      "sourceImage": "https://media.prts.wiki/f/f6/卫戍协议：盟约_策略发起人_克莱门莎.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-53.webp": {
+      "category": "strategies",
+      "title": "骑士团长",
+      "initiator": "焰尾",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_焰尾.png",
+      "sourceImage": "https://media.prts.wiki/1/19/卫戍协议：盟约_策略发起人_焰尾.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-54.webp": {
+      "category": "strategies",
+      "title": "业务指标",
+      "initiator": "玛恩纳",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_玛恩纳.png",
+      "sourceImage": "https://media.prts.wiki/4/48/卫戍协议：盟约_策略发起人_玛恩纳.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-55.webp": {
+      "category": "strategies",
+      "title": "不融信念",
+      "initiator": "耶拉",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_耶拉.png",
+      "sourceImage": "https://media.prts.wiki/b/b8/卫戍协议：盟约_策略发起人_耶拉.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-56.webp": {
+      "category": "strategies",
+      "title": "雪域礼赠",
+      "initiator": "休露丝",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_休露丝.png",
+      "sourceImage": "https://media.prts.wiki/6/62/卫戍协议：盟约_策略发起人_休露丝.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-57.webp": {
+      "category": "strategies",
+      "title": "量体裁衣",
+      "initiator": "裁度",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_裁度.png",
+      "sourceImage": "https://media.prts.wiki/2/23/卫戍协议：盟约_策略发起人_裁度.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-58.webp": {
+      "category": "strategies",
+      "title": "团伙行动",
+      "initiator": "贾维",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_贾维.png",
+      "sourceImage": "https://media.prts.wiki/3/30/卫戍协议：盟约_策略发起人_贾维.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-59.webp": {
+      "category": "strategies",
+      "title": "流动乐章",
+      "initiator": "车尔尼",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_车尔尼.png",
+      "sourceImage": "https://media.prts.wiki/a/a2/卫戍协议：盟约_策略发起人_车尔尼.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-60.webp": {
+      "category": "strategies",
+      "title": "无惧风雪",
+      "initiator": "怒潮凛冬",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_怒潮凛冬.png",
+      "sourceImage": "https://media.prts.wiki/6/67/卫戍协议：盟约_策略发起人_怒潮凛冬.png",
+      "width": 184,
+      "height": 184
+    },
+    "strategy-61.webp": {
+      "category": "strategies",
+      "title": "出航时刻",
+      "initiator": "引星棘刺",
+      "filePage": "https://prts.wiki/w/文件:卫戍协议：盟约_策略发起人_引星棘刺.png",
+      "sourceImage": "https://media.prts.wiki/b/b3/卫戍协议：盟约_策略发起人_引星棘刺.png",
+      "width": 184,
+      "height": 184
+    }
+  }
+}

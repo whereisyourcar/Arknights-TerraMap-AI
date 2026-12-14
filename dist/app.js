@@ -5,6 +5,7 @@ import {createOperatorsPage} from './operators-page.js';
 import {createLeadersPage} from './leaders-page.js';
 import {createEventsPage} from './events-page.js';
 import {createCalendarPage} from './calendar-page.js';
+import {createDefensePage} from './defense-page.js';
 import {initUpdateLog} from './update-log.js';
 import {regions as regionBase,sources,version} from './data.js';
 import {baseMaps,regionPoint,citySeeds,specialPoints,removedCityAliases} from './atlas-v3.js';
@@ -84,6 +85,7 @@ function renderSources(){const total=chapters.reduce((a,c)=>a+c.nodes.length,0);
 const guestbook=createGuestbookPage($('#guestbook-page'),{translate:localize});
 guestbook.setLocale(currentLanguage());
 document.addEventListener('terramap-language',e=>guestbook.setLocale(e.detail.locale));
+const renderDefense = createDefensePage($('#defense-page'), operatorData.operators);
 const renderEvents=createEventsPage($('#events-page'),{portrait,onRegion:id=>{setMode('atlas');renderRegion(id);}});
 const renderCalendar = createCalendarPage($('#calendar-page'), {
   onEvent: eventId => setMode('events', {eventId}),
@@ -97,13 +99,14 @@ const renderReleaseCalendar = createCalendarPage($('#release-calendar-page'), {
 const leaders=createLeadersPage($('#leaders-page'),{regions,chapters,portrait,entities:portraitData.nonPortraitEntities||[],onRegion:id=>{setMode('atlas');renderRegion(id);}});
 const operatorPage=createOperatorsPage($('#operators-page'),{data:operatorData});
 $('#operators-page').addEventListener('operator-mode',e=>setMode(e.detail));
-const pageModes = ['atlas', 'story', 'sources', 'events', 'leaders', 'origins', 'races', 'guestbook', 'calendar', 'activity-calendar', 'event-releases'];
+const pageModes = ['atlas', 'story', 'sources', 'events', 'leaders', 'origins', 'races', 'guestbook', 'calendar', 'activity-calendar', 'event-releases', 'defense'];
 function setMode(mode, {eventId} = {}){
  if (!pageModes.includes(mode)) return;
  const calendarMode = mode === 'calendar' || mode === 'activity-calendar';
  const releaseMode = mode === 'event-releases';
  const eventsMode = mode === 'events' || releaseMode;
  const navMode = calendarMode ? 'calendar' : eventsMode ? 'events' : mode;
+ $('#defense-page').hidden = mode !== 'defense';
  $('#events-view-nav').hidden = !eventsMode;
  $('#release-calendar-page').hidden = !releaseMode;
  for (const tab of $('#events-view-nav').querySelectorAll('a')) {
@@ -116,6 +119,7 @@ function setMode(mode, {eventId} = {}){
  if(['origins','races'].includes(mode))operatorPage.render(mode);if(mode==='leaders')leaders.render();if(mode==='sources')renderSources();if(mode==='events')renderEvents(eventId);if(mode==='guestbook')guestbook.render();
  if (calendarMode) renderCalendar(mode === 'activity-calendar');
  if (releaseMode) renderReleaseCalendar();
+ if (mode === 'defense') renderDefense();
 }
 document.addEventListener('error',e=>{const img=e.target;if(!(img instanceof HTMLImageElement))return;const fallback=document.createElement('span');fallback.className='portrait-missing';fallback.setAttribute('role','img');fallback.setAttribute('aria-label',img.alt+'图像载入提示');fallback.textContent='图像载入提示';img.replaceWith(fallback);},true);
 $('#chapter-buttons').innerHTML=chapters.map(c=>`<button data-chapter="${c.id}" aria-label="第${c.id}章 ${c.title}" title="${c.title}">${String(c.id).padStart(2,'0')}</button>`).join('');

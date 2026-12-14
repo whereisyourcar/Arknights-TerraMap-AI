@@ -1,3 +1,4 @@
+import {isIP} from 'node:net';
 import {createHmac,randomBytes} from 'node:crypto';
 import {GuestbookError,GUESTBOOK_LIMITS,validateGuestbookMessage} from './guestbook-store.mjs';
 
@@ -12,7 +13,7 @@ export function createGuestbookLimiter({now=Date.now,windowMs=10*60*1000,limit=5
   bucket.count++;return {allowed:true};
  };
 }
-function sameOrigin(req,publicOrigin){
+export function sameOrigin(req,publicOrigin){
  try{
   const actual=new URL(req.headers.origin);
   if(!['http:','https:'].includes(actual.protocol)||actual.origin!==req.headers.origin||req.headers['sec-fetch-site']==='cross-site')return false;
@@ -31,7 +32,7 @@ function readJSON(req){
   req.on('data',data);req.on('end',end);req.on('error',fail);req.on('aborted',abort);
  });
 }
-export function createGuestbookHandler({store,publicOrigin=process.env.PUBLIC_ORIGIN,rateLimit=createGuestbookLimiter()}={}){
+export function createGuestbookHandler({store,publicOrigin=process.env.PUBLIC_ORIGIN,behindCaddy=false,rateLimit=createGuestbookLimiter()}={}){
  return async(req,res)=>{
   res.setHeader('Content-Type','application/json; charset=utf-8');res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');
   const send=(status,value)=>{res.writeHead(status).end(JSON.stringify(value));};
@@ -47,7 +48,9 @@ export function createGuestbookHandler({store,publicOrigin=process.env.PUBLIC_OR
    if(!/^application\/json(?:\s*;|$)/i.test(req.headers['content-type']||'')){req.resume();send(415,{error:'json_required'});return;}
    if(req.headers['content-encoding']&&req.headers['content-encoding']!=='identity'){req.resume();send(415,{error:'unsupported_encoding'});return;}
    if(Number(req.headers['content-length'])>GUESTBOOK_LIMITS.bodyBytes){req.resume();send(413,{error:'body_too_large'});return;}
-   const allowance=rateLimit(req.socket.remoteAddress);
+   // Only the private Compose network enables this. Caddy replaces the incoming header.
+   const client=behindCaddy && isIP(req.headers['x-real-ip']) ? req.headers['x-real-ip'] : req.socket.remoteAddress;
+   const allowance=rateLimit(client);
    if(!allowance.allowed){req.resume();res.setHeader('Retry-After',String(allowance.retryAfter));send(429,{error:'rate_limited',retryAfter:allowance.retryAfter});return;}
    const input=validateGuestbookMessage(await readJSON(req));
    send(201,{message:await store.add(input)});

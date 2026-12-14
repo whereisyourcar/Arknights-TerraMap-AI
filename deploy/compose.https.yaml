@@ -1,0 +1,41 @@
+# Overlay for a public IPv4 address. Use together with compose.yaml.
+services:
+  web:
+    ports: !reset []
+    environment:
+      PUBLIC_ORIGIN: https://${TERRAMAP_IP:?Set TERRAMAP_IP to the public IPv4 address}
+      TERRAMAP_BEHIND_CADDY: "1"
+    init: true
+    stop_grace_period: 5s
+  gateway:
+    image: caddy:2-alpine
+    depends_on:
+      - web
+    environment:
+      TERRAMAP_IP: ${TERRAMAP_IP:?Set TERRAMAP_IP to the public IPv4 address}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "30020:80"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    cap_add:
+      - NET_BIND_SERVICE
+    read_only: true
+    tmpfs:
+      - /tmp
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+volumes:
+  caddy-data:
+  caddy-config:

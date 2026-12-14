@@ -28,3 +28,9 @@ MIT 许可证仅覆盖本项目原创代码。游戏角色、头像、立绘、�
 
 ## 多语言
 英文、日文已发行角色的名称优先按游戏公开数据镜像匹配；尚未发行版本中的部分名称采用本站暂译。说明与小传由 AI 分批译写并进行语义和专名复核，不属于官方本地化。早期离线翻译模型产生的草稿已弃用，未合入最终语言包。繁体中文使用OpenCC转换。运行时仅加载本地静态语言包，不向翻译服务传送访客留言。
+
+## 卫戍协议
+
+[本期官网公告](https://ak.hypergryph.com/news/0787.html)与[调整公告](https://ak.hypergryph.com/news/6239)用于核对赛季和规则。盟约图标、策略发起人头像与公告横幅的原始链接和尺寸见 `dist/assets/defense/provenance.json`。游戏数据与 PRTS 图鉴来源见 `dist/defense-season.json`。
+
+六套阵容综合参考 B 站视频和[攻略整理页](https://dazauzai.github.io/ak-sweep/)，按当期规则补充运营和替换建议。每条原视频的标题、作者、BV 号、链接及采集日点赞数见 `dist/defense-lineups.json`。视频归原作者所有，页面通过链接引导访问原作。

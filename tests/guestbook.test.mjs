@@ -83,3 +83,14 @@ test('configured public HTTPS origin works behind a reverse proxy and rejects ho
  assert.equal((await post(base)).status,403);
  assert.equal((await post(base,draft,{Origin:'http://terra.example'})).status,403);
 },{publicOrigin:'https://terra.example'}));
+
+test('private proxy separates visitor limits while direct servers ignore proxy headers',async()=>{
+ for(const behindCaddy of [true,false]) {
+  await withServer(async({base})=>{
+   const postAs=ip=>post(base,draft,{'X-Real-IP':ip});
+   assert.equal((await postAs('192.0.2.10')).status,201);
+   assert.equal((await postAs('192.0.2.10')).status,429);
+   assert.equal((await postAs('192.0.2.11')).status,behindCaddy ? 201 : 429);
+  },{behindCaddy,guestbookRateLimit:createGuestbookLimiter({limit:1})});
+ }
+});
