@@ -1,0 +1,30 @@
+{
+  "en": {
+    "/ GitHub": "/ GitHub",
+    "博士，如果这份地图对您有些帮助，还望您在 GitHub 上为它点一颗星。谢谢您的支持！": "Doctor, if this map has helped you, would you consider giving TerraMap a star on GitHub? Thank you for your support!",
+    "出场顺序": "Order of appearance",
+    "地点转移": "Travel",
+    "点击编号地点可切换剧情，点击小队可查看成员。点线串起人物的出场顺序，箭头标出剧情记载的移动。": "Select a numbered location to jump to its scene, or a squad to see its members. Dotted lines follow appearances in the story. Arrows mark travel described in the text.",
+    "点星": "Star",
+    "去 GitHub 点 Star ↗": "Star on GitHub ↗",
+    "为 TerraMap 点星": "Star TerraMap",
+    "喜欢这份地图？在 GitHub 上支持我们": "Like the map? Support us on GitHub",
+    "主线地图用编号串起剧情节点，点击地点即可切换场景。干员种族页新增动物与神话原型，页面右侧可前往 GitHub 为项目点星。": "Select a numbered location on the Main Theme map to open its scene. The race index now includes animal and mythical inspirations. Use the tab on the right to star TerraMap on GitHub.",
+    "主线行迹改版与种族原型索引": "New story maps and race index notes",
+    "TerraMap": "TerraMap"
+  },
+  "ja": {
+    "/ GitHub": "/ GitHub",
+    "博士，如果这份地图对您有些帮助，还望您在 GitHub 上为它点一颗星。谢谢您的支持！": "ドクター、この地図が少しでもお役に立ちましたら、GitHub でスターを付けていただけると嬉しいです。応援ありがとうございます！",
+    "出场顺序": "登場順",
+    "地点转移": "移動",
+    "点击编号地点可切换剧情，点击小队可查看成员。点线串起人物的出场顺序，箭头标出剧情记载的移动。": "番号の付いた地点を選ぶと場面が切り替わります。部隊を選ぶとメンバーを確認できます。点線は登場順、矢印は作中で描かれた移動を示します。",
+    "点星": "スター",
+    "去 GitHub 点 Star ↗": "GitHub でスターを付ける ↗",
+    "为 TerraMap 点星": "TerraMap にスターを付ける",
+    "喜欢这份地图？在 GitHub 上支持我们": "地図を気に入ったら GitHub で応援してください",
+    "主线地图用编号串起剧情节点，点击地点即可切换场景。干员种族页新增动物与神话原型，页面右侧可前往 GitHub 为项目点星。": "メインテーマの地図で番号の付いた地点を選び、場面を切り替えられるようになりました。種族一覧には動物や神話のモチーフを追加しました。右端のタブから GitHub のプロジェクトを応援できます。",
+    "主线行迹改版与种族原型索引": "メインテーマの地図を一新、種族のモチーフを追加",
+    "TerraMap": "TerraMap"
+  }
+}

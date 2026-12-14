@@ -1,0 +1,180 @@
+/* A small, user-opened project link. The browser dismisses the popover on
+   Escape or an outside click, and manages focus on keyboard navigation. */
+.star-tab {
+  position: fixed;
+  z-index: 16;
+  inset: 44% 0 auto auto;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 9px;
+  background: #152731;
+  border: 1px solid #b8a17080;
+  border-right: 0;
+  border-radius: 5px 0 0 5px;
+  color: #e4c98b;
+  font: 600 12px/1.2 var(--sans);
+}
+.star-tab span { writing-mode: vertical-rl; letter-spacing: .14em; }
+.star-tab:hover, .star-tab:focus-visible, body:has(#star-invite:popover-open) .star-tab {
+  color: #101d26;
+  background: #e3c78e;
+}
+.star-tab:hover svg { fill: currentColor; }
+#star-invite {
+  inset: clamp(12px, calc(44% - 70px), 65vh) 48px auto auto;
+  margin: 0;
+  width: min(305px, calc(100vw - 51px));
+  max-height: 54dvh;
+  padding: 20px;
+  border: 1px solid #aa9d75;
+  border-radius: 5px;
+  background: #142631;
+  color: #d8e6e9;
+  box-shadow: 0 9px 28px #06131ba0;
+}
+#star-invite strong { font-size: 17px; letter-spacing: .06em; }
+#star-invite strong span { color: #93afb8; font-weight: 400; }
+#star-invite p { margin: 10px 0 16px; line-height: 1.75; }
+#star-invite button { float: right; color: #b5cbd4; font-size: 24px; line-height: 1; }
+#star-invite a { display: inline-block; padding: 7px 14px; text-decoration: none; background: #dfc48b; color: #0c1d29; font-weight: 650; border-radius: 3px; }
+#star-invite a:hover, #star-invite a:focus-visible { background: #f5dca6; }
+@media (min-width:721px) {
+  :is(.leaders-wrap,.sources-wrap,.guestbook-wrap,.calendar-wrap) { padding-right:50px; }
+  .dp-wrap, .events-wrap { padding-right:max(50px,5%); }
+  #workspace #detail-content { padding-right:45px; }
+}
+@media (min-width:721px) and (max-width:1050px) {
+  .story-mode .map-shell { margin-right:40px; }
+}
+@media (max-width:720px) {
+  .topbar .visitor-counter { flex:1 0 58%; text-align:start; }
+  .star-tab {
+    position:static; order:3; flex-direction:row; align-self:stretch;
+    gap:6px; padding:5px 12px; font-size:12px; border:1px solid #b8a17080; border-radius:4px;
+  }
+  .star-tab span { writing-mode:horizontal-tb; letter-spacing:.04em; }
+  .star-tab svg { width: 16px; height: 16px; }
+  #star-invite { top: min(104px,28vh); right: 14px; }
+}
+@supports not selector(:popover-open) {
+  .star-tab, #star-invite > :not(a) { display: none; }
+  #star-invite { display:block; position:fixed; right:0; top:44%; z-index:16; width:auto; padding:0; writing-mode:vertical-rl; font-size:11px; }
+  #star-invite a { padding:6px; }
+}
+
+/* Two-dimensional chapter index and map. */
+.story-mode .map-shell { background: #0f212d; }
+.story-mode .map-stage { background: #102630; }
+.story-mode .atlas-toolbar { min-height: 68px; padding-block: 10px; }
+.story-mode .map-shell>.node-panel {
+  gap: 0; min-height: 54px; padding: 8px 20px;
+  background: #0d1c27; border-block: 1px solid #233c47;
+}
+.story-mode .node-panel button, .story-mode .node-panel button.active {
+  position: relative; min-height: 37px; padding: 4px 8px;
+  font-size: 13px; border: none; color: #b2c9ce; background: none;
+}
+.story-mode .node-panel button small {
+  display:grid; place-items:center; width:26px; height:26px;
+  margin-right:8px; border-radius:50%; border:1px solid #415d67;
+  color:#a5bfc6; font-size:12px;
+}
+.story-mode .node-panel button + button::before {
+  content:""; width:clamp(12px,2vw,35px); height:1px; margin-right:15px;
+  background:#405a65;
+}
+.story-mode .node-panel button.visited small { color:#80d1c6; border-color:#65a9a1; }
+.story-mode .node-panel button.active { color:#f5d79f; font-weight:650; }
+.story-mode .node-panel button.active small { background:#f2d193; border-color:#f2d193; color:#142531; font-weight:700; }
+.story-mode .node-panel button:hover small { border-color:#f2d193; }
+.story-mode .node-panel button.active:not(:first-of-type)::before {
+  background: #e2c486; transform-origin:left; animation: journey-step .42s ease-out;
+}
+.story-mode .story-legend { font-size: 11px; flex-wrap: wrap; gap: 4px 18px; }
+.story-mode .story-legend span:not([hidden]) { display:inline-flex; }
+.story-mode .story-legend i { width: 8px; height: 8px; }
+.story-mode .team-other { background:#c5acd9; }
+.story-mode .trace-key i { width:24px; height:0; border-top:2px dotted #afc4cd; border-radius:0; }
+.story-mode .move-key i { width:22px; height:0; border-top:2px solid #f4ce89; border-radius:0; position:relative; }
+.move-key i::after { content:""; position:absolute; top:-5px; right:0; border:4px solid transparent; border-left:6px solid #f4ce89; border-right:0; }
+.hide-trails .story-legend .trace-key:not([hidden]),.hide-trails .story-legend .move-key:not([hidden]) { display:none; }
+.story-mode .map-footer { font-size: 11px; min-height:30px; padding-block:5px; }
+.story-mode .zoom { background:#102632; border-color:#48606a; box-shadow:none; }
+.story-mode .actor-inspector { box-shadow: none; background: #112935; }
+.story-mode .actor-inspector small { font-size:12px; }
+.story-mode .actor-inspector h3 { margin-block:4px; }
+.story-mode .atlas-toolbar button { font-size:12px; }
+.story-mode .tactical-links path { pointer-events:stroke; transition:opacity .18s; }
+.story-mode .tactical-links .muted { opacity:.18; }
+.journey-stop { cursor:pointer; outline:none; }
+.journey-stop .stop-hit { fill:#102630; fill-opacity:.82; }
+.journey-stop .stop-index { fill:#122a36; stroke:#65828c; stroke-width:1.6; }
+.journey-stop .stop-number { font:600 15px ui-monospace,monospace; text-anchor:middle; fill:#a6c0c9; }
+.journey-stop .stop-title { fill:#98b0ba; font:500 19px var(--sans); }
+.journey-stop.visited .stop-index { stroke:#62adab; }
+.journey-stop.visited .stop-number { fill:#89d6cd; }
+.journey-stop.active .stop-index,.journey-stop:hover .stop-index,.journey-stop:focus-visible .stop-index { fill:#eacc91; stroke:#eacc91; }
+.journey-stop.active .stop-number,.journey-stop:hover .stop-number,.journey-stop:focus-visible .stop-number { fill:#0d1e2a; }
+.journey-stop.active .stop-title { fill:#f5d79c; font-size:23px; font-weight:650; }
+.journey-stop:hover .stop-title,.journey-stop:focus-visible .stop-title { fill:white; }
+.journey-stop.match .stop-hit { fill:#304952; }
+.tactical-frame .tactical-actor { outline:none; }
+.tactical-frame .tactical-actor .actor-ink { fill:#183644; stroke:#325566; }
+.tactical-frame .tactical-actor .actor-ring { stroke:var(--team-color); stroke-width:2; filter:none; }
+.tactical-frame .tactical-actor .actor-name { font:600 21px var(--sans); text-anchor:start; fill:var(--team-color); }
+.tactical-frame .tactical-actor .actor-members { font:400 18px var(--sans); text-anchor:start; fill:#e3eded; }
+.tactical-frame .tactical-actor:is(:focus-visible,:hover,.selected) .actor-ink { fill:#254958; stroke:var(--team-color); stroke-width:2; }
+.tactical-frame .movement-trace { animation:none; }
+.tactical-frame .move-reveal { animation:journey-draw .74s ease-out both; }
+.tactical-frame .stop-pulse { transform-box:fill-box; transform-origin:center; animation:journey-ping .72s ease-out both; }
+.tactical-frame .journey-enter { animation:journey-show .32s ease-out both; }
+@keyframes journey-step { from{ transform:scaleX(0); } }
+@keyframes journey-draw { from{ stroke-dashoffset:1; } to{ stroke-dashoffset:0; } }
+@keyframes journey-show { from{ opacity:.15; } to{ opacity:1; } }
+@keyframes journey-ping { from{ transform:scale(.8);opacity:.9; } to{ transform:scale(1.85);opacity:0; } }
+@media(min-width:1051px) {
+  .story-mode.details-open #workspace { height:calc(100dvh - var(--topbar-height,64px) - 120px); min-height:max(486px, 25vw + 110px); }
+  .story-mode .map-stage { min-height:292px; }
+}
+@media(max-width:1050px){
+  .story-mode .node-panel button { font-size:12px; }
+  .story-mode .node-panel button + button::before { margin-right:10px; width:14px; }
+  .story-mode .map-shell>.node-panel { padding-inline:10px; }
+}
+@media(max-width:720px) {
+  .story-mode .atlas-toolbar { min-height:98px; }
+  .story-mode .story-tools { display:grid; grid-template-columns:auto auto; }
+  .story-mode .story-view-switch { grid-column:1 / -1; justify-self:end; }
+  .story-mode .atlas-toolbar button { font-size:11px; }
+  .story-mode .story-legend { gap:4px 11px; font-size:10px; min-height:36px; }
+  .story-mode .map-stage { height:clamp(392px,max(84vw,49svh),610px); min-height:392px; max-height:610px; }
+  .journey-stop .stop-title { font-size:23px; }
+  .journey-stop.active .stop-title { font-size:26px; }
+  .journey-stop .stop-number { font-size:18px; }
+  .tactical-frame .tactical-actor .actor-name { font-size:24px; }
+  .tactical-frame .tactical-actor .actor-members { font-size:21px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .story-mode .node-panel button.active:not(:first-of-type)::before,
+  .tactical-frame .journey-enter, .tactical-frame .move-reveal, .tactical-frame .stop-pulse { animation:none; }
+  .tactical-frame .stop-pulse { display:none; }
+}
+
+.scene-caption { display:none; }
+@media(max-width:1050px) {
+  .story-mode .scene-caption:not([hidden]) {
+    display:block; border-top:1px solid #33505d; background:#132b37; padding:10px 15px;
+    color:#d5e5ec; font-size:13px; line-height:1.65;
+  }
+  .scene-caption strong { color:#f1cd8f; margin-inline-end:10px; }
+  .story-mode .actor-inspector { top:175px; bottom:auto; }
+  .story-mode #detail-content { padding-right:20px; }
+}
+#play-nodes { position:relative; overflow:hidden; min-width:86px; }
+#play-nodes .step-clock {
+  position:absolute; bottom:0; left:0; width:100%; height:2px;
+  background:#91dcd1; transform-origin:left; animation:journey-step 4s linear;
+}
+@media(prefers-reduced-motion:reduce) { #play-nodes .step-clock { display:none; } }

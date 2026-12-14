@@ -11,52 +11,277 @@ function fitTranslatedLabels(frame){
  document.fonts?.ready.then(schedule);schedule();return schedule;
 }
 export const relationLabels={present:'当前地点',remote:'远程／场外',memory:'回忆场景',nonphysical:'非物理空间'};
-export function factionColor(p){const n=p.name||p.factionName||p.factionId;return /罗德|rhodes|调查|近卫|lungmen/i.test(n)?'#86dacf':/整合|reunion|深池|dublinn/i.test(n)?'#f1aa76':/乌萨斯|ursus|萨卡兹|sarkaz/i.test(n)?'#d693a3':'#caba89';}
-const overlapArea=(a,b)=>Math.max(0,Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x))*Math.max(0,Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y));
-export function arrangeMarkers(placements,places,large=false,canvas={width:1200,height:740}){
- const size=1,reserved={x:canvas.width-75,y:canvas.height-170,w:75,h:170};
- const choices=placements.map(p=>{const a=places.find(l=>l.id===p.locationId);if(!a)throw Error('Missing story place '+p.locationId);const points=[[a.x,a.y+94]];for(const radius of [110,170,235,310,420,570])for(let i=0;i<16;i++)points.push([a.x+Math.cos(Math.PI*2*i/16)*radius,a.y+Math.sin(Math.PI*2*i/16)*radius]);for(let y=140;y<canvas.height-96;y+=174)for(let x=133;x<canvas.width-125;x+=258)points.push([x,y]);const seen=new Set();return points.map(([px,py])=>{const x=Math.max(130,Math.min(canvas.width-130,px)),y=Math.max(135,Math.min(canvas.height-126,py)),key=Math.round(x)+','+Math.round(y);if(seen.has(key))return null;seen.add(key);const box={x:x-125,y:y-65,w:250,h:164};if(overlapArea(box,reserved))return null;const titleOverlap=places.reduce((v,l)=>v+overlapArea(box,{x:l.x-115,y:l.y-22,w:230,h:44}),0);return {...p,x,y,anchor:a,size,box,cost:titleOverlap*30+Math.hypot(x-a.x,y-a.y)};}).filter(Boolean).sort((a,b)=>a.cost-b.cost);});
- let attempts=0,result=null;function search(i,selected){if(i===choices.length){result=selected;return true;}for(const c of choices[i]){if(++attempts>80000)return false;if(selected.some(p=>overlapArea(c.box,p.box)>0))continue;if(search(i+1,[...selected,c]))return true;}return false;}
- search(0,[]);if(!result)throw Error('Cannot fit story markers without overlap');return result;
+export function factionColor(p) {
+ const n=p.name||p.factionName||p.factionId;
+ return /罗德|rhodes|调查|近卫|lungmen/i.test(n)?'#86dacf':/整合|reunion|深池|dublinn/i.test(n)?'#f1aa76':'#c5acd9';
 }
-export function layoutPlaces(spatial,{width=1200,height=740}={}){return spatial.places.map(p=>({...p,x:70+(p.x-120)/960*(width-140),y:125+(p.y-150)/430*Math.max(130,height-235)}));}
-export function arrangePlaceLabels(places,actors,canvas){const active=new Set(actors.map(a=>a.locationId));const occupied=[...actors.map(a=>({x:a.box.x-6,y:a.box.y-6,w:a.box.w+12,h:a.box.h+12})),{x:0,y:0,w:canvas.width,h:90},{x:canvas.width-75,y:canvas.height-170,w:75,h:170}];const results=new Map();for(const p of [...places].sort((a,b)=>Number(active.has(b.id))-Number(active.has(a.id)))){const width=Math.min(340,Math.max(100,p.label.length*22)),height=32,candidates=[];for(let dy=-180;dy<=180;dy+=30)for(let dx=-300;dx<=300;dx+=50){const x=Math.max(width/2+15,Math.min(canvas.width-width/2-15,p.x+dx)),y=Math.max(112,Math.min(canvas.height-48,p.y+dy+7));const box={x:x-width/2,y:y-26,w:width,h:height};if(occupied.every(b=>!overlapArea(box,b)))candidates.push({x,y,box,cost:Math.hypot(x-p.x,y-p.y-7)});}candidates.sort((a,b)=>a.cost-b.cost);const best=candidates[0];if(best){occupied.push(best.box);results.set(p.id,best);}else results.set(p.id,null);}return results;}
-function poly(cx,cy,w,h){return `${cx-w/2+14},${cy-h/2} ${cx+w/2},${cy-h/2} ${cx+w/2},${cy+h/2-12} ${cx+w/2-12},${cy+h/2} ${cx-w/2},${cy+h/2} ${cx-w/2},${cy-h/2+14}`;}
-export function createTacticalMap(root,chapter,spatial,resolveImage,{compact=false,onActor=()=>{},width=1200,height=740}={}){
- const localPlaces=layoutPlaces(spatial,{width,height});
- const frame=make('g',{class:'tactical-frame','data-tactical-chapter':chapter.id},root),defs=make('defs',{},frame);
- const arrow=make('marker',{id:'move-arrow-'+chapter.id,viewBox:'0 0 10 10',refX:8,refY:5,markerWidth:5,markerHeight:5,orient:'auto'},defs);make('path',{d:'M0 0L10 5L0 10Z',fill:'#86dacf'},arrow);
- const grid=make('pattern',{id:'tac-grid-'+chapter.id,width:36,height:36,patternUnits:'userSpaceOnUse'},defs);make('path',{d:'M36 0H0V36',fill:'none',stroke:'#73949e','stroke-opacity':'.09','stroke-width':'.6'},grid);
- const back=make('linearGradient',{id:'tac-bg-'+chapter.id,x2:'1',y2:'1'},defs);make('stop',{offset:'0%','stop-color':'#122c38'},back);make('stop',{offset:'100%','stop-color':'#091c27'},back);
- make('rect',{x:8,y:8,width:width-16,height:height-16,rx:0,fill:`url(#tac-bg-${chapter.id})`,stroke:'#678994','stroke-opacity':'.45'},frame);
- make('rect',{x:8,y:8,width:width-16,height:height-16,rx:0,fill:`url(#tac-grid-${chapter.id})`},frame);
- const terrain=make('g',{class:'tactical-terrain','aria-hidden':'true',transform:`scale(${width/1200} ${height/740})`},frame);
- if(spatial.layoutKind==='narrative'){
-  for(const [i,r]of [110,165,235,305].entries())make('ellipse',{cx:600,cy:365,rx:r*1.48,ry:r*.86,fill:'none',stroke:i%2?'#8493b5':'#78b1ad','stroke-opacity':.2,'stroke-dasharray':i%2?'4 15':'none'},terrain);
- }else if(spatial.layoutKind==='wilderness'){
-  for(let i=0;i<7;i++)make('path',{d:`M45 ${165+i*57} C240 ${20+i*63},320 ${300+i*35},530 ${150+i*65} S950 ${90+i*70},1160 ${220+i*53}`,fill:'none',stroke:'#82a5a5','stroke-width':i%3===0?2:.8,'stroke-opacity':'.14'},terrain);
- }else if(spatial.layoutKind==='interior'){
-  make('path',{d:'M130 170L335 100H970L1120 260V520L900 645H245L80 490Z',fill:'#223e48','fill-opacity':'.26',stroke:'#8caba8','stroke-opacity':'.2'},terrain);
-  for(let y=200;y<610;y+=100)make('path',{d:`M120 ${y}H1080`,stroke:'#90a6a8','stroke-opacity':'.1'},terrain);
- }else if([4,5].includes(chapter.id)){
-  make('path',{d:'M90 360H1110',stroke:'#78989f','stroke-opacity':'.2','stroke-dasharray':'4 12'},terrain);
- }else if(chapter.id===7){
-  make('path',{d:'M80 145H365V620H80Z',fill:'#29434c','fill-opacity':'.12',stroke:'#78989f','stroke-opacity':'.3','stroke-dasharray':'6 8'},terrain);make('path',{d:'M405 140L960 140 1135 350 1060 625 450 625 390 420Z',fill:'#29434c','fill-opacity':'.2',stroke:'#8aabb0','stroke-opacity':'.4'},terrain);
- }else{
-  make('path',{d:chapter.id<9?'M105 215L230 115 630 98 1050 190 1120 385 975 617 640 660 260 600 80 420Z':'M120 185L380 102 980 130 1110 315 1050 590 815 650 230 590 80 390Z',fill:'#29434c','fill-opacity':'.22',stroke:'#82a6b0','stroke-opacity':'.27','stroke-width':'2'},terrain);
-  // Cartographic texture, not invented roads or an administrative boundary.
 
+const clamp=(v,min,max)=>Math.min(Math.max(min,v),max);
+const intersects=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;
+const rowHeight=84, headHeight=50;
+const zoomBounds=({width:w,height:h})=>w<=720?{x:w-106,y:h-285,w:106,h:285}:{x:w-80,y:h-189,w:80,h:189};
+
+// Fit each place label and its entire squad list together. Bounds include
+// breathing room, so shared locations stay together even on portrait screens.
+function nearestBox(point,w,h,canvas,occupied){
+ const {width,height}=canvas;
+ const x=clamp(point.x-w/2,12,width-w-12),y=clamp(point.y-24,12,height-h-12);
+ const xs=[x,12,width-w-12],ys=[y,12,height-h-12];
+ for(const b of occupied){xs.push(b.x-w,b.x+b.w);ys.push(b.y-h,b.y+b.h);}
+ let best=null,cost=Infinity;
+ for(const left of xs)for(const top of ys){
+  if(left<11.99||top<11.99||left+w>width-11.99||top+h>height-11.99)continue;
+  const d=(left-x)**2+(top-y)**2;
+  if(d>=cost)continue;
+  const box={x:left,y:top,w,h};
+  if(!occupied.some(b=>intersects(box,b))){best=box;cost=d;}
  }
- label(frame,'战术行动 / '+String(chapter.id).padStart(2,'0'),30,37,'tac-kicker',width-60);label(frame,spatial.setting||chapter.place,30,72,'tac-title',width-60);label(frame,chapter.id===7?'并行场景分区 · 龙门／罗德岛／核心城':'剧情地点关系图 · 场景级阅读布局',30,height-22,'tac-footnote',width-60);
- const places=make('g',{class:'tactical-places'},frame),links=make('g',{class:'tactical-links'},frame),actors=make('g',{class:'tactical-actors'},frame),nodes=new Map();let previous=new Map();
- for(const [i,p]of localPlaces.entries()){const g=make('g',{'data-place':p.id,class:'tactical-place'},places);const land=make('g',{class:'place-landmark','aria-hidden':'true'},g);if(/塔|核心|公爵府|大楼/.test(p.label)){make('rect',{x:p.x-29,y:p.y-66,width:58,height:42,rx:2},land);make('rect',{x:p.x-18,y:p.y-87,width:36,height:25,rx:1},land);make('path',{d:`M${p.x-44} ${p.y-22}H${p.x+44}M${p.x} ${p.y-87}V${p.y-104}`},land);}else if(/舰|舷|舱/.test(p.label)){make('path',{d:`M${p.x-65} ${p.y-55}H${p.x+48}L${p.x+69} ${p.y-35}L${p.x+42} ${p.y-20}H${p.x-56}Z`},land);}else if(/树林|冻原|荒|森林/.test(p.label)){for(const dx of [-35,0,35])make('path',{d:`M${p.x+dx} ${p.y-78}l-20 45h40Z`},land);}else{for(const [dx,dy,w,h]of [[-55,-66,32,35],[-16,-82,38,52],[29,-60,29,29]])make('rect',{x:p.x+dx,y:p.y+dy,width:w,height:h,rx:2},land);}label(g,p.label,p.x,p.y+7,'place-title');const t=make('title',{},g);t.textContent=p.basis||p.accuracy||'剧情地点，布局为阅读示意';}
- function makeActor(p){const g=make('g',{'data-actor':p.key,tabindex:0,role:'button',class:'tactical-actor'},actors);g.style.setProperty('--team-color',factionColor(p));make('ellipse',{cx:0,cy:18,rx:60,ry:14,class:'actor-ground'},g);const portraitGroup=make('g',{class:'actor-portraits'},g);const chars=(p.characters||[]).slice(0,2);const shown=chars.length?chars:[p.name||p.factionName||'小队'];shown.forEach((name,i)=>{const a=resolveImage(name),x=chars.length===2?(i===0?-30:25):0,r=i===1?30:36;make('circle',{cx:x,cy:-12,r:r+3,class:'actor-ring'},portraitGroup);const clipId=`avatar-${chapter.id}-${nodes.size}-${i}`;const clip=make('clipPath',{id:clipId},defs);make('circle',{cx:x,cy:-12,r},clip);const clipped=make('g',{'clip-path':`url(#${clipId})`},portraitGroup);if(a){const dims=a.dimensions||[180,180],box=a.focusBox||[0,0,...dims];const svg=make('svg',{x:x-r,y:-12-r,width:r*2,height:r*2,viewBox:box.join(' '),preserveAspectRatio:'xMidYMin slice'},clipped);make('image',{href:a.path,x:0,y:0,width:dims[0],height:dims[1]},svg);}else{make('circle',{cx:x,cy:-12,r,fill:'#28434e'},clipped);const placeholder=make('g',{'aria-hidden':'true',class:'actor-placeholder',fill:'#b5cdcf'},clipped);make('circle',{cx:x,cy:-23,r:9},placeholder);make('path',{d:`M${x-19} 8C${x-19} -16 ${x+19} -16 ${x+19} 8Z`},placeholder);}});make('rect',{x:-121,y:30,width:242,height:63,rx:6,class:'actor-label-bg'},g);label(g,p.name||p.factionName||p.factionId,0,55,'actor-name',224);label(g,shown.join(' / '),0,79,'actor-members',224);label(g,'',0,-62,'actor-relation',224);g.addEventListener('click',()=>onActor(p.key));return g;}
- function update(nodeIndex,{animate=true}={}){const node=spatial.nodes[nodeIndex],layout=arrangeMarkers(node.placements,localPlaces,compact,{width,height}),active=new Set(layout.map(p=>p.locationId)),keys=new Set(layout.map(p=>p.key));const labelLayout=arrangePlaceLabels(localPlaces,layout,{width,height});for(const g of places.children){g.classList.toggle('active',active.has(g.dataset.place));const at=labelLayout.get(g.dataset.place),text=g.querySelector('.place-title');text.style.display=at?'':'none';if(at){text.setAttribute('x',at.x);text.setAttribute('y',at.y);text.dataset.fitWidth=String(at.box.w-10);}}links.replaceChildren();for(const p of localPlaces){const at=labelLayout.get(p.id);if(at&&Math.hypot(at.x-p.x,at.y-p.y)>35)make('path',{d:`M${p.x} ${p.y}L${at.x} ${at.y-12}`,stroke:'#90abb5','stroke-opacity':active.has(p.id)?.6:.2,'stroke-dasharray':'3 5',fill:'none'},links);}for(const[key,g]of nodes){if(!keys.has(key)){g.style.opacity='0';g.style.pointerEvents='none';g.setAttribute('tabindex','-1');g.setAttribute('aria-hidden','true');}}
- for(const p of layout){const color=factionColor(p);const tracks=p.characters.length?p.characters.slice(0,2):[null];for(const character of tracks){const history=[];for(const previousNode of spatial.nodes.slice(0,nodeIndex+1)){const entry=previousNode.placements.find(q=>q.relation==='present'&&(character?q.characters.includes(character):q.key===p.key));if(!entry)continue;const place=localPlaces.find(l=>l.id===entry.locationId);if(place&&history.at(-1)?.id!==place.id)history.push(place);}if(p.relation==='present'&&history.length>1){const path=make('path',{d:history.map((a,i)=>`${i?'L':'M'}${a.x} ${a.y+20}`).join(' '),stroke:color,'stroke-opacity':'.32','stroke-width':2,'stroke-dasharray':'2 8',fill:'none',class:'reading-trace'},links);const title=make('title',{},path);title.textContent=(character||p.name)+'的剧情出场顺序 · 阅读连线';}}make('circle',{cx:p.anchor.x,cy:p.anchor.y+20,r:5,fill:color,stroke:'#102532','stroke-width':2},links);make('path',{d:`M${p.anchor.x} ${p.anchor.y+20}L${p.x} ${p.y}`,stroke:color,'stroke-opacity':'.75','stroke-width':'2','stroke-dasharray':p.relation==='present'?'none':'4 5',fill:'none',class:'actor-leader'},links);const move=p.moveFromLocationId||(p.movement?.fromLocationId),origin=localPlaces.find(l=>l.id===move);if(origin&&p.relation==='present'&&move!==p.locationId){make('path',{d:`M${origin.x} ${origin.y+20}Q${(origin.x+p.anchor.x)/2} ${Math.min(origin.y,p.anchor.y)-60} ${p.anchor.x} ${p.anchor.y+20}`,stroke:color,'stroke-width':2,fill:'none','stroke-dasharray':'5 7',class:'movement-trace','marker-end':`url(#move-arrow-${chapter.id})`,'data-movement-key':p.key},links);}
- let g=nodes.get(p.key);if(!g){g=makeActor(p);nodes.set(p.key,g);}g.style.transition=animate&&p.relation==='present'?'transform 520ms cubic-bezier(.22,.7,.25,1), opacity 260ms':'opacity 200ms';g.style.transform=`translate(${p.x}px,${p.y}px) scale(${p.size})`;g.style.opacity='1';g.style.pointerEvents='auto';g.setAttribute('tabindex','0');g.removeAttribute('aria-hidden');g.dataset.location=p.locationId;g.dataset.relation=p.relation;g.setAttribute('aria-label',`${p.name||p.factionName||p.factionId} · ${p.anchor.label} · ${relationLabels[p.relation]||'地点示意'}`);g.querySelector('.actor-name').textContent=p.name||p.factionName||p.factionId;g.querySelector('.actor-members').textContent=p.characters.length?p.characters.join(' / '):'行动小队';g.querySelector('.actor-relation').textContent=p.relation==='present'?'':relationLabels[p.relation];}
- previous=new Map(layout.map(p=>[p.key,p]));scheduleFit();return layout;
+ return best;
+}
+export function layoutPlaces(spatial,{width=1200,height=740}={}){
+ const narrow=width<=720;
+ return spatial.places.map(p=>({...p,
+  x:width*(.14+.72*(p.x-195)/830),
+  y:height*((narrow ? .1 : .12)+.70*(p.y-160)/400),
+  stops:spatial.nodes.filter(n=>n.placements.some(a=>a.locationId===p.id)).map(n=>n.index)
+ }));
+}
+export function arrangeMarkers(placements,places,compact=false,canvas={width:1200,height:740}){
+ const groups=new Map(),occupied=[zoomBounds(canvas)],positions=new Map();
+ for(const p of placements){
+  if(!groups.has(p.locationId))groups.set(p.locationId,[]);
+  groups.get(p.locationId).push(p);
  }
- const scheduleFit=fitTranslatedLabels(frame);
- function select(key){for(const [id,g]of nodes)g.classList.toggle('selected',id===key);return previous.get(key);}
+ for(const [id,group] of [...groups].sort((a,b)=>b[1].length-a[1].length)){
+  const point=places.find(l=>l.id===id);
+  if(!point)throw Error('Missing story place '+id);
+  const w=compact?308:292,h=headHeight+rowHeight*group.length+6;
+  const box=nearestBox(point,w,h,canvas,occupied);
+  if(!box)throw Error('Missing group space '+id);
+  occupied.push(box);
+  const headerWidth=clamp(72+point.label.length*(compact?26:23),178,w);
+  const anchor={...point,x:box.x+28,y:box.y+25,box:{...box,w:headerWidth,h:headHeight}};
+  group.forEach((p,i)=>{
+   const b={x:box.x+7,y:box.y+headHeight+rowHeight*i,w:w-14,h:rowHeight-5};
+   positions.set(p.key,{...p,anchor,box:b,x:b.x,y:b.y});
+  });
+ }
+ return placements.map(p=>positions.get(p.key));
+}
+export function arrangePlaceLabels(places,actors,canvas){
+ const occupied=[zoomBounds(canvas)],result=new Map();
+ for(const {anchor,box} of actors){
+  if(!result.has(anchor.id)){result.set(anchor.id,anchor);occupied.push(anchor.box);}
+  occupied.push(box);
+ }
+ const compact=canvas.width<=720;
+ const rest=places.filter(p=>!result.has(p.id)).sort((a,b)=>b.label.length-a.label.length);
+ for(const p of rest){
+  const width=clamp(65+p.label.length*(compact?23:20),compact?170:148,compact?294:310);
+  let box;
+  for(const ratio of [1,.87,.72,.58]){
+   box=nearestBox(p,Math.ceil(width*ratio),compact?52:46,canvas,occupied);
+   if(box)break;
+  }
+  if(!box){result.set(p.id,null);continue;}
+  result.set(p.id,{...p,x:box.x+26,y:box.y+box.h/2,box});
+  occupied.push(box);
+ }
+ return result;
+}
+
+// Only documented transfers between consecutive on-site appearances get
+// arrows. A dotted reading trace can also span intervening scenes.
+export function confirmedOrigin(spatial,index,p) {
+ const m=p.movement;
+ if(!index||p.relation!=='present'||!m?.sources?.length||m.toLocationId!==p.locationId||m.fromLocationId===p.locationId)return null;
+ const from=spatial.nodes[index-1].placements.find(a=>a.key===p.key&&a.relation==='present'&&a.locationId===m.fromLocationId);
+ return from?.locationId||null;
+}
+export function storyEdges(spatial,index){
+ const edges=new Map();
+ for(const p of spatial.nodes[index].placements){
+  if(p.relation!=='present')continue;
+  const origin=confirmedOrigin(spatial,index,p);
+  for(const member of p.characters.length?p.characters:[null]){
+   const history=[];
+   for(const n of spatial.nodes.slice(0,index+1)){
+    const at=n.placements.find(a=>a.relation==='present'&&(member?a.characters.includes(member):a.key===p.key));
+    if(at&&history.at(-1)!==at.locationId)history.push(at.locationId);
+   }
+   for(let i=1;i<history.length;i++){
+    const from=history[i-1],to=history[i],id=from+'/'+to;
+    const movement=i===history.length-1&&origin===from;
+    if(!edges.has(id))edges.set(id,{from,to,color:factionColor(p),movement,names:[],keys:[]});
+    const edge=edges.get(id);
+    edge.movement ||= movement;
+    edge.names.push(member||p.name);
+    edge.keys.push(p.key);
+   }
+  }
+ }
+ return [...edges.values()];
+}
+// A quiet contour margin keeps the plan flat. It carries no route information.
+function backdrop(frame,defs,id,width,height){
+ const grid=make('pattern',{id:'survey-'+id,width:64,height:64,patternUnits:'userSpaceOnUse'},defs);
+ make('path',{d:'M0 64V0H64',fill:'none',stroke:'#7298a2','stroke-opacity':'.13'},grid);
+ make('path',{d:'M29 32H35M32 29V35',stroke:'#71939b','stroke-opacity':'.22'},grid);
+ make('rect',{width,height,fill:`url(#survey-${id})`},frame);
+ const margin=make('g',{'aria-hidden':'true',fill:'none',stroke:'#769e9e','stroke-width':1,'stroke-opacity':.16},frame);
+ for(const transform of [`translate(0 ${height}) scale(1 -1)`,`translate(${width} 0) scale(-1 1)`]){
+  const corner=make('g',{transform},margin);
+  for(let i=0;i<11;i++){
+   const a=1-i*.072;
+   make('path',{d:'M0 197 Q72 185 86 142 T182 103 C276 125 244 33 323 42 Q412 61 455 0',transform:`scale(${a} ${a})`},corner);
+  }
+ }
+ const arrow=make('marker',{id:'move-arrow-'+id,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:4.4,markerHeight:4.4,orient:'auto'},defs);
+ make('path',{d:'M0 0L10 5L0 10Z',fill:'#f4ce89'},arrow);
+}
+
+function drawActor(actors,defs,p,chapter,resolveImage,onActor){
+ const {w,h}=p.box, color=factionColor(p), title=p.name||p.factionName||p.factionId;
+ const g=make('g',{'data-actor':p.key,'data-location':p.locationId,'data-relation':p.relation,tabindex:0,role:'button',class:'tactical-actor',
+  transform:`translate(${p.x} ${p.y})`,'aria-label':`${title} · ${p.anchor.label} · ${relationLabels[p.relation]}`},actors);
+ g.style.setProperty('--team-color',color);
+ make('rect',{x:0,y:0,width:w,height:h,rx:5,class:'actor-ink'},g);
+ make('path',{d:`M1 9 V${h-9}`,stroke:color,'stroke-width':3},g);
+ const portraits=make('g',{class:'actor-portraits','aria-hidden':'true'},g);
+ const chars=p.characters.slice(0,2),pair=chars.length===2;
+ (chars.length?chars:[null]).forEach((name,i)=>{
+  const asset=name&&resolveImage(name),x=pair?38+i*43:45,r=pair?28:30,y=h/2;
+  make('circle',{cx:x,cy:y,r:r+1,class:'actor-ring'},portraits);
+  if(asset){
+   const dims=asset.dimensions||[180,180],box=asset.focusBox||[0,0,...dims];
+   const clipId=`avatar-${chapter.id}-${p.factionIndex}-${i}`;
+   const clip=make('clipPath',{id:clipId},defs);
+   make('circle',{cx:x,cy:y,r:r-1},clip);
+   const crop=make('g',{'clip-path':`url(#${clipId})`},portraits);
+   const svg=make('svg',{x:x-r,y:y-r,width:r*2,height:r*2,viewBox:box.join(' '),preserveAspectRatio:'xMidYMin slice'},crop);
+   make('image',{href:asset.path,x:0,y:0,width:dims[0],height:dims[1]},svg);
+  } else {
+   const mark=make('g',{transform:`translate(${x} ${y})`,stroke:color,'stroke-width':2.6,fill:'none','stroke-linecap':'round'},portraits);
+   make('path',{d:'M-15 12Q-15 2-5 2H2Q11 2 11 12ZM10-14Q19-10 11-4M13 2Q20 3 19 12H16'},mark);
+   make('circle',{cx:-2,cy:-9,r:6},mark);
+  }
+ });
+ const tx=pair?120:88,limit=w-tx-10;
+ const members=chars.length?chars.join(' / '):'行动小队';
+ label(g,title,tx,31,'actor-name',limit);
+ label(g,p.relation==='present'?members:relationLabels[p.relation]+' · '+members,tx,59,'actor-members',limit);
+ g.addEventListener('click',()=>onActor(p.key));
+}
+
+function drawStop(parent,at,chapter,index,animate){
+ const active=at.stops.includes(index),target=active?index:at.stops[0];
+ const g=make('g',{class:'journey-stop '+(active?'active':target<index?'visited':''),'data-place':at.id,'data-node':target,
+  role:'button',tabindex:0,'aria-pressed':active,'aria-label':at.label+' · '+chapter.nodes[target].title},parent);
+ const {x,y,box}=at;
+ make('rect',{x:box.x+3,y:box.y+2,width:box.w-6,height:box.h-4,rx:5,class:'stop-hit'},g);
+ if(active&&animate)make('circle',{cx:x,cy:y,r:18,fill:'none',stroke:'#ffdb99','stroke-width':2,class:'stop-pulse'},g);
+ make('circle',{cx:x,cy:y,r:active?18:16,class:'stop-index'},g);
+ label(g,String(target+1).padStart(2,'0'),x,y+6,'stop-number');
+ label(g,at.label,x+28,y+8,'stop-title',box.w-64);
+}
+
+// A short visibility graph lets traces approach the edge of a label from
+// either side. Team rows and unrelated stops stay out of the path.
+export function routeBetween(from,to,labels,actors){
+ const a=labels.get(from),b=labels.get(to);
+ if(!a||!b)return [];
+ const ports=at=>[
+  {x:at.x-23,y:at.y},{x:at.x,y:at.y-23},{x:at.x,y:at.y+23},
+  {x:at.box.x+at.box.w+2,y:at.y}
+ ];
+ const obstacles=[...labels.values(),...actors].filter(Boolean).map(({box})=>({
+  left:box.x+5,top:box.y+3,right:box.x+box.w-5,bottom:box.y+box.h-3
+ }));
+ // Intersect the open segment with each rectangular footprint.
+ function crosses(p,q,r){
+  let enter=0,exit=1;
+  for(const [v,delta,low,high] of [[p.x,q.x-p.x,r.left,r.right],[p.y,q.y-p.y,r.top,r.bottom]]){
+   if(Math.abs(delta)<1e-6){if(v<=low||v>=high)return false;continue;}
+   const t1=(low-v)/delta,t2=(high-v)/delta;
+   enter=Math.max(enter,Math.min(t1,t2));exit=Math.min(exit,Math.max(t1,t2));
+   if(enter>=exit)return false;
+  }
+  return true;
+ }
+ const points=[...ports(a),...ports(b)];
+ for(const r of obstacles)for(const x of [r.left-2,r.right+2])for(const y of [r.top-2,r.bottom+2])points.push({x,y});
+ const dist=points.map((_,i)=>i<4?0:Infinity),prev=[],done=new Set();
+ while(true){
+  let u=-1;
+  for(let i=0;i<dist.length;i++)if(!done.has(i)&&dist[i]<(dist[u]??Infinity))u=i;
+  if(u<0)return [];
+  if(u>=4&&u<8){
+   const path=[];
+   for(let v=u;v!==undefined;v=prev[v])path.unshift(points[v]);
+   return path;
+  }
+  done.add(u);
+  const p=points[u];
+  for(let i=4;i<points.length;i++){
+   if(done.has(i))continue;
+   const q=points[i],length=Math.hypot(p.x-q.x,p.y-q.y);
+   if(i<8&&length<18)continue;
+   const cost=dist[u]+length+12;
+   if(cost>=dist[i]||obstacles.some(r=>crosses(p,q,r)))continue;
+   prev[i]=u;dist[i]=cost;
+  }
+ }
+}
+function drawEdge(parent,edge,labels,actors,id,animate){
+ const points=routeBetween(edge.from,edge.to,labels,actors);
+ if(!points.length)return;
+ const path=points.map(({x,y},i)=>`${i?'L':'M'}${x} ${y}`).join(' ');
+ const common={d:path,fill:'none','stroke-linecap':'round','data-teams':edge.keys.join(' ')};
+ let line;
+ if(edge.movement){
+  line=make('path',{...common,class:'movement-trace'+(animate?' move-reveal':''),stroke:'#f4ce89','stroke-width':4,'marker-end':`url(#move-arrow-${id})`,pathLength:1,'stroke-dasharray':'1 1'},parent);
+ }else{
+  line=make('path',{...common,class:'reading-trace',stroke:edge.color,'stroke-width':3,'stroke-dasharray':'1 10','stroke-opacity':.86},parent);
+ }
+ const title=make('title',{},line);
+ const name=[...new Set(edge.names)].join(' / ');
+ title.textContent=edge.movement
+  ?name+' · '+labels.get(edge.from).label+' → '+labels.get(edge.to).label
+  :name+'的剧情出场顺序 · 阅读连线';
+}
+
+export function createTacticalMap(root,chapter,spatial,resolveImage,{compact=false,onActor=()=>{},width=1200,height=740}={}){
+ const canvas={width,height},localPlaces=layoutPlaces(spatial,canvas);
+ const frame=make('g',{class:'tactical-frame','data-tactical-chapter':chapter.id},root);
+ const defs=make('defs',{},frame);
+ backdrop(frame,defs,chapter.id,width,height);
+ const links=make('g',{class:'tactical-links','aria-hidden':'true'},frame);
+ const places=make('g',{class:'tactical-places'},frame),actors=make('g',{class:'tactical-actors'},frame);
+ const clips=make('defs',{},frame);
+ const fit=fitTranslatedLabels(frame);
+ let current=[],lastIndex=-1;
+ function update(index,{animate=true}={}){
+  const node=spatial.nodes[index],layout=arrangeMarkers(node.placements,localPlaces,compact,canvas);
+  const labels=arrangePlaceLabels(localPlaces,layout,canvas);
+  const edges=storyEdges(spatial,index);
+  const moving=animate&&lastIndex+1===index&&lastIndex>=0;
+  for(const layer of [links,places,actors,clips])layer.replaceChildren();
+  for(const edge of edges)drawEdge(links,edge,labels,layout,chapter.id,moving);
+  const changing=animate&&index!==lastIndex;
+  for(const place of localPlaces){
+   const at=labels.get(place.id);
+   if(at)drawStop(places,at,chapter,index,changing);
+  }
+  const layer=changing?make('g',{class:'journey-enter'},actors):actors;
+  for(const p of layout)drawActor(layer,clips,p,chapter,resolveImage,onActor);
+  lastIndex=index;current=layout;fit();return current;
+ }
+ function select(key){
+  const selected=current.find(a=>a.key===key);
+  for(const edge of links.children)edge.classList.toggle('muted',!!selected&&!edge.dataset.teams.split(' ').includes(key));
+  for(const g of actors.querySelectorAll('.tactical-actor'))g.classList.toggle('selected',g.dataset.actor===key);
+  for(const g of places.children)g.classList.toggle('match',g.dataset.place===selected?.locationId);
+  return selected;
+ }
  return {update,select,frame,spatial};
 }
